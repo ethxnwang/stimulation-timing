@@ -1,0 +1,39 @@
+UNSEEN PERSON                                          average (95% range)
+  blinks in: model, as in the main result              0.54 (0.46 to 0.61)   12 of 18 people above 0.5
+  blinks in: measured from own rest                    0.57 (0.48 to 0.65)   13 of 18 people above 0.5
+  blinks in: rescaled within each person               0.69 (0.61 to 0.77)   14 of 18 people above 0.5
+  blinks in: fed upside-down EEG                       0.57 (0.47 to 0.65)   12 of 18 people above 0.5
+  blinks in: electrodes kept apart                     0.59 (0.47 to 0.70)   15 of 18 people above 0.5
+  blinks in: electrodes apart + rescaled               0.68 (0.57 to 0.78)   15 of 18 people above 0.5
+  blinks in: 5 rhythms x 19 electrodes (no model)      0.64 (0.53 to 0.74)   14 of 18 people above 0.5
+  blinks in: 5 rhythms x 19, rescaled (no model)       0.75 (0.71 to 0.80)   18 of 18 people above 0.5
+  patch: model, as in the main result                  0.53 (0.43 to 0.62)    9 of 18 people above 0.5
+  patch: measured from own rest                        0.60 (0.51 to 0.68)   13 of 18 people above 0.5
+  patch: rescaled within each person                   0.61 (0.52 to 0.70)   14 of 18 people above 0.5
+  patch: fed upside-down EEG                           0.49 (0.40 to 0.58)    8 of 18 people above 0.5
+  patch: electrodes kept apart                         0.57 (0.44 to 0.68)   13 of 18 people above 0.5
+  patch: electrodes apart + rescaled                   0.64 (0.53 to 0.75)   13 of 18 people above 0.5
+  patch: 5 rhythms x 19 electrodes (no model)          0.65 (0.54 to 0.75)   13 of 18 people above 0.5
+  patch: 5 rhythms x 19, rescaled (no model)           0.73 (0.66 to 0.79)   16 of 18 people above 0.5
+  ICA: model, as in the main result                    0.42 (0.33 to 0.51)    7 of 18 people above 0.5
+  ICA: measured from own rest                          0.51 (0.44 to 0.59)    8 of 18 people above 0.5
+  ICA: rescaled within each person                     0.55 (0.46 to 0.64)   10 of 18 people above 0.5
+  ICA: fed upside-down EEG                             0.41 (0.33 to 0.49)    7 of 18 people above 0.5
+  ICA: electrodes kept apart                           0.55 (0.43 to 0.67)   11 of 18 people above 0.5
+  ICA: electrodes apart + rescaled                     0.62 (0.50 to 0.73)   14 of 18 people above 0.5
+  ICA: 5 rhythms x 19 electrodes (no model)            0.53 (0.41 to 0.65)   10 of 18 people above 0.5
+  ICA: 5 rhythms x 19, rescaled (no model)             0.70 (0.60 to 0.79)   13 of 18 people above 0.5
+LEVELS SWAPPED for a random half of the people, 20 times: slow drift is kept, any shared effect is destroyed
+  raw: model                                          average 0.49, highest 0.60
+  raw: model, rescaled                                average 0.47, highest 0.61
+  raw: 5 rhythms x 19, rescaled                       average 0.47, highest 0.61
+  ica: model                                          average 0.50, highest 0.62
+  ica: model, rescaled                                average 0.49, highest 0.62
+  ica: 5 rhythms x 19, rescaled                       average 0.48, highest 0.62
+SAME PERSON, different stretches of time
+  raw: model                                           0.86 (0.80 to 0.92)   18 of 18 people above 0.5
+  raw: scrambled model                                 0.61 (0.54 to 0.68)   15 of 18 people above 0.5
+  patch: model                                         0.86 (0.81 to 0.91)   18 of 18 people above 0.5
+  patch: scrambled model                               0.63 (0.56 to 0.70)   15 of 18 people above 0.5
+  ica: model                                           0.84 (0.78 to 0.90)   18 of 18 people above 0.5
+  ica: scrambled model                                 0.62 (0.55 to 0.69)   15 of 18 people above 0.5
