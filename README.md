@@ -2,9 +2,9 @@
 
 **Question:** some experimental systems read EEG during a memory task and send a pulse when the brain seems to be working hard. Which signal is best at spotting "working hard": a simple brainwave rule, or a large pretrained brain model?
 
-**Answer so far:** neither is proven. On people it had never seen, Meta's Universal Brain model was close to guessing, and simply counting eye blinks beat it. Part of what these signals pick up may be how late it is in the session, or whether it is practice, rather than how hard the task is.
+**Answer:** neither is proven. On people it had never seen, Meta's Universal Brain model was close to guessing, and simply counting eye blinks beat it. Part of what these signals pick up may be how late it is in the session, or whether it is practice, rather than how hard the task is.
 
-**Status:** milestones 1 to 4 of 5 are done. Everything runs on public recordings. No device, and nobody was stimulated.
+Everything runs on public recordings. No device, and nobody was stimulated.
 
 ![Scores for each method on unseen people](results/model_vs_theta.png)
 
@@ -24,7 +24,7 @@
 
 Blinks left in. Brackets are 95% ranges across people.
 
-## What I found, step by step
+## What I found
 
 1. **The data needed fixing first.** Voltages are stored a million times too large, up to 9.5% of a recording is frozen, and some people have a stray marker that swallows the hardest block.
 2. **Theta doesn't clearly rise with difficulty.** With blinks cut out, the middle person changed by −2% from the easiest to the hardest level (95% range −9% to +9%). Blinks became more common in 16 of 18 people, and they inflate theta.
@@ -36,14 +36,10 @@ Blinks left in. Brackets are 95% ranges across people.
 ## What this does not show
 
 - **That the model can't do this.** I tested the smallest version, frozen, with 18 people. Rescaling each person by their own whole recording lifts it to 0.69, but that uses the future, and plain band power reaches 0.75 the same way.
-- **That a "can't tell" signal is not a clock.** The two trap blocks are only about 2 minutes apart. I planted fake signals to test the trap: it catches a real difficulty effect well, but would usually miss a steady clock.
+- **That a "can't tell" signal is not a clock.** The two trap blocks are only about 2 minutes apart. I planted fake signals to test the trap: it catches a clear difficulty effect, but would usually miss a steady clock. A dataset with a random task order would be a fairer test.
 - **That one narrow pass is real.** I tested six signals, so a result just past the line could be luck.
+- **That any of this works live.** Most of the analysis used whole recordings, while a real device only has the past.
 - **That stimulating at these moments helps anyone.** Recordings can't react to a pulse.
-
-## Next
-
-- **Milestone 5:** replay each recording as if live, using past samples only, and give every method the same safety rules and pulse budget. Elapsed time will be one of the methods.
-- **Then:** repeat it on [ds007554](https://openneuro.org/datasets/ds007554), where the task order is random. That is the real fix for the clock problem.
 
 ## Run it
 
@@ -55,7 +51,7 @@ uv run python 01_download.py
 
 Then run the numbered scripts in order, in the same way. `08_embed.py` also downloads the model.
 
-| Scripts | Milestone |
+| Scripts | What they do |
 |---|---|
 | `01`–`02` | Download the data and look at one person |
 | `03`–`06` | Check everyone, then replay the theta rule |
