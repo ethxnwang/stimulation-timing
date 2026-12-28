@@ -1,0 +1,19 @@
+PART 1 (blinks in). Score needed for an 80% chance of a verdict, and the chance if each explanation is true
+                     difficulty needs  time needs   noticed if as good as milestone 3   noticed if a steady clock
+Big-blink count          0.60           0.39            0.72: 100%                    0.44:  41%
+Forehead electrodes      0.65           0.38            0.71:  97%                    0.44:  25%
+Blink count              0.61           0.40            0.66:  99%                    0.46:  22%
+20-40 Hz power           0.70           0.31            0.61:  37%                    0.47:   8%
+Theta at Fz              0.64           0.36            0.59:  45%                    0.48:   7%
+Universal Brain          0.63           0.37            0.54:  17%                    0.49:   6%
+PART 2: fake theta planted in both 4-back blocks
+  +0% theta power at Fz                  milestone 3 0.59 (0.51-0.67)   trap 0.55 (0.45-0.65)   CAN'T TELL
+  +30% theta power at Fz                 milestone 3 0.80 (0.73-0.86)   trap 0.73 (0.65-0.81)   FOLLOWS DIFFICULTY
+  +60% theta power at Fz                 milestone 3 0.91 (0.88-0.94)   trap 0.86 (0.82-0.91)   FOLLOWS DIFFICULTY
+  +100% theta power at Fz                milestone 3 0.97 (0.95-0.98)   trap 0.95 (0.93-0.97)   FOLLOWS DIFFICULTY
+  +200% theta power at Fz                milestone 3 1.00 (0.99-1.00)   trap 1.00 (0.99-1.00)   FOLLOWS DIFFICULTY
+PART 3: theta made to drift up steadily all session
+  +0% per minute                         milestone 3 0.59 (0.51-0.67)   trap 0.55 (0.45-0.65)   CAN'T TELL
+  +2% per minute                         milestone 3 0.74 (0.68-0.80)   trap 0.50 (0.40-0.60)   CAN'T TELL, but difficulty alone doesn't explain milestone 3
+  +5% per minute                         milestone 3 0.90 (0.87-0.93)   trap 0.46 (0.36-0.55)   CAN'T TELL, but difficulty alone doesn't explain milestone 3
+  +11% per minute                        milestone 3 0.98 (0.97-0.99)   trap 0.34 (0.26-0.43)   FOLLOWS TIME
