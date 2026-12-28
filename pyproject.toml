@@ -1,0 +1,11 @@
+[project]
+name = "stimulation-timing"
+version = "0.1.0"
+requires-python = "==3.12.*"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "mne",
+    "scikit-learn>=1.10.0",
+    "scipy>=1.18.1",
+    "universal-brain>=0.1.1",
+]
