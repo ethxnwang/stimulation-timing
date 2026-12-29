@@ -1,0 +1,14 @@
+set                                          score   follows blinks (0 = not at all, 1 = perfectly)
+Core-8 stand-ins                             0.65    +0.25
+all 19                                       0.57    +0.19
+Pz Fz T5 F8 F7 O1 F4 Fp1                     0.53    +0.30
+T5 F8 F7 P3 C3 F4 Fp2 Fp1                    0.57    +0.28
+Pz Fz Cz T4 O2 O1 P3 Fp2                     0.73    +0.26
+T6 T3 F7 O2 P3 F4 Fp2 Fp1                    0.57    +0.27
+Cz T4 F7 O2 O1 C4 C3 Fp2                     0.70    +0.30
+Pz T5 T4 F8 O1 P4 C4 Fp2                     0.54    +0.21
+Pz Fz T6 O1 P4 C4 C3 F4                      0.53    +0.10
+Pz Fz Cz T4 O2 O1 C3 F3                      0.63    +0.12
+Fz Cz T4 T3 P4 C4 F4 Fp1                     0.51    +0.12
+Pz Fz T4 F7 O2 P4 C3 Fp2                     0.55    +0.16
+10 random sets: 0.51 to 0.73, average 0.59; 2 of 10 score at least as high

@@ -1,0 +1,100 @@
+STEPS (20_live_checks.py steps)
+[PASS] freeze detector
+       changing the future left the past exactly as it was, at 14 moments
+[PASS] theta power
+       changing the future left the past exactly as it was, at 14 moments
+[PASS] theta z-score and artifact filter
+       changing the future left the past exactly as it was, at 17 moments
+[PASS] blink counter, forehead
+       changing the future left the past exactly as it was, at 14 moments
+[PASS] blink counter, Fz
+       changing the future left the past exactly as it was, at 14 moments
+[PASS] model input, 19 electrodes
+       changing the future left the past exactly as it was, at 14 moments
+[PASS] model input, 8 electrodes
+       changing the future left the past exactly as it was, at 14 moments
+[FAIL] OLD fill_frozen
+       the past changed, by under 1%
+[FAIL] OLD find_blinks
+       the past changed. Here, effects of 1% or more reached about 24.83 s back
+[FAIL] OLD model input (Meta's)
+       the past changed. Here, effects of 1% or more reached about 324.15 s back
+10 of 10 came out as they should (the three OLD steps should fail)
+
+WHOLE CHAIN
+[PASS] sub-001 19 electrodes, Theta rule, comparison A
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (10 pulses)
+[PASS] sub-001 19 electrodes, Theta rule, comparison B
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (7 pulses)
+[PASS] sub-001 19 electrodes, Theta, 8 s, comparison A
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (1 pulses)
+[PASS] sub-001 19 electrodes, Theta, 8 s, comparison B
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (10 pulses)
+[PASS] sub-001 19 electrodes, Universal Brain, comparison A
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (10 pulses)
+[PASS] sub-001 19 electrodes, Universal Brain, comparison B
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (11 pulses)
+[PASS] sub-001 19 electrodes, Blink counter, comparison A
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (10 pulses)
+[PASS] sub-001 19 electrodes, Blink counter, comparison B
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (9 pulses)
+[PASS] sub-001 8 electrodes, Universal Brain, comparison A
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (10 pulses)
+[PASS] sub-001 8 electrodes, Universal Brain, comparison B
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (11 pulses)
+[PASS] sub-001 8 electrodes, Blink counter, comparison A
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (10 pulses)
+[PASS] sub-001 8 electrodes, Blink counter, comparison B
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (6 pulses)
+12 of 12 pulse trains passed for sub-001
+
+WHOLE CHAIN
+[PASS] sub-012 19 electrodes, Theta rule, comparison A
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (10 pulses)
+[PASS] sub-012 19 electrodes, Theta rule, comparison B
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (12 pulses)
+[PASS] sub-012 19 electrodes, Theta, 8 s, comparison A
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (1 pulses)
+[PASS] sub-012 19 electrodes, Theta, 8 s, comparison B
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (11 pulses)
+[PASS] sub-012 19 electrodes, Universal Brain, comparison A
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (10 pulses)
+[PASS] sub-012 19 electrodes, Universal Brain, comparison B
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (4 pulses)
+[PASS] sub-012 19 electrodes, Blink counter, comparison A
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (10 pulses)
+[PASS] sub-012 19 electrodes, Blink counter, comparison B
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (10 pulses)
+[PASS] sub-012 8 electrodes, Universal Brain, comparison A
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (10 pulses)
+[PASS] sub-012 8 electrodes, Universal Brain, comparison B
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (18 pulses)
+[PASS] sub-012 8 electrodes, Blink counter, comparison A
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (10 pulses)
+[PASS] sub-012 8 electrodes, Blink counter, comparison B
+       changing the future left the past exactly as it was, at 9 moments
+       same pulses as the saved replay: yes (7 pulses)
+12 of 12 pulse trains passed for sub-012

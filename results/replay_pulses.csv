@@ -1,0 +1,3283 @@
+electrodes,comparison,method,person,level,seconds,near_blink
+full,A,Theta rule,sub-001,1,247.84,1
+full,A,Theta rule,sub-001,1,265.4,0
+full,A,Theta rule,sub-001,1,281.72,0
+full,A,Theta rule,sub-001,1,296.88,1
+full,A,Theta rule,sub-001,1,314.28,0
+full,A,Theta rule,sub-001,1,329.68,1
+full,A,Theta rule,sub-001,1,346.12,0
+full,A,Theta rule,sub-001,1,362.28,1
+full,A,Theta rule,sub-001,1,377.68,1
+full,A,Theta rule,sub-001,1,393.28,0
+full,B,Theta rule,sub-001,2,488.32,1
+full,B,Theta rule,sub-001,3,665.12,1
+full,B,Theta rule,sub-001,4,801.28,1
+full,B,Theta rule,sub-001,4,816.6,1
+full,B,Theta rule,sub-001,4,833.84,1
+full,B,Theta rule,sub-001,4,852.4,0
+full,B,Theta rule,sub-001,4,867.64,1
+full,A,Theta rule,sub-002,1,240.6,1
+full,A,Theta rule,sub-002,1,255.6,0
+full,A,Theta rule,sub-002,1,271.16,1
+full,A,Theta rule,sub-002,1,288.12,0
+full,A,Theta rule,sub-002,1,303.32,0
+full,A,Theta rule,sub-002,1,321.32,1
+full,A,Theta rule,sub-002,1,339.84,0
+full,A,Theta rule,sub-002,1,359.36,0
+full,A,Theta rule,sub-002,1,374.84,0
+full,A,Theta rule,sub-002,1,389.84,1
+full,B,Theta rule,sub-002,1,244.72,1
+full,B,Theta rule,sub-002,1,273.04,1
+full,B,Theta rule,sub-002,1,312.84,1
+full,B,Theta rule,sub-002,1,328.24,1
+full,B,Theta rule,sub-002,1,393.76,1
+full,B,Theta rule,sub-002,2,418.56,1
+full,B,Theta rule,sub-002,2,434.8,1
+full,B,Theta rule,sub-002,2,450.88,1
+full,B,Theta rule,sub-002,2,468.0,1
+full,B,Theta rule,sub-002,2,484.2,1
+full,B,Theta rule,sub-002,3,596.6,1
+full,B,Theta rule,sub-002,3,614.24,1
+full,B,Theta rule,sub-002,3,629.24,1
+full,B,Theta rule,sub-002,3,644.96,1
+full,B,Theta rule,sub-002,3,660.16,1
+full,B,Theta rule,sub-002,4,773.96,1
+full,B,Theta rule,sub-002,4,789.72,1
+full,B,Theta rule,sub-002,4,804.76,1
+full,B,Theta rule,sub-002,4,819.84,1
+full,B,Theta rule,sub-002,4,835.8,1
+full,A,Theta rule,sub-003,1,269.04,1
+full,A,Theta rule,sub-003,1,284.04,1
+full,A,Theta rule,sub-003,1,302.04,1
+full,A,Theta rule,sub-003,1,318.48,1
+full,A,Theta rule,sub-003,1,334.4,1
+full,A,Theta rule,sub-003,1,349.56,1
+full,A,Theta rule,sub-003,1,364.72,1
+full,A,Theta rule,sub-003,1,379.88,1
+full,A,Theta rule,sub-003,1,394.88,1
+full,A,Theta rule,sub-003,1,409.88,1
+full,B,Theta rule,sub-003,1,269.08,1
+full,B,Theta rule,sub-003,1,293.88,1
+full,B,Theta rule,sub-003,1,359.32,1
+full,B,Theta rule,sub-003,1,403.08,1
+full,B,Theta rule,sub-003,1,419.68,1
+full,B,Theta rule,sub-003,2,446.6,1
+full,B,Theta rule,sub-003,2,496.6,1
+full,B,Theta rule,sub-003,2,511.84,1
+full,B,Theta rule,sub-003,2,548.68,1
+full,B,Theta rule,sub-003,3,699.88,1
+full,B,Theta rule,sub-003,3,717.48,1
+full,B,Theta rule,sub-003,3,732.8,1
+full,B,Theta rule,sub-003,3,752.4,1
+full,B,Theta rule,sub-003,3,767.8,1
+full,B,Theta rule,sub-003,4,801.88,1
+full,B,Theta rule,sub-003,4,818.0,1
+full,B,Theta rule,sub-003,4,837.4,1
+full,B,Theta rule,sub-003,4,852.92,1
+full,B,Theta rule,sub-003,4,869.96,1
+full,A,Theta rule,sub-004,1,276.08,1
+full,A,Theta rule,sub-004,1,291.52,1
+full,A,Theta rule,sub-004,1,306.76,1
+full,A,Theta rule,sub-004,1,323.52,1
+full,A,Theta rule,sub-004,1,340.76,1
+full,A,Theta rule,sub-004,1,357.32,1
+full,A,Theta rule,sub-004,1,372.88,1
+full,A,Theta rule,sub-004,1,388.28,1
+full,A,Theta rule,sub-004,1,403.48,1
+full,A,Theta rule,sub-004,1,418.72,1
+full,B,Theta rule,sub-004,1,276.16,1
+full,B,Theta rule,sub-004,1,294.6,1
+full,B,Theta rule,sub-004,2,450.56,1
+full,B,Theta rule,sub-004,2,465.72,1
+full,B,Theta rule,sub-004,2,482.2,1
+full,B,Theta rule,sub-004,2,499.2,1
+full,B,Theta rule,sub-004,2,514.44,1
+full,B,Theta rule,sub-004,3,627.68,1
+full,B,Theta rule,sub-004,3,643.84,1
+full,B,Theta rule,sub-004,3,659.76,1
+full,B,Theta rule,sub-004,3,675.08,1
+full,B,Theta rule,sub-004,3,692.16,1
+full,B,Theta rule,sub-004,4,804.68,1
+full,B,Theta rule,sub-004,4,819.68,1
+full,B,Theta rule,sub-004,4,857.2,1
+full,B,Theta rule,sub-004,4,873.92,1
+full,B,Theta rule,sub-004,4,894.16,1
+full,A,Theta rule,sub-005,1,319.08,1
+full,A,Theta rule,sub-005,1,337.88,1
+full,A,Theta rule,sub-005,1,353.48,0
+full,A,Theta rule,sub-005,1,371.16,1
+full,A,Theta rule,sub-005,1,389.36,1
+full,A,Theta rule,sub-005,1,408.2,1
+full,A,Theta rule,sub-005,1,430.76,0
+full,A,Theta rule,sub-005,1,448.96,0
+full,A,Theta rule,sub-005,1,470.32,0
+full,A,Theta rule,sub-005,1,485.84,0
+full,B,Theta rule,sub-005,2,549.04,1
+full,A,Theta rule,sub-006,1,447.64,0
+full,A,Theta rule,sub-006,1,462.84,1
+full,A,Theta rule,sub-006,1,478.88,0
+full,A,Theta rule,sub-006,1,494.24,0
+full,A,Theta rule,sub-006,1,511.96,1
+full,A,Theta rule,sub-006,1,527.36,1
+full,A,Theta rule,sub-006,1,542.96,1
+full,A,Theta rule,sub-006,1,560.8,0
+full,A,Theta rule,sub-006,1,577.6,0
+full,A,Theta rule,sub-006,1,592.88,1
+full,B,Theta rule,sub-006,4,1060.12,1
+full,B,Theta rule,sub-006,4,1077.96,1
+full,A,Theta rule,sub-007,1,264.8,1
+full,A,Theta rule,sub-007,1,280.12,0
+full,A,Theta rule,sub-007,1,295.2,1
+full,A,Theta rule,sub-007,1,312.0,1
+full,A,Theta rule,sub-007,1,327.2,0
+full,A,Theta rule,sub-007,1,342.48,1
+full,A,Theta rule,sub-007,1,360.28,0
+full,A,Theta rule,sub-007,1,375.36,0
+full,A,Theta rule,sub-007,1,391.16,0
+full,A,Theta rule,sub-007,1,407.44,0
+full,B,Theta rule,sub-007,1,265.64,1
+full,B,Theta rule,sub-007,1,280.68,1
+full,B,Theta rule,sub-007,1,298.28,1
+full,B,Theta rule,sub-007,1,313.48,1
+full,B,Theta rule,sub-007,1,336.88,1
+full,B,Theta rule,sub-007,2,446.48,1
+full,B,Theta rule,sub-007,2,461.6,1
+full,B,Theta rule,sub-007,2,478.92,1
+full,B,Theta rule,sub-007,2,495.44,1
+full,B,Theta rule,sub-007,2,512.28,1
+full,B,Theta rule,sub-007,3,618.24,1
+full,B,Theta rule,sub-007,3,634.32,1
+full,B,Theta rule,sub-007,3,655.36,1
+full,B,Theta rule,sub-007,3,671.48,1
+full,B,Theta rule,sub-007,3,689.52,1
+full,B,Theta rule,sub-007,4,794.6,1
+full,B,Theta rule,sub-007,4,814.04,1
+full,B,Theta rule,sub-007,4,829.04,1
+full,B,Theta rule,sub-007,4,844.68,1
+full,B,Theta rule,sub-007,4,860.28,1
+full,A,Theta rule,sub-008,1,285.48,1
+full,A,Theta rule,sub-008,1,300.92,1
+full,A,Theta rule,sub-008,1,316.36,1
+full,A,Theta rule,sub-008,1,342.08,1
+full,A,Theta rule,sub-008,1,358.72,1
+full,A,Theta rule,sub-008,1,373.72,1
+full,A,Theta rule,sub-008,1,389.6,1
+full,A,Theta rule,sub-008,1,404.72,0
+full,A,Theta rule,sub-008,1,420.08,1
+full,A,Theta rule,sub-008,1,436.0,1
+full,B,Theta rule,sub-008,1,285.96,1
+full,B,Theta rule,sub-008,1,302.92,1
+full,B,Theta rule,sub-008,1,375.92,1
+full,B,Theta rule,sub-008,1,391.28,1
+full,B,Theta rule,sub-008,1,436.12,1
+full,B,Theta rule,sub-008,2,484.68,1
+full,B,Theta rule,sub-008,2,503.88,1
+full,B,Theta rule,sub-008,2,521.56,1
+full,B,Theta rule,sub-008,2,538.04,1
+full,B,Theta rule,sub-008,2,561.68,1
+full,B,Theta rule,sub-008,3,656.6,0
+full,B,Theta rule,sub-008,3,676.68,0
+full,B,Theta rule,sub-008,3,713.64,1
+full,B,Theta rule,sub-008,3,743.44,1
+full,B,Theta rule,sub-008,3,768.28,0
+full,B,Theta rule,sub-008,4,825.64,1
+full,B,Theta rule,sub-008,4,848.72,1
+full,B,Theta rule,sub-008,4,899.88,1
+full,B,Theta rule,sub-008,4,925.92,1
+full,B,Theta rule,sub-008,4,977.0,0
+full,A,Theta rule,sub-009,1,327.2,1
+full,A,Theta rule,sub-009,1,343.28,1
+full,A,Theta rule,sub-009,1,358.48,1
+full,A,Theta rule,sub-009,1,373.48,0
+full,A,Theta rule,sub-009,1,389.96,1
+full,A,Theta rule,sub-009,1,405.56,0
+full,A,Theta rule,sub-009,1,421.2,1
+full,A,Theta rule,sub-009,1,437.72,0
+full,A,Theta rule,sub-009,1,453.08,1
+full,A,Theta rule,sub-009,1,473.64,1
+full,B,Theta rule,sub-009,1,327.2,1
+full,B,Theta rule,sub-009,1,458.04,1
+full,B,Theta rule,sub-009,2,602.08,1
+full,B,Theta rule,sub-009,2,619.6,1
+full,B,Theta rule,sub-009,3,707.76,1
+full,B,Theta rule,sub-009,3,728.16,1
+full,B,Theta rule,sub-009,3,757.08,1
+full,A,Theta rule,sub-010,1,277.68,1
+full,A,Theta rule,sub-010,1,293.0,0
+full,A,Theta rule,sub-010,1,308.44,1
+full,A,Theta rule,sub-010,1,345.88,1
+full,A,Theta rule,sub-010,1,361.48,1
+full,A,Theta rule,sub-010,1,381.6,1
+full,A,Theta rule,sub-010,1,402.12,1
+full,A,Theta rule,sub-010,1,417.12,1
+full,A,Theta rule,sub-010,1,433.24,1
+full,A,Theta rule,sub-010,2,458.28,0
+full,B,Theta rule,sub-010,1,277.84,1
+full,A,Theta rule,sub-011,1,357.6,1
+full,A,Theta rule,sub-011,1,375.32,0
+full,A,Theta rule,sub-011,1,404.32,1
+full,A,Theta rule,sub-011,1,421.8,0
+full,A,Theta rule,sub-011,1,441.32,0
+full,A,Theta rule,sub-011,1,465.36,1
+full,A,Theta rule,sub-011,1,484.12,1
+full,A,Theta rule,sub-011,1,506.2,1
+full,A,Theta rule,sub-011,1,522.88,0
+full,A,Theta rule,sub-011,2,542.52,0
+full,A,Theta rule,sub-012,1,361.16,0
+full,A,Theta rule,sub-012,1,378.52,1
+full,A,Theta rule,sub-012,1,395.32,0
+full,A,Theta rule,sub-012,1,411.72,0
+full,A,Theta rule,sub-012,1,432.92,1
+full,A,Theta rule,sub-012,1,449.8,1
+full,A,Theta rule,sub-012,1,469.0,1
+full,A,Theta rule,sub-012,1,487.88,1
+full,A,Theta rule,sub-012,1,507.48,0
+full,A,Theta rule,sub-012,1,528.28,1
+full,B,Theta rule,sub-012,1,433.0,1
+full,B,Theta rule,sub-012,1,521.84,1
+full,B,Theta rule,sub-012,2,561.68,1
+full,B,Theta rule,sub-012,2,581.2,0
+full,B,Theta rule,sub-012,2,663.04,1
+full,B,Theta rule,sub-012,3,817.88,1
+full,B,Theta rule,sub-012,3,881.72,1
+full,B,Theta rule,sub-012,4,897.84,1
+full,B,Theta rule,sub-012,4,913.12,1
+full,B,Theta rule,sub-012,4,928.32,1
+full,B,Theta rule,sub-012,4,952.44,1
+full,B,Theta rule,sub-012,4,981.72,1
+full,A,Theta rule,sub-014,1,245.0,0
+full,A,Theta rule,sub-014,1,260.08,1
+full,A,Theta rule,sub-014,1,275.4,1
+full,A,Theta rule,sub-014,1,290.76,0
+full,A,Theta rule,sub-014,1,308.36,0
+full,A,Theta rule,sub-014,1,323.36,1
+full,A,Theta rule,sub-014,1,340.36,1
+full,A,Theta rule,sub-014,1,355.36,1
+full,A,Theta rule,sub-014,1,370.44,1
+full,A,Theta rule,sub-014,1,386.12,0
+full,B,Theta rule,sub-014,1,257.76,0
+full,B,Theta rule,sub-014,1,275.96,1
+full,B,Theta rule,sub-014,1,314.84,1
+full,B,Theta rule,sub-014,1,340.36,1
+full,B,Theta rule,sub-014,1,381.4,1
+full,B,Theta rule,sub-014,2,462.2,1
+full,B,Theta rule,sub-014,2,495.68,1
+full,B,Theta rule,sub-014,2,550.96,1
+full,B,Theta rule,sub-014,2,576.12,1
+full,B,Theta rule,sub-014,3,682.16,1
+full,B,Theta rule,sub-014,3,700.24,1
+full,B,Theta rule,sub-014,3,717.08,1
+full,B,Theta rule,sub-014,3,740.76,1
+full,B,Theta rule,sub-014,4,778.12,1
+full,B,Theta rule,sub-014,4,814.52,1
+full,B,Theta rule,sub-014,4,838.12,0
+full,B,Theta rule,sub-014,4,887.64,1
+full,B,Theta rule,sub-014,4,906.44,1
+full,A,Theta rule,sub-015,1,279.92,1
+full,A,Theta rule,sub-015,1,296.68,0
+full,A,Theta rule,sub-015,1,311.68,1
+full,A,Theta rule,sub-015,1,326.68,1
+full,A,Theta rule,sub-015,1,346.88,1
+full,A,Theta rule,sub-015,1,363.52,1
+full,A,Theta rule,sub-015,1,381.68,1
+full,A,Theta rule,sub-015,1,396.92,1
+full,A,Theta rule,sub-015,1,415.96,1
+full,A,Theta rule,sub-015,1,433.68,1
+full,B,Theta rule,sub-015,1,280.04,1
+full,B,Theta rule,sub-015,4,951.68,1
+full,A,Theta rule,sub-016,1,258.52,1
+full,A,Theta rule,sub-016,1,273.56,1
+full,A,Theta rule,sub-016,1,289.44,1
+full,A,Theta rule,sub-016,1,305.4,1
+full,A,Theta rule,sub-016,1,321.92,0
+full,A,Theta rule,sub-016,1,337.36,1
+full,A,Theta rule,sub-016,1,354.48,1
+full,A,Theta rule,sub-016,1,369.96,1
+full,A,Theta rule,sub-016,1,385.04,1
+full,A,Theta rule,sub-016,1,400.04,1
+full,B,Theta rule,sub-016,1,258.52,1
+full,B,Theta rule,sub-016,1,276.44,1
+full,B,Theta rule,sub-016,1,310.16,1
+full,B,Theta rule,sub-016,1,424.56,1
+full,B,Theta rule,sub-016,2,445.52,1
+full,B,Theta rule,sub-016,2,461.48,1
+full,B,Theta rule,sub-016,2,478.92,1
+full,B,Theta rule,sub-016,2,496.92,0
+full,B,Theta rule,sub-016,2,521.64,1
+full,B,Theta rule,sub-016,3,612.92,1
+full,B,Theta rule,sub-016,3,649.24,1
+full,B,Theta rule,sub-016,3,664.76,1
+full,B,Theta rule,sub-016,3,680.56,1
+full,B,Theta rule,sub-016,3,716.0,1
+full,B,Theta rule,sub-016,4,796.2,1
+full,B,Theta rule,sub-016,4,814.12,1
+full,B,Theta rule,sub-016,4,841.8,1
+full,B,Theta rule,sub-016,4,895.08,1
+full,B,Theta rule,sub-016,4,955.8,1
+full,A,Theta rule,sub-018,1,274.04,1
+full,A,Theta rule,sub-018,1,290.8,0
+full,A,Theta rule,sub-018,1,305.84,0
+full,A,Theta rule,sub-018,1,325.2,0
+full,A,Theta rule,sub-018,1,340.32,1
+full,A,Theta rule,sub-018,1,355.76,0
+full,A,Theta rule,sub-018,1,370.84,0
+full,A,Theta rule,sub-018,1,388.2,1
+full,A,Theta rule,sub-018,1,407.12,0
+full,A,Theta rule,sub-018,1,423.76,0
+full,B,Theta rule,sub-018,1,274.16,1
+full,B,Theta rule,sub-018,3,647.36,1
+full,B,Theta rule,sub-018,3,664.0,1
+full,B,Theta rule,sub-018,3,679.36,0
+full,B,Theta rule,sub-018,3,694.68,0
+full,B,Theta rule,sub-018,3,713.56,1
+full,B,Theta rule,sub-018,4,812.32,1
+full,A,Theta rule,sub-019,1,333.88,1
+full,A,Theta rule,sub-019,1,349.76,1
+full,A,Theta rule,sub-019,1,368.84,0
+full,A,Theta rule,sub-019,1,386.28,0
+full,A,Theta rule,sub-019,1,405.48,0
+full,A,Theta rule,sub-019,1,421.76,1
+full,A,Theta rule,sub-019,1,442.16,1
+full,A,Theta rule,sub-019,1,459.28,0
+full,A,Theta rule,sub-019,1,475.56,0
+full,A,Theta rule,sub-019,1,490.76,0
+full,B,Theta rule,sub-019,2,518.2,1
+full,A,Theta rule,sub-020,1,293.04,1
+full,A,Theta rule,sub-020,1,308.76,1
+full,A,Theta rule,sub-020,1,325.4,0
+full,A,Theta rule,sub-020,1,342.32,1
+full,A,Theta rule,sub-020,1,357.64,1
+full,A,Theta rule,sub-020,1,372.96,1
+full,A,Theta rule,sub-020,1,388.52,0
+full,A,Theta rule,sub-020,1,403.84,1
+full,A,Theta rule,sub-020,1,423.16,1
+full,A,Theta rule,sub-020,1,439.2,1
+full,B,Theta rule,sub-020,2,592.04,1
+full,B,Theta rule,sub-020,3,797.72,1
+full,A,"Theta, 8 s",sub-001,4,860.0,1
+full,B,"Theta, 8 s",sub-001,2,482.2,1
+full,B,"Theta, 8 s",sub-001,2,545.0,1
+full,B,"Theta, 8 s",sub-001,3,656.0,0
+full,B,"Theta, 8 s",sub-001,3,673.0,0
+full,B,"Theta, 8 s",sub-001,3,700.96,0
+full,B,"Theta, 8 s",sub-001,4,791.0,1
+full,B,"Theta, 8 s",sub-001,4,806.0,1
+full,B,"Theta, 8 s",sub-001,4,822.0,1
+full,B,"Theta, 8 s",sub-001,4,855.0,1
+full,B,"Theta, 8 s",sub-001,4,885.0,0
+full,A,"Theta, 8 s",sub-002,3,643.0,1
+full,A,"Theta, 8 s",sub-002,3,658.0,1
+full,A,"Theta, 8 s",sub-002,3,681.0,1
+full,A,"Theta, 8 s",sub-002,4,782.2,1
+full,A,"Theta, 8 s",sub-002,4,797.2,1
+full,A,"Theta, 8 s",sub-002,4,820.0,1
+full,A,"Theta, 8 s",sub-002,4,856.12,1
+full,A,"Theta, 8 s",sub-002,4,886.08,1
+full,A,"Theta, 8 s",sub-002,4,901.08,1
+full,A,"Theta, 8 s",sub-002,4,916.08,1
+full,B,"Theta, 8 s",sub-002,1,239.88,0
+full,B,"Theta, 8 s",sub-002,1,272.0,0
+full,B,"Theta, 8 s",sub-002,1,391.0,1
+full,B,"Theta, 8 s",sub-002,2,424.0,1
+full,B,"Theta, 8 s",sub-002,2,439.0,0
+full,B,"Theta, 8 s",sub-002,2,455.0,0
+full,B,"Theta, 8 s",sub-002,2,471.0,1
+full,B,"Theta, 8 s",sub-002,2,492.0,1
+full,B,"Theta, 8 s",sub-002,3,607.12,1
+full,B,"Theta, 8 s",sub-002,3,622.12,1
+full,B,"Theta, 8 s",sub-002,3,639.32,1
+full,B,"Theta, 8 s",sub-002,3,654.32,1
+full,B,"Theta, 8 s",sub-002,3,669.32,0
+full,B,"Theta, 8 s",sub-002,4,773.68,1
+full,B,"Theta, 8 s",sub-002,4,788.68,0
+full,B,"Theta, 8 s",sub-002,4,803.68,1
+full,B,"Theta, 8 s",sub-002,4,818.68,0
+full,B,"Theta, 8 s",sub-002,4,834.0,1
+full,A,"Theta, 8 s",sub-003,1,402.0,1
+full,A,"Theta, 8 s",sub-003,2,451.04,1
+full,A,"Theta, 8 s",sub-003,3,713.0,1
+full,A,"Theta, 8 s",sub-003,3,769.0,1
+full,A,"Theta, 8 s",sub-003,4,812.0,1
+full,A,"Theta, 8 s",sub-003,4,844.0,1
+full,A,"Theta, 8 s",sub-003,4,859.0,1
+full,A,"Theta, 8 s",sub-003,4,893.2,1
+full,A,"Theta, 8 s",sub-003,4,913.16,0
+full,A,"Theta, 8 s",sub-003,4,928.16,0
+full,B,"Theta, 8 s",sub-003,1,268.28,0
+full,B,"Theta, 8 s",sub-003,1,285.0,0
+full,B,"Theta, 8 s",sub-003,1,300.0,0
+full,B,"Theta, 8 s",sub-003,1,315.04,0
+full,B,"Theta, 8 s",sub-003,1,345.0,0
+full,B,"Theta, 8 s",sub-003,2,451.04,1
+full,B,"Theta, 8 s",sub-003,2,480.0,0
+full,B,"Theta, 8 s",sub-003,2,500.44,1
+full,B,"Theta, 8 s",sub-003,2,515.44,0
+full,B,"Theta, 8 s",sub-003,2,538.28,1
+full,B,"Theta, 8 s",sub-003,3,649.0,0
+full,B,"Theta, 8 s",sub-003,3,666.0,1
+full,B,"Theta, 8 s",sub-003,3,688.04,1
+full,B,"Theta, 8 s",sub-003,3,708.0,1
+full,B,"Theta, 8 s",sub-003,3,743.0,1
+full,B,"Theta, 8 s",sub-003,4,799.6,1
+full,B,"Theta, 8 s",sub-003,4,814.6,1
+full,B,"Theta, 8 s",sub-003,4,834.0,1
+full,B,"Theta, 8 s",sub-003,4,849.0,1
+full,B,"Theta, 8 s",sub-003,4,864.0,0
+full,A,"Theta, 8 s",sub-004,1,273.32,1
+full,A,"Theta, 8 s",sub-004,2,451.0,1
+full,A,"Theta, 8 s",sub-004,2,469.0,1
+full,A,"Theta, 8 s",sub-004,3,628.0,1
+full,A,"Theta, 8 s",sub-004,3,651.0,1
+full,A,"Theta, 8 s",sub-004,3,696.0,1
+full,A,"Theta, 8 s",sub-004,3,740.12,1
+full,A,"Theta, 8 s",sub-004,3,786.0,1
+full,A,"Theta, 8 s",sub-004,4,804.64,1
+full,A,"Theta, 8 s",sub-004,4,868.0,1
+full,B,"Theta, 8 s",sub-004,1,273.32,1
+full,B,"Theta, 8 s",sub-004,1,289.0,1
+full,B,"Theta, 8 s",sub-004,1,309.28,0
+full,B,"Theta, 8 s",sub-004,1,374.0,0
+full,B,"Theta, 8 s",sub-004,2,450.44,1
+full,B,"Theta, 8 s",sub-004,2,467.0,1
+full,B,"Theta, 8 s",sub-004,2,482.0,1
+full,B,"Theta, 8 s",sub-004,2,497.0,1
+full,B,"Theta, 8 s",sub-004,2,512.8,1
+full,B,"Theta, 8 s",sub-004,3,627.68,1
+full,B,"Theta, 8 s",sub-004,3,646.0,1
+full,B,"Theta, 8 s",sub-004,3,661.0,1
+full,B,"Theta, 8 s",sub-004,3,676.0,0
+full,B,"Theta, 8 s",sub-004,3,692.0,1
+full,B,"Theta, 8 s",sub-004,4,804.64,1
+full,B,"Theta, 8 s",sub-004,4,853.0,1
+full,B,"Theta, 8 s",sub-004,4,868.0,1
+full,B,"Theta, 8 s",sub-004,4,884.0,1
+full,B,"Theta, 8 s",sub-004,4,899.0,1
+full,B,"Theta, 8 s",sub-005,1,446.0,0
+full,B,"Theta, 8 s",sub-005,1,478.0,0
+full,A,"Theta, 8 s",sub-006,2,618.32,0
+full,B,"Theta, 8 s",sub-006,1,440.32,0
+full,B,"Theta, 8 s",sub-006,2,618.32,0
+full,B,"Theta, 8 s",sub-006,3,795.0,1
+full,B,"Theta, 8 s",sub-006,4,1055.0,1
+full,A,"Theta, 8 s",sub-007,1,263.88,1
+full,A,"Theta, 8 s",sub-007,2,479.0,1
+full,A,"Theta, 8 s",sub-007,2,571.0,0
+full,A,"Theta, 8 s",sub-007,2,586.16,1
+full,A,"Theta, 8 s",sub-007,3,618.24,1
+full,A,"Theta, 8 s",sub-007,3,635.44,1
+full,A,"Theta, 8 s",sub-007,3,678.0,1
+full,A,"Theta, 8 s",sub-007,3,730.2,1
+full,A,"Theta, 8 s",sub-007,4,794.12,0
+full,A,"Theta, 8 s",sub-007,4,862.0,1
+full,B,"Theta, 8 s",sub-007,1,263.88,1
+full,B,"Theta, 8 s",sub-007,1,283.0,1
+full,B,"Theta, 8 s",sub-007,1,308.0,0
+full,B,"Theta, 8 s",sub-007,1,331.0,1
+full,B,"Theta, 8 s",sub-007,1,346.2,1
+full,B,"Theta, 8 s",sub-007,2,439.92,0
+full,B,"Theta, 8 s",sub-007,2,462.08,0
+full,B,"Theta, 8 s",sub-007,2,477.08,1
+full,B,"Theta, 8 s",sub-007,2,492.08,0
+full,B,"Theta, 8 s",sub-007,2,507.08,0
+full,B,"Theta, 8 s",sub-007,3,617.72,1
+full,B,"Theta, 8 s",sub-007,3,632.72,0
+full,B,"Theta, 8 s",sub-007,3,659.0,0
+full,B,"Theta, 8 s",sub-007,3,675.0,0
+full,B,"Theta, 8 s",sub-007,3,690.0,1
+full,B,"Theta, 8 s",sub-007,4,794.12,0
+full,B,"Theta, 8 s",sub-007,4,809.12,1
+full,B,"Theta, 8 s",sub-007,4,824.12,0
+full,B,"Theta, 8 s",sub-007,4,839.12,0
+full,B,"Theta, 8 s",sub-007,4,854.12,1
+full,B,"Theta, 8 s",sub-008,1,285.36,1
+full,B,"Theta, 8 s",sub-008,1,300.36,0
+full,B,"Theta, 8 s",sub-008,1,377.76,1
+full,B,"Theta, 8 s",sub-008,1,425.0,0
+full,B,"Theta, 8 s",sub-008,1,451.0,1
+full,B,"Theta, 8 s",sub-008,2,509.0,1
+full,B,"Theta, 8 s",sub-008,2,524.0,1
+full,B,"Theta, 8 s",sub-008,2,543.0,1
+full,B,"Theta, 8 s",sub-008,2,578.68,0
+full,B,"Theta, 8 s",sub-008,2,594.8,0
+full,B,"Theta, 8 s",sub-008,3,640.0,1
+full,B,"Theta, 8 s",sub-008,3,656.0,0
+full,B,"Theta, 8 s",sub-008,3,676.0,0
+full,B,"Theta, 8 s",sub-008,3,712.0,1
+full,B,"Theta, 8 s",sub-008,3,790.0,1
+full,B,"Theta, 8 s",sub-008,4,816.52,1
+full,B,"Theta, 8 s",sub-008,4,831.52,1
+full,B,"Theta, 8 s",sub-008,4,847.28,0
+full,B,"Theta, 8 s",sub-008,4,887.68,1
+full,B,"Theta, 8 s",sub-008,4,928.0,1
+full,A,"Theta, 8 s",sub-009,3,763.0,0
+full,B,"Theta, 8 s",sub-009,1,449.0,1
+full,B,"Theta, 8 s",sub-009,2,602.0,1
+full,B,"Theta, 8 s",sub-009,2,626.6,0
+full,B,"Theta, 8 s",sub-009,3,758.0,0
+full,B,"Theta, 8 s",sub-010,4,806.72,1
+full,B,"Theta, 8 s",sub-011,2,535.72,0
+full,A,"Theta, 8 s",sub-012,4,1001.68,0
+full,B,"Theta, 8 s",sub-012,1,523.04,1
+full,B,"Theta, 8 s",sub-012,2,571.0,1
+full,B,"Theta, 8 s",sub-012,2,604.92,0
+full,B,"Theta, 8 s",sub-012,2,707.0,1
+full,B,"Theta, 8 s",sub-012,3,817.44,1
+full,B,"Theta, 8 s",sub-012,3,874.0,1
+full,B,"Theta, 8 s",sub-012,4,891.88,0
+full,B,"Theta, 8 s",sub-012,4,909.0,0
+full,B,"Theta, 8 s",sub-012,4,934.0,1
+full,B,"Theta, 8 s",sub-012,4,955.0,0
+full,B,"Theta, 8 s",sub-012,4,975.0,1
+full,A,"Theta, 8 s",sub-014,1,325.0,1
+full,B,"Theta, 8 s",sub-014,1,245.0,0
+full,B,"Theta, 8 s",sub-014,1,260.0,1
+full,B,"Theta, 8 s",sub-014,1,279.0,1
+full,B,"Theta, 8 s",sub-014,1,318.0,1
+full,B,"Theta, 8 s",sub-014,1,371.0,1
+full,B,"Theta, 8 s",sub-014,2,490.0,1
+full,B,"Theta, 8 s",sub-014,2,555.0,0
+full,B,"Theta, 8 s",sub-014,2,573.0,0
+full,B,"Theta, 8 s",sub-014,3,705.0,0
+full,B,"Theta, 8 s",sub-014,3,720.04,0
+full,B,"Theta, 8 s",sub-014,3,756.0,0
+full,B,"Theta, 8 s",sub-014,4,815.0,0
+full,B,"Theta, 8 s",sub-014,4,838.0,0
+full,B,"Theta, 8 s",sub-014,4,938.0,1
+full,A,"Theta, 8 s",sub-015,1,279.88,1
+full,B,"Theta, 8 s",sub-015,1,279.88,1
+full,B,"Theta, 8 s",sub-015,2,457.0,1
+full,B,"Theta, 8 s",sub-015,3,638.0,1
+full,B,"Theta, 8 s",sub-015,3,762.52,1
+full,B,"Theta, 8 s",sub-015,4,811.16,1
+full,B,"Theta, 8 s",sub-015,4,936.0,0
+full,A,"Theta, 8 s",sub-016,1,258.52,1
+full,A,"Theta, 8 s",sub-016,3,613.0,1
+full,B,"Theta, 8 s",sub-016,1,258.52,1
+full,B,"Theta, 8 s",sub-016,1,313.0,1
+full,B,"Theta, 8 s",sub-016,2,460.0,1
+full,B,"Theta, 8 s",sub-016,2,485.0,1
+full,B,"Theta, 8 s",sub-016,2,504.0,1
+full,B,"Theta, 8 s",sub-016,2,536.0,1
+full,B,"Theta, 8 s",sub-016,2,581.0,1
+full,B,"Theta, 8 s",sub-016,3,612.88,1
+full,B,"Theta, 8 s",sub-016,3,650.0,1
+full,B,"Theta, 8 s",sub-016,3,665.0,1
+full,B,"Theta, 8 s",sub-016,3,686.0,0
+full,B,"Theta, 8 s",sub-016,3,717.0,1
+full,B,"Theta, 8 s",sub-016,4,793.0,1
+full,B,"Theta, 8 s",sub-016,4,815.0,1
+full,B,"Theta, 8 s",sub-016,4,848.0,1
+full,B,"Theta, 8 s",sub-016,4,892.0,1
+full,B,"Theta, 8 s",sub-016,4,959.0,1
+full,A,"Theta, 8 s",sub-018,3,653.44,1
+full,A,"Theta, 8 s",sub-018,3,668.44,1
+full,B,"Theta, 8 s",sub-018,1,346.0,1
+full,B,"Theta, 8 s",sub-018,2,600.0,1
+full,B,"Theta, 8 s",sub-018,3,637.0,0
+full,B,"Theta, 8 s",sub-018,3,652.0,1
+full,B,"Theta, 8 s",sub-018,3,667.08,1
+full,B,"Theta, 8 s",sub-018,3,682.08,0
+full,B,"Theta, 8 s",sub-018,3,697.08,1
+full,B,"Theta, 8 s",sub-018,4,808.0,0
+full,B,"Theta, 8 s",sub-019,2,633.0,1
+full,A,"Theta, 8 s",sub-020,1,292.72,1
+full,B,"Theta, 8 s",sub-020,1,292.72,1
+full,B,"Theta, 8 s",sub-020,3,796.0,0
+full,A,Universal Brain,sub-001,1,245.04,1
+full,A,Universal Brain,sub-001,1,260.04,1
+full,A,Universal Brain,sub-001,1,284.0,0
+full,A,Universal Brain,sub-001,1,300.0,0
+full,A,Universal Brain,sub-001,1,318.0,1
+full,A,Universal Brain,sub-001,1,333.0,0
+full,A,Universal Brain,sub-001,1,364.0,0
+full,A,Universal Brain,sub-001,1,402.0,0
+full,A,Universal Brain,sub-001,2,422.12,0
+full,A,Universal Brain,sub-001,2,437.24,1
+full,B,Universal Brain,sub-001,1,286.0,0
+full,B,Universal Brain,sub-001,2,487.0,1
+full,B,Universal Brain,sub-001,2,513.0,1
+full,B,Universal Brain,sub-001,2,548.52,1
+full,B,Universal Brain,sub-001,2,585.6,0
+full,B,Universal Brain,sub-001,3,741.68,1
+full,B,Universal Brain,sub-001,3,763.0,1
+full,B,Universal Brain,sub-001,4,804.0,1
+full,B,Universal Brain,sub-001,4,860.0,1
+full,B,Universal Brain,sub-001,4,906.0,0
+full,B,Universal Brain,sub-001,4,924.0,1
+full,A,Universal Brain,sub-002,1,239.88,0
+full,A,Universal Brain,sub-002,1,271.0,1
+full,A,Universal Brain,sub-002,1,286.0,0
+full,A,Universal Brain,sub-002,1,313.04,1
+full,A,Universal Brain,sub-002,1,347.0,0
+full,A,Universal Brain,sub-002,1,391.0,1
+full,A,Universal Brain,sub-002,1,406.0,0
+full,A,Universal Brain,sub-002,2,438.0,1
+full,A,Universal Brain,sub-002,2,471.0,1
+full,A,Universal Brain,sub-002,2,504.12,1
+full,B,Universal Brain,sub-002,3,686.0,0
+full,B,Universal Brain,sub-002,3,742.08,1
+full,B,Universal Brain,sub-002,4,774.28,1
+full,B,Universal Brain,sub-002,4,886.08,1
+full,B,Universal Brain,sub-002,4,905.0,1
+full,A,Universal Brain,sub-003,1,268.28,0
+full,A,Universal Brain,sub-003,1,283.28,1
+full,A,Universal Brain,sub-003,1,298.28,1
+full,A,Universal Brain,sub-003,1,313.28,0
+full,A,Universal Brain,sub-003,1,328.28,1
+full,A,Universal Brain,sub-003,1,343.28,0
+full,A,Universal Brain,sub-003,1,358.28,0
+full,A,Universal Brain,sub-003,1,373.28,0
+full,A,Universal Brain,sub-003,1,389.4,1
+full,A,Universal Brain,sub-003,1,404.68,1
+full,B,Universal Brain,sub-003,1,268.28,0
+full,B,Universal Brain,sub-003,1,283.28,1
+full,B,Universal Brain,sub-003,1,298.28,1
+full,B,Universal Brain,sub-003,1,313.28,0
+full,B,Universal Brain,sub-003,1,328.28,1
+full,B,Universal Brain,sub-003,2,450.0,1
+full,B,Universal Brain,sub-003,2,465.0,1
+full,B,Universal Brain,sub-003,2,480.0,0
+full,B,Universal Brain,sub-003,2,495.0,1
+full,B,Universal Brain,sub-003,2,510.0,0
+full,B,Universal Brain,sub-003,3,622.56,1
+full,B,Universal Brain,sub-003,3,638.04,1
+full,B,Universal Brain,sub-003,3,682.28,1
+full,B,Universal Brain,sub-003,3,697.44,1
+full,B,Universal Brain,sub-003,3,712.44,1
+full,B,Universal Brain,sub-003,4,799.6,1
+full,B,Universal Brain,sub-003,4,814.6,1
+full,B,Universal Brain,sub-003,4,829.96,1
+full,B,Universal Brain,sub-003,4,844.96,1
+full,B,Universal Brain,sub-003,4,860.12,1
+full,A,Universal Brain,sub-004,1,273.32,1
+full,A,Universal Brain,sub-004,1,288.32,1
+full,A,Universal Brain,sub-004,1,303.44,1
+full,A,Universal Brain,sub-004,1,425.0,1
+full,A,Universal Brain,sub-004,2,453.16,1
+full,A,Universal Brain,sub-004,2,496.12,1
+full,A,Universal Brain,sub-004,2,538.0,1
+full,A,Universal Brain,sub-004,2,554.0,1
+full,A,Universal Brain,sub-004,2,569.04,1
+full,A,Universal Brain,sub-004,2,612.0,1
+full,A,Universal Brain,sub-005,3,732.0,1
+full,A,Universal Brain,sub-005,3,803.0,1
+full,A,Universal Brain,sub-005,3,836.0,1
+full,A,Universal Brain,sub-005,4,866.0,0
+full,A,Universal Brain,sub-005,4,905.0,1
+full,A,Universal Brain,sub-005,4,927.0,0
+full,A,Universal Brain,sub-005,4,957.0,1
+full,A,Universal Brain,sub-005,4,972.0,1
+full,A,Universal Brain,sub-006,1,440.32,0
+full,A,Universal Brain,sub-006,1,467.0,1
+full,A,Universal Brain,sub-006,1,482.0,0
+full,A,Universal Brain,sub-006,1,497.0,1
+full,A,Universal Brain,sub-006,1,520.0,0
+full,A,Universal Brain,sub-006,1,537.04,0
+full,A,Universal Brain,sub-006,1,553.0,0
+full,A,Universal Brain,sub-006,1,568.0,0
+full,A,Universal Brain,sub-006,1,583.0,0
+full,A,Universal Brain,sub-006,1,607.0,0
+full,B,Universal Brain,sub-006,1,483.0,0
+full,B,Universal Brain,sub-006,1,502.0,1
+full,B,Universal Brain,sub-006,1,539.0,0
+full,B,Universal Brain,sub-006,1,572.0,1
+full,B,Universal Brain,sub-006,2,618.32,0
+full,B,Universal Brain,sub-006,2,654.0,0
+full,B,Universal Brain,sub-006,2,707.4,1
+full,B,Universal Brain,sub-006,2,755.0,0
+full,B,Universal Brain,sub-006,3,794.52,1
+full,B,Universal Brain,sub-006,3,861.0,0
+full,B,Universal Brain,sub-006,3,882.0,1
+full,B,Universal Brain,sub-006,3,897.0,1
+full,B,Universal Brain,sub-006,3,956.0,0
+full,B,Universal Brain,sub-006,4,1025.0,1
+full,B,Universal Brain,sub-006,4,1040.0,0
+full,B,Universal Brain,sub-006,4,1055.0,1
+full,B,Universal Brain,sub-006,4,1074.0,1
+full,B,Universal Brain,sub-006,4,1094.0,1
+full,A,Universal Brain,sub-007,1,263.88,1
+full,A,Universal Brain,sub-007,1,278.88,0
+full,A,Universal Brain,sub-007,1,293.88,0
+full,A,Universal Brain,sub-007,1,308.88,0
+full,A,Universal Brain,sub-007,1,323.88,0
+full,A,Universal Brain,sub-007,1,338.92,0
+full,A,Universal Brain,sub-007,1,355.0,0
+full,A,Universal Brain,sub-007,1,370.0,0
+full,A,Universal Brain,sub-007,1,403.0,0
+full,A,Universal Brain,sub-007,1,420.0,1
+full,B,Universal Brain,sub-007,1,263.88,1
+full,B,Universal Brain,sub-007,1,278.88,0
+full,B,Universal Brain,sub-007,1,293.88,0
+full,B,Universal Brain,sub-007,1,308.88,0
+full,B,Universal Brain,sub-007,1,344.36,1
+full,B,Universal Brain,sub-007,2,439.92,0
+full,B,Universal Brain,sub-007,2,591.0,1
+full,B,Universal Brain,sub-007,3,617.72,1
+full,B,Universal Brain,sub-007,3,632.72,0
+full,B,Universal Brain,sub-007,3,647.72,0
+full,B,Universal Brain,sub-007,3,662.72,0
+full,B,Universal Brain,sub-007,3,677.72,1
+full,B,Universal Brain,sub-007,4,794.12,0
+full,B,Universal Brain,sub-007,4,848.16,1
+full,B,Universal Brain,sub-007,4,863.16,0
+full,B,Universal Brain,sub-007,4,878.16,1
+full,B,Universal Brain,sub-007,4,899.2,1
+full,A,Universal Brain,sub-008,1,285.36,1
+full,A,Universal Brain,sub-008,1,300.36,0
+full,A,Universal Brain,sub-008,1,315.36,0
+full,A,Universal Brain,sub-008,1,332.28,1
+full,A,Universal Brain,sub-008,1,347.68,0
+full,A,Universal Brain,sub-008,1,362.68,1
+full,A,Universal Brain,sub-008,1,377.76,1
+full,A,Universal Brain,sub-008,1,393.0,0
+full,A,Universal Brain,sub-008,1,408.0,1
+full,A,Universal Brain,sub-008,1,434.0,1
+full,B,Universal Brain,sub-008,1,285.36,1
+full,B,Universal Brain,sub-008,1,300.36,0
+full,B,Universal Brain,sub-008,1,315.36,0
+full,B,Universal Brain,sub-008,1,332.28,1
+full,B,Universal Brain,sub-008,1,362.0,1
+full,B,Universal Brain,sub-008,2,463.04,0
+full,B,Universal Brain,sub-008,2,479.0,1
+full,B,Universal Brain,sub-008,2,498.0,1
+full,B,Universal Brain,sub-008,2,513.0,1
+full,B,Universal Brain,sub-008,2,528.0,1
+full,B,Universal Brain,sub-008,3,639.16,1
+full,B,Universal Brain,sub-008,3,673.0,1
+full,B,Universal Brain,sub-008,3,711.0,1
+full,B,Universal Brain,sub-008,3,738.0,1
+full,B,Universal Brain,sub-008,3,781.0,0
+full,B,Universal Brain,sub-008,4,816.52,1
+full,B,Universal Brain,sub-008,4,831.52,1
+full,B,Universal Brain,sub-008,4,860.12,1
+full,B,Universal Brain,sub-008,4,875.92,0
+full,B,Universal Brain,sub-008,4,890.92,0
+full,A,Universal Brain,sub-009,3,808.0,1
+full,A,Universal Brain,sub-009,4,861.0,0
+full,A,Universal Brain,sub-010,1,275.36,0
+full,A,Universal Brain,sub-010,1,290.44,0
+full,A,Universal Brain,sub-010,1,305.44,1
+full,A,Universal Brain,sub-010,1,320.44,0
+full,A,Universal Brain,sub-010,1,335.44,0
+full,A,Universal Brain,sub-010,1,350.44,1
+full,A,Universal Brain,sub-010,1,365.44,1
+full,A,Universal Brain,sub-010,1,380.44,0
+full,A,Universal Brain,sub-010,1,395.44,1
+full,A,Universal Brain,sub-010,1,410.44,0
+full,B,Universal Brain,sub-010,1,275.36,0
+full,B,Universal Brain,sub-010,1,290.44,0
+full,B,Universal Brain,sub-010,1,305.44,1
+full,B,Universal Brain,sub-010,1,327.0,0
+full,B,Universal Brain,sub-010,1,345.0,1
+full,B,Universal Brain,sub-010,2,452.48,0
+full,B,Universal Brain,sub-010,2,467.48,0
+full,B,Universal Brain,sub-010,2,482.88,0
+full,B,Universal Brain,sub-010,2,498.04,0
+full,B,Universal Brain,sub-010,2,517.0,0
+full,B,Universal Brain,sub-010,3,629.6,1
+full,B,Universal Brain,sub-010,3,644.6,0
+full,B,Universal Brain,sub-010,3,664.0,1
+full,B,Universal Brain,sub-010,3,679.0,0
+full,B,Universal Brain,sub-010,3,694.0,0
+full,B,Universal Brain,sub-010,4,806.72,1
+full,B,Universal Brain,sub-010,4,821.72,1
+full,B,Universal Brain,sub-010,4,836.72,1
+full,B,Universal Brain,sub-010,4,851.72,1
+full,B,Universal Brain,sub-010,4,866.72,1
+full,A,Universal Brain,sub-011,1,357.4,1
+full,A,Universal Brain,sub-011,1,374.2,1
+full,A,Universal Brain,sub-011,1,392.84,0
+full,A,Universal Brain,sub-011,1,409.84,1
+full,A,Universal Brain,sub-011,1,427.8,1
+full,A,Universal Brain,sub-011,1,445.8,0
+full,A,Universal Brain,sub-011,1,463.56,1
+full,A,Universal Brain,sub-011,1,481.48,0
+full,A,Universal Brain,sub-011,1,500.64,1
+full,A,Universal Brain,sub-011,2,535.72,0
+full,B,Universal Brain,sub-011,1,357.4,1
+full,B,Universal Brain,sub-011,1,404.08,1
+full,B,Universal Brain,sub-011,1,421.8,0
+full,B,Universal Brain,sub-011,1,440.92,0
+full,B,Universal Brain,sub-011,1,458.44,0
+full,B,Universal Brain,sub-011,2,535.72,0
+full,B,Universal Brain,sub-011,2,553.72,1
+full,B,Universal Brain,sub-011,2,569.44,0
+full,B,Universal Brain,sub-011,3,711.6,1
+full,B,Universal Brain,sub-011,3,778.32,1
+full,B,Universal Brain,sub-011,3,825.44,1
+full,B,Universal Brain,sub-011,3,842.92,0
+full,B,Universal Brain,sub-011,4,999.64,0
+full,B,Universal Brain,sub-011,4,1017.72,0
+full,B,Universal Brain,sub-011,4,1032.76,1
+full,A,Universal Brain,sub-012,1,361.16,0
+full,A,Universal Brain,sub-012,1,441.96,0
+full,A,Universal Brain,sub-012,2,568.0,1
+full,A,Universal Brain,sub-012,2,583.0,0
+full,A,Universal Brain,sub-012,3,714.76,0
+full,A,Universal Brain,sub-012,3,792.36,1
+full,A,Universal Brain,sub-012,3,842.68,0
+full,A,Universal Brain,sub-012,3,868.36,1
+full,A,Universal Brain,sub-012,4,891.88,0
+full,A,Universal Brain,sub-012,4,950.0,0
+full,B,Universal Brain,sub-012,2,578.0,0
+full,B,Universal Brain,sub-012,3,792.36,1
+full,B,Universal Brain,sub-012,3,868.36,1
+full,B,Universal Brain,sub-012,4,895.44,0
+full,A,Universal Brain,sub-014,1,245.0,0
+full,A,Universal Brain,sub-014,1,260.0,1
+full,A,Universal Brain,sub-014,1,279.0,1
+full,A,Universal Brain,sub-014,1,294.0,0
+full,A,Universal Brain,sub-014,1,309.0,0
+full,A,Universal Brain,sub-014,1,326.0,1
+full,A,Universal Brain,sub-014,1,341.92,0
+full,A,Universal Brain,sub-014,1,356.92,1
+full,A,Universal Brain,sub-014,1,372.6,0
+full,A,Universal Brain,sub-014,1,387.6,0
+full,B,Universal Brain,sub-014,1,329.0,0
+full,B,Universal Brain,sub-014,1,363.0,1
+full,B,Universal Brain,sub-014,1,386.0,0
+full,B,Universal Brain,sub-014,2,456.0,1
+full,B,Universal Brain,sub-014,2,478.0,1
+full,B,Universal Brain,sub-014,2,493.0,0
+full,B,Universal Brain,sub-014,2,510.0,1
+full,B,Universal Brain,sub-014,2,533.0,1
+full,B,Universal Brain,sub-014,3,599.24,0
+full,B,Universal Brain,sub-014,3,614.24,0
+full,B,Universal Brain,sub-014,3,646.72,0
+full,B,Universal Brain,sub-014,3,690.0,1
+full,B,Universal Brain,sub-014,3,705.0,0
+full,B,Universal Brain,sub-014,4,795.0,0
+full,B,Universal Brain,sub-014,4,810.0,0
+full,B,Universal Brain,sub-014,4,842.0,0
+full,B,Universal Brain,sub-014,4,865.0,1
+full,B,Universal Brain,sub-014,4,888.0,1
+full,A,Universal Brain,sub-015,1,279.88,1
+full,A,Universal Brain,sub-015,1,299.0,1
+full,A,Universal Brain,sub-015,1,314.0,0
+full,A,Universal Brain,sub-015,1,329.0,1
+full,A,Universal Brain,sub-015,1,344.0,1
+full,A,Universal Brain,sub-015,1,359.0,0
+full,A,Universal Brain,sub-015,1,374.32,0
+full,A,Universal Brain,sub-015,1,389.32,1
+full,A,Universal Brain,sub-015,1,404.32,0
+full,A,Universal Brain,sub-015,1,419.32,1
+full,B,Universal Brain,sub-015,1,279.88,1
+full,B,Universal Brain,sub-015,1,322.0,1
+full,B,Universal Brain,sub-015,2,457.0,1
+full,B,Universal Brain,sub-015,2,478.0,1
+full,B,Universal Brain,sub-015,2,512.0,0
+full,B,Universal Brain,sub-015,2,602.0,1
+full,B,Universal Brain,sub-015,3,651.0,1
+full,B,Universal Brain,sub-015,3,723.0,1
+full,B,Universal Brain,sub-015,3,745.04,0
+full,B,Universal Brain,sub-015,3,761.0,0
+full,B,Universal Brain,sub-015,3,780.0,1
+full,B,Universal Brain,sub-015,4,811.16,1
+full,A,Universal Brain,sub-016,1,258.52,1
+full,A,Universal Brain,sub-016,1,363.0,1
+full,A,Universal Brain,sub-016,1,420.0,0
+full,A,Universal Brain,sub-016,2,438.0,1
+full,A,Universal Brain,sub-016,2,460.0,1
+full,A,Universal Brain,sub-016,2,481.0,1
+full,A,Universal Brain,sub-016,2,497.0,0
+full,A,Universal Brain,sub-016,2,549.0,1
+full,A,Universal Brain,sub-016,2,574.0,1
+full,A,Universal Brain,sub-016,2,589.0,1
+full,A,Universal Brain,sub-018,1,273.24,0
+full,A,Universal Brain,sub-018,1,307.8,0
+full,A,Universal Brain,sub-018,1,342.0,1
+full,A,Universal Brain,sub-018,1,360.4,0
+full,A,Universal Brain,sub-018,1,389.0,0
+full,A,Universal Brain,sub-018,2,450.32,0
+full,A,Universal Brain,sub-018,3,628.0,1
+full,A,Universal Brain,sub-018,3,646.0,1
+full,A,Universal Brain,sub-018,3,661.24,1
+full,A,Universal Brain,sub-018,3,676.24,0
+full,B,Universal Brain,sub-018,3,632.0,1
+full,B,Universal Brain,sub-018,3,649.0,0
+full,B,Universal Brain,sub-018,3,664.0,1
+full,B,Universal Brain,sub-018,3,679.0,0
+full,B,Universal Brain,sub-018,3,694.0,0
+full,A,Universal Brain,sub-019,1,491.0,0
+full,A,Universal Brain,sub-020,1,292.72,1
+full,A,Universal Brain,sub-020,1,307.72,0
+full,A,Universal Brain,sub-020,1,322.72,0
+full,A,Universal Brain,sub-020,1,351.84,0
+full,A,Universal Brain,sub-020,1,380.0,1
+full,A,Universal Brain,sub-020,1,410.0,0
+full,A,Universal Brain,sub-020,1,425.0,0
+full,A,Universal Brain,sub-020,1,440.0,0
+full,A,Universal Brain,sub-020,1,455.0,0
+full,A,Universal Brain,sub-020,2,475.0,1
+full,B,Universal Brain,sub-020,1,292.72,1
+full,B,Universal Brain,sub-020,3,753.0,0
+full,B,Universal Brain,sub-020,4,948.0,1
+full,A,Blink counter,sub-001,1,245.04,1
+full,A,Blink counter,sub-001,1,260.04,1
+full,A,Blink counter,sub-001,1,282.0,0
+full,A,Blink counter,sub-001,1,312.0,1
+full,A,Blink counter,sub-001,1,331.0,0
+full,A,Blink counter,sub-001,1,366.0,1
+full,A,Blink counter,sub-001,1,401.0,1
+full,A,Blink counter,sub-001,2,428.0,0
+full,A,Blink counter,sub-001,2,444.76,1
+full,A,Blink counter,sub-001,2,461.0,1
+full,B,Blink counter,sub-001,2,482.2,1
+full,B,Blink counter,sub-001,2,541.0,1
+full,B,Blink counter,sub-001,3,646.32,1
+full,B,Blink counter,sub-001,3,663.0,1
+full,B,Blink counter,sub-001,4,788.0,1
+full,B,Blink counter,sub-001,4,803.24,1
+full,B,Blink counter,sub-001,4,818.24,0
+full,B,Blink counter,sub-001,4,834.08,1
+full,B,Blink counter,sub-001,4,855.0,1
+full,A,Blink counter,sub-002,1,241.0,1
+full,A,Blink counter,sub-002,1,268.32,1
+full,A,Blink counter,sub-002,1,294.0,1
+full,A,Blink counter,sub-002,1,313.04,1
+full,A,Blink counter,sub-002,1,338.0,1
+full,A,Blink counter,sub-002,1,354.0,1
+full,A,Blink counter,sub-002,1,379.32,1
+full,A,Blink counter,sub-002,1,394.32,1
+full,A,Blink counter,sub-002,2,418.0,1
+full,A,Blink counter,sub-002,2,433.0,1
+full,B,Blink counter,sub-002,1,273.0,1
+full,B,Blink counter,sub-002,2,420.0,1
+full,B,Blink counter,sub-002,2,437.0,1
+full,B,Blink counter,sub-002,2,475.16,1
+full,B,Blink counter,sub-002,2,503.12,1
+full,B,Blink counter,sub-002,2,549.04,1
+full,B,Blink counter,sub-002,3,604.0,1
+full,B,Blink counter,sub-002,3,622.0,1
+full,B,Blink counter,sub-002,3,640.08,1
+full,B,Blink counter,sub-002,3,655.08,1
+full,B,Blink counter,sub-002,3,671.0,1
+full,B,Blink counter,sub-002,4,771.2,1
+full,B,Blink counter,sub-002,4,786.2,1
+full,B,Blink counter,sub-002,4,802.0,1
+full,B,Blink counter,sub-002,4,818.12,1
+full,B,Blink counter,sub-002,4,834.0,1
+full,A,Blink counter,sub-003,1,268.28,0
+full,A,Blink counter,sub-003,1,283.28,1
+full,A,Blink counter,sub-003,1,299.0,1
+full,A,Blink counter,sub-003,1,314.16,1
+full,A,Blink counter,sub-003,1,329.16,1
+full,A,Blink counter,sub-003,1,344.36,1
+full,A,Blink counter,sub-003,1,360.0,1
+full,A,Blink counter,sub-003,1,375.0,0
+full,A,Blink counter,sub-003,1,391.92,1
+full,A,Blink counter,sub-003,1,406.92,1
+full,B,Blink counter,sub-003,1,284.0,1
+full,B,Blink counter,sub-003,1,395.16,1
+full,B,Blink counter,sub-003,2,448.84,1
+full,B,Blink counter,sub-003,2,481.28,1
+full,B,Blink counter,sub-003,2,497.0,1
+full,B,Blink counter,sub-003,2,512.0,1
+full,B,Blink counter,sub-003,2,554.0,1
+full,B,Blink counter,sub-003,3,638.04,1
+full,B,Blink counter,sub-003,3,654.32,1
+full,B,Blink counter,sub-003,3,676.0,1
+full,B,Blink counter,sub-003,3,692.0,1
+full,B,Blink counter,sub-003,3,709.08,1
+full,B,Blink counter,sub-003,4,804.56,1
+full,B,Blink counter,sub-003,4,819.56,1
+full,B,Blink counter,sub-003,4,835.24,0
+full,B,Blink counter,sub-003,4,852.08,1
+full,B,Blink counter,sub-003,4,874.0,1
+full,A,Blink counter,sub-004,1,273.32,1
+full,A,Blink counter,sub-004,1,288.32,1
+full,A,Blink counter,sub-004,1,303.44,1
+full,A,Blink counter,sub-004,1,319.0,1
+full,A,Blink counter,sub-004,1,338.0,0
+full,A,Blink counter,sub-004,1,354.6,1
+full,A,Blink counter,sub-004,1,369.96,1
+full,A,Blink counter,sub-004,1,387.0,1
+full,A,Blink counter,sub-004,1,402.24,1
+full,A,Blink counter,sub-004,1,417.24,1
+full,B,Blink counter,sub-004,1,273.32,1
+full,B,Blink counter,sub-004,1,404.0,1
+full,B,Blink counter,sub-004,2,450.44,1
+full,B,Blink counter,sub-004,2,468.0,1
+full,B,Blink counter,sub-004,2,487.0,1
+full,B,Blink counter,sub-004,2,522.16,1
+full,B,Blink counter,sub-004,2,537.16,1
+full,B,Blink counter,sub-004,3,627.68,1
+full,B,Blink counter,sub-004,3,645.04,1
+full,B,Blink counter,sub-004,3,662.0,1
+full,B,Blink counter,sub-004,3,678.04,1
+full,B,Blink counter,sub-004,3,693.04,1
+full,B,Blink counter,sub-004,4,804.64,1
+full,B,Blink counter,sub-004,4,847.0,1
+full,B,Blink counter,sub-004,4,862.0,1
+full,B,Blink counter,sub-004,4,882.0,1
+full,B,Blink counter,sub-004,4,915.0,1
+full,A,Blink counter,sub-005,1,316.72,1
+full,A,Blink counter,sub-005,1,381.0,1
+full,A,Blink counter,sub-005,1,402.0,1
+full,A,Blink counter,sub-005,2,535.0,1
+full,A,Blink counter,sub-005,2,628.0,0
+full,A,Blink counter,sub-005,2,653.0,1
+full,A,Blink counter,sub-005,3,761.88,0
+full,A,Blink counter,sub-005,3,781.0,0
+full,A,Blink counter,sub-005,3,819.52,1
+full,A,Blink counter,sub-005,4,881.0,1
+full,B,Blink counter,sub-005,1,317.0,1
+full,B,Blink counter,sub-005,1,384.2,1
+full,A,Blink counter,sub-006,1,513.0,1
+full,A,Blink counter,sub-006,1,550.0,1
+full,A,Blink counter,sub-006,1,570.0,1
+full,A,Blink counter,sub-006,1,588.0,1
+full,A,Blink counter,sub-006,2,618.32,0
+full,A,Blink counter,sub-006,2,639.0,1
+full,A,Blink counter,sub-006,2,675.0,1
+full,A,Blink counter,sub-006,2,693.0,1
+full,A,Blink counter,sub-006,2,729.0,1
+full,A,Blink counter,sub-006,2,753.0,1
+full,B,Blink counter,sub-006,1,572.0,1
+full,B,Blink counter,sub-006,2,618.32,0
+full,B,Blink counter,sub-006,3,794.52,1
+full,B,Blink counter,sub-006,3,882.0,1
+full,B,Blink counter,sub-006,3,899.32,1
+full,B,Blink counter,sub-006,3,916.0,1
+full,B,Blink counter,sub-006,3,963.0,1
+full,B,Blink counter,sub-006,4,1046.0,1
+full,B,Blink counter,sub-006,4,1061.0,1
+full,B,Blink counter,sub-006,4,1076.0,1
+full,B,Blink counter,sub-006,4,1130.0,1
+full,A,Blink counter,sub-007,1,263.88,1
+full,A,Blink counter,sub-007,1,283.0,1
+full,A,Blink counter,sub-007,1,298.0,1
+full,A,Blink counter,sub-007,1,313.0,1
+full,A,Blink counter,sub-007,1,331.0,1
+full,A,Blink counter,sub-007,1,346.2,1
+full,A,Blink counter,sub-007,1,365.0,1
+full,A,Blink counter,sub-007,1,400.0,1
+full,A,Blink counter,sub-007,1,417.16,1
+full,A,Blink counter,sub-007,1,432.16,0
+full,B,Blink counter,sub-007,1,292.0,1
+full,B,Blink counter,sub-007,1,344.36,1
+full,B,Blink counter,sub-007,3,617.72,1
+full,B,Blink counter,sub-007,3,634.32,1
+full,B,Blink counter,sub-007,3,737.36,1
+full,B,Blink counter,sub-007,4,794.12,0
+full,B,Blink counter,sub-007,4,850.4,1
+full,B,Blink counter,sub-007,4,872.0,1
+full,B,Blink counter,sub-007,4,899.2,1
+full,B,Blink counter,sub-007,4,931.2,1
+full,A,Blink counter,sub-008,1,285.36,1
+full,A,Blink counter,sub-008,1,300.36,0
+full,A,Blink counter,sub-008,1,315.36,0
+full,A,Blink counter,sub-008,1,337.72,0
+full,A,Blink counter,sub-008,1,361.04,1
+full,A,Blink counter,sub-008,1,393.0,0
+full,A,Blink counter,sub-008,1,410.88,0
+full,A,Blink counter,sub-008,1,427.0,0
+full,A,Blink counter,sub-008,1,443.0,1
+full,A,Blink counter,sub-008,2,463.04,0
+full,B,Blink counter,sub-008,1,285.36,1
+full,B,Blink counter,sub-008,1,362.0,1
+full,B,Blink counter,sub-008,1,452.32,1
+full,B,Blink counter,sub-008,2,519.92,0
+full,B,Blink counter,sub-008,2,534.92,1
+full,B,Blink counter,sub-008,2,589.92,1
+full,B,Blink counter,sub-008,2,611.0,1
+full,B,Blink counter,sub-008,2,627.0,1
+full,B,Blink counter,sub-008,3,642.0,1
+full,B,Blink counter,sub-008,3,674.56,1
+full,B,Blink counter,sub-008,3,777.0,1
+full,B,Blink counter,sub-008,4,816.52,1
+full,B,Blink counter,sub-008,4,840.0,1
+full,B,Blink counter,sub-008,4,863.0,1
+full,B,Blink counter,sub-008,4,880.0,1
+full,B,Blink counter,sub-008,4,901.0,1
+full,A,Blink counter,sub-009,1,327.2,1
+full,A,Blink counter,sub-009,1,344.0,0
+full,A,Blink counter,sub-009,1,368.0,0
+full,A,Blink counter,sub-009,1,390.0,1
+full,A,Blink counter,sub-009,1,409.0,1
+full,A,Blink counter,sub-009,1,424.0,1
+full,A,Blink counter,sub-009,1,442.0,1
+full,A,Blink counter,sub-009,1,457.0,1
+full,A,Blink counter,sub-009,1,472.0,1
+full,A,Blink counter,sub-009,2,504.28,1
+full,B,Blink counter,sub-009,1,391.0,1
+full,B,Blink counter,sub-009,2,653.44,1
+full,B,Blink counter,sub-009,3,696.0,1
+full,B,Blink counter,sub-009,3,740.0,1
+full,B,Blink counter,sub-009,3,800.0,1
+full,B,Blink counter,sub-009,4,895.0,1
+full,A,Blink counter,sub-010,1,275.36,0
+full,A,Blink counter,sub-010,1,290.44,0
+full,A,Blink counter,sub-010,1,305.44,1
+full,A,Blink counter,sub-010,1,325.0,0
+full,A,Blink counter,sub-010,1,341.4,1
+full,A,Blink counter,sub-010,1,358.0,1
+full,A,Blink counter,sub-010,1,374.2,1
+full,A,Blink counter,sub-010,1,398.0,0
+full,A,Blink counter,sub-010,1,421.0,1
+full,A,Blink counter,sub-010,1,436.0,0
+full,B,Blink counter,sub-010,1,341.4,1
+full,B,Blink counter,sub-010,2,513.0,1
+full,B,Blink counter,sub-010,2,591.2,1
+full,B,Blink counter,sub-010,3,772.32,1
+full,A,Blink counter,sub-011,1,357.4,1
+full,A,Blink counter,sub-011,1,399.0,1
+full,A,Blink counter,sub-011,1,436.0,1
+full,A,Blink counter,sub-011,1,451.76,0
+full,A,Blink counter,sub-011,1,484.0,1
+full,A,Blink counter,sub-011,1,508.28,1
+full,A,Blink counter,sub-011,1,523.28,0
+full,A,Blink counter,sub-011,2,538.28,0
+full,A,Blink counter,sub-011,2,554.0,1
+full,A,Blink counter,sub-011,2,594.0,1
+full,B,Blink counter,sub-011,2,535.72,0
+full,B,Blink counter,sub-011,3,711.6,1
+full,B,Blink counter,sub-011,4,889.92,0
+full,A,Blink counter,sub-012,1,381.96,1
+full,A,Blink counter,sub-012,1,454.56,1
+full,A,Blink counter,sub-012,1,474.0,1
+full,A,Blink counter,sub-012,1,519.0,1
+full,A,Blink counter,sub-012,2,574.0,1
+full,A,Blink counter,sub-012,2,615.0,1
+full,A,Blink counter,sub-012,2,632.32,1
+full,A,Blink counter,sub-012,2,659.48,1
+full,A,Blink counter,sub-012,2,678.32,1
+full,A,Blink counter,sub-012,2,693.32,0
+full,B,Blink counter,sub-012,2,576.0,1
+full,B,Blink counter,sub-012,2,704.0,1
+full,B,Blink counter,sub-012,3,815.04,1
+full,B,Blink counter,sub-012,3,854.2,1
+full,B,Blink counter,sub-012,3,869.2,1
+full,B,Blink counter,sub-012,4,891.88,0
+full,B,Blink counter,sub-012,4,917.04,1
+full,B,Blink counter,sub-012,4,932.04,1
+full,B,Blink counter,sub-012,4,949.48,1
+full,B,Blink counter,sub-012,4,975.0,1
+full,A,Blink counter,sub-014,1,393.0,1
+full,A,Blink counter,sub-014,1,409.0,1
+full,A,Blink counter,sub-014,2,446.0,1
+full,A,Blink counter,sub-014,2,489.0,1
+full,A,Blink counter,sub-014,2,505.0,1
+full,A,Blink counter,sub-014,2,532.0,1
+full,A,Blink counter,sub-014,2,551.0,1
+full,A,Blink counter,sub-014,3,642.0,1
+full,A,Blink counter,sub-014,3,676.0,1
+full,A,Blink counter,sub-014,3,696.0,1
+full,B,Blink counter,sub-014,2,533.0,1
+full,B,Blink counter,sub-014,3,754.04,0
+full,A,Blink counter,sub-015,1,279.88,1
+full,A,Blink counter,sub-015,1,294.88,1
+full,A,Blink counter,sub-015,1,309.88,1
+full,A,Blink counter,sub-015,1,324.88,1
+full,A,Blink counter,sub-015,1,339.88,0
+full,A,Blink counter,sub-015,1,354.88,1
+full,A,Blink counter,sub-015,1,369.88,1
+full,A,Blink counter,sub-015,1,384.88,1
+full,A,Blink counter,sub-015,1,400.0,1
+full,A,Blink counter,sub-015,1,419.0,1
+full,B,Blink counter,sub-015,1,279.88,1
+full,B,Blink counter,sub-015,1,350.0,1
+full,B,Blink counter,sub-015,1,365.0,1
+full,B,Blink counter,sub-015,1,386.0,1
+full,B,Blink counter,sub-015,1,424.0,1
+full,B,Blink counter,sub-015,2,457.0,1
+full,B,Blink counter,sub-015,2,501.0,1
+full,B,Blink counter,sub-015,2,615.0,1
+full,B,Blink counter,sub-015,3,634.08,1
+full,B,Blink counter,sub-015,3,652.0,1
+full,B,Blink counter,sub-015,3,667.92,0
+full,B,Blink counter,sub-015,3,684.0,0
+full,B,Blink counter,sub-015,3,708.0,1
+full,B,Blink counter,sub-015,4,811.16,1
+full,B,Blink counter,sub-015,4,827.0,0
+full,B,Blink counter,sub-015,4,843.0,1
+full,B,Blink counter,sub-015,4,865.0,1
+full,B,Blink counter,sub-015,4,894.0,1
+full,A,Blink counter,sub-016,1,258.52,1
+full,A,Blink counter,sub-016,1,273.52,1
+full,A,Blink counter,sub-016,1,288.52,1
+full,A,Blink counter,sub-016,1,303.52,1
+full,A,Blink counter,sub-016,1,318.52,0
+full,A,Blink counter,sub-016,1,333.52,0
+full,A,Blink counter,sub-016,1,348.52,1
+full,A,Blink counter,sub-016,1,363.52,1
+full,A,Blink counter,sub-016,1,378.52,1
+full,A,Blink counter,sub-016,1,393.52,1
+full,B,Blink counter,sub-016,1,258.52,1
+full,B,Blink counter,sub-016,1,274.0,1
+full,B,Blink counter,sub-016,1,301.0,1
+full,B,Blink counter,sub-016,1,318.0,1
+full,B,Blink counter,sub-016,1,346.0,1
+full,B,Blink counter,sub-016,2,436.2,1
+full,B,Blink counter,sub-016,2,452.0,1
+full,B,Blink counter,sub-016,2,467.0,1
+full,B,Blink counter,sub-016,2,483.0,1
+full,B,Blink counter,sub-016,2,498.48,1
+full,B,Blink counter,sub-016,3,612.88,1
+full,B,Blink counter,sub-016,3,627.88,0
+full,B,Blink counter,sub-016,3,647.0,1
+full,B,Blink counter,sub-016,3,662.0,1
+full,B,Blink counter,sub-016,3,678.0,1
+full,B,Blink counter,sub-016,4,789.88,1
+full,B,Blink counter,sub-016,4,804.88,0
+full,B,Blink counter,sub-016,4,819.88,1
+full,B,Blink counter,sub-016,4,835.0,1
+full,B,Blink counter,sub-016,4,850.12,1
+full,A,Blink counter,sub-018,1,273.24,0
+full,A,Blink counter,sub-018,1,288.24,1
+full,A,Blink counter,sub-018,1,340.0,1
+full,A,Blink counter,sub-018,1,358.0,1
+full,A,Blink counter,sub-018,1,385.0,1
+full,A,Blink counter,sub-018,1,421.0,0
+full,A,Blink counter,sub-018,2,450.32,0
+full,A,Blink counter,sub-018,2,500.0,1
+full,A,Blink counter,sub-018,2,516.0,1
+full,A,Blink counter,sub-018,2,532.0,1
+full,B,Blink counter,sub-018,1,344.0,1
+full,B,Blink counter,sub-018,3,629.0,1
+full,B,Blink counter,sub-018,3,646.0,1
+full,B,Blink counter,sub-018,3,661.24,1
+full,B,Blink counter,sub-018,3,676.24,0
+full,B,Blink counter,sub-018,3,691.24,1
+full,B,Blink counter,sub-018,4,804.56,1
+full,B,Blink counter,sub-018,4,826.0,1
+full,B,Blink counter,sub-018,4,841.0,1
+full,B,Blink counter,sub-018,4,860.0,0
+full,B,Blink counter,sub-018,4,953.0,1
+full,A,Blink counter,sub-019,1,333.2,0
+full,A,Blink counter,sub-019,1,348.2,1
+full,A,Blink counter,sub-019,1,364.0,0
+full,A,Blink counter,sub-019,1,402.0,1
+full,A,Blink counter,sub-019,1,418.0,1
+full,A,Blink counter,sub-019,1,445.2,1
+full,A,Blink counter,sub-019,1,470.0,1
+full,A,Blink counter,sub-019,1,486.0,1
+full,A,Blink counter,sub-019,1,502.12,0
+full,A,Blink counter,sub-019,2,523.0,1
+full,B,Blink counter,sub-019,1,359.0,1
+full,B,Blink counter,sub-019,2,511.0,1
+full,B,Blink counter,sub-019,3,729.0,1
+full,B,Blink counter,sub-019,3,753.0,1
+full,B,Blink counter,sub-019,3,788.0,1
+full,B,Blink counter,sub-019,4,895.0,0
+full,B,Blink counter,sub-019,4,910.0,1
+full,A,Blink counter,sub-020,1,292.72,1
+full,A,Blink counter,sub-020,1,391.16,1
+full,A,Blink counter,sub-020,1,430.0,1
+full,A,Blink counter,sub-020,2,581.0,1
+full,A,Blink counter,sub-020,3,697.0,1
+full,A,Blink counter,sub-020,3,723.0,1
+full,A,Blink counter,sub-020,3,755.0,1
+full,A,Blink counter,sub-020,4,832.0,0
+full,A,Blink counter,sub-020,4,877.0,1
+full,A,Blink counter,sub-020,4,899.0,1
+full,B,Blink counter,sub-020,1,292.72,1
+full,B,Blink counter,sub-020,4,900.12,1
+full,A,Elapsed time,sub-001,3,661.0,1
+full,A,Elapsed time,sub-001,3,676.0,0
+full,A,Elapsed time,sub-001,3,691.0,1
+full,A,Elapsed time,sub-001,3,706.0,1
+full,A,Elapsed time,sub-001,3,721.0,1
+full,A,Elapsed time,sub-001,3,736.0,0
+full,A,Elapsed time,sub-001,3,751.0,0
+full,A,Elapsed time,sub-001,3,766.92,0
+full,A,Elapsed time,sub-001,4,781.92,0
+full,A,Elapsed time,sub-001,4,796.96,1
+full,B,Elapsed time,sub-001,3,723.0,0
+full,B,Elapsed time,sub-001,3,738.0,1
+full,B,Elapsed time,sub-001,3,753.0,0
+full,B,Elapsed time,sub-001,3,768.0,1
+full,B,Elapsed time,sub-001,4,784.04,0
+full,B,Elapsed time,sub-001,4,799.04,1
+full,B,Elapsed time,sub-001,4,814.04,1
+full,B,Elapsed time,sub-001,4,829.04,1
+full,B,Elapsed time,sub-001,4,844.04,1
+full,A,Elapsed time,sub-002,3,662.0,1
+full,A,Elapsed time,sub-002,3,677.0,1
+full,A,Elapsed time,sub-002,3,692.12,1
+full,A,Elapsed time,sub-002,3,707.12,0
+full,A,Elapsed time,sub-002,3,722.12,1
+full,A,Elapsed time,sub-002,3,737.56,0
+full,A,Elapsed time,sub-002,3,752.56,0
+full,A,Elapsed time,sub-002,4,771.2,1
+full,A,Elapsed time,sub-002,4,786.2,1
+full,A,Elapsed time,sub-002,4,801.2,1
+full,B,Elapsed time,sub-002,3,723.0,1
+full,B,Elapsed time,sub-002,3,738.0,1
+full,B,Elapsed time,sub-002,3,753.0,0
+full,B,Elapsed time,sub-002,4,771.2,1
+full,B,Elapsed time,sub-002,4,786.2,1
+full,B,Elapsed time,sub-002,4,801.2,1
+full,B,Elapsed time,sub-002,4,816.2,1
+full,B,Elapsed time,sub-002,4,831.2,1
+full,A,Elapsed time,sub-003,3,660.0,0
+full,A,Elapsed time,sub-003,3,675.0,0
+full,A,Elapsed time,sub-003,3,690.12,1
+full,A,Elapsed time,sub-003,3,705.12,1
+full,A,Elapsed time,sub-003,3,720.12,0
+full,A,Elapsed time,sub-003,3,735.2,0
+full,A,Elapsed time,sub-003,3,750.52,1
+full,A,Elapsed time,sub-003,3,765.52,1
+full,A,Elapsed time,sub-003,3,780.52,1
+full,A,Elapsed time,sub-003,4,799.6,1
+full,B,Elapsed time,sub-003,3,712.0,1
+full,B,Elapsed time,sub-003,3,727.0,0
+full,B,Elapsed time,sub-003,3,742.0,0
+full,B,Elapsed time,sub-003,3,757.0,1
+full,B,Elapsed time,sub-003,3,772.16,1
+full,B,Elapsed time,sub-003,4,799.6,1
+full,B,Elapsed time,sub-003,4,814.6,1
+full,B,Elapsed time,sub-003,4,829.96,1
+full,B,Elapsed time,sub-003,4,844.96,1
+full,B,Elapsed time,sub-003,4,860.12,1
+full,A,Elapsed time,sub-004,3,660.0,1
+full,A,Elapsed time,sub-004,3,675.0,1
+full,A,Elapsed time,sub-004,3,690.0,1
+full,A,Elapsed time,sub-004,3,705.0,1
+full,A,Elapsed time,sub-004,3,720.0,1
+full,A,Elapsed time,sub-004,3,735.0,1
+full,A,Elapsed time,sub-004,3,750.0,0
+full,A,Elapsed time,sub-004,3,765.0,1
+full,A,Elapsed time,sub-004,3,780.24,1
+full,A,Elapsed time,sub-004,3,795.24,1
+full,B,Elapsed time,sub-004,3,712.64,1
+full,B,Elapsed time,sub-004,3,727.64,0
+full,B,Elapsed time,sub-004,3,742.76,1
+full,B,Elapsed time,sub-004,3,757.76,0
+full,B,Elapsed time,sub-004,3,772.76,1
+full,B,Elapsed time,sub-004,4,804.64,1
+full,B,Elapsed time,sub-004,4,819.64,1
+full,B,Elapsed time,sub-004,4,834.72,1
+full,B,Elapsed time,sub-004,4,850.88,1
+full,B,Elapsed time,sub-004,4,866.12,1
+full,A,Elapsed time,sub-005,2,658.0,0
+full,A,Elapsed time,sub-005,3,673.0,1
+full,A,Elapsed time,sub-005,3,688.0,1
+full,A,Elapsed time,sub-005,3,703.0,1
+full,A,Elapsed time,sub-005,3,718.0,1
+full,A,Elapsed time,sub-005,3,733.72,0
+full,A,Elapsed time,sub-005,3,748.72,1
+full,A,Elapsed time,sub-005,3,763.72,0
+full,A,Elapsed time,sub-005,3,778.72,0
+full,A,Elapsed time,sub-005,3,794.76,1
+full,B,Elapsed time,sub-005,3,720.0,1
+full,B,Elapsed time,sub-005,3,735.0,0
+full,B,Elapsed time,sub-005,3,750.0,1
+full,B,Elapsed time,sub-005,3,765.0,1
+full,B,Elapsed time,sub-005,3,780.64,1
+full,B,Elapsed time,sub-005,4,848.0,0
+full,B,Elapsed time,sub-005,4,863.0,0
+full,B,Elapsed time,sub-005,4,878.0,1
+full,B,Elapsed time,sub-005,4,893.0,1
+full,B,Elapsed time,sub-005,4,908.0,1
+full,A,Elapsed time,sub-006,2,644.0,0
+full,A,Elapsed time,sub-006,2,659.0,0
+full,A,Elapsed time,sub-006,2,674.0,0
+full,A,Elapsed time,sub-006,2,689.0,0
+full,A,Elapsed time,sub-006,2,704.0,0
+full,A,Elapsed time,sub-006,2,719.0,1
+full,A,Elapsed time,sub-006,2,734.0,1
+full,A,Elapsed time,sub-006,2,749.0,0
+full,A,Elapsed time,sub-006,2,764.0,0
+full,A,Elapsed time,sub-006,2,779.0,0
+full,B,Elapsed time,sub-006,2,701.0,0
+full,B,Elapsed time,sub-006,2,716.0,1
+full,B,Elapsed time,sub-006,2,731.0,0
+full,B,Elapsed time,sub-006,2,746.0,0
+full,B,Elapsed time,sub-006,2,761.0,1
+full,B,Elapsed time,sub-006,3,794.52,1
+full,B,Elapsed time,sub-006,3,809.52,0
+full,B,Elapsed time,sub-006,3,824.52,0
+full,B,Elapsed time,sub-006,3,839.52,1
+full,B,Elapsed time,sub-006,3,854.52,1
+full,B,Elapsed time,sub-006,4,971.64,1
+full,B,Elapsed time,sub-006,4,986.64,1
+full,B,Elapsed time,sub-006,4,1001.64,1
+full,B,Elapsed time,sub-006,4,1016.64,0
+full,B,Elapsed time,sub-006,4,1031.64,0
+full,A,Elapsed time,sub-007,3,660.0,1
+full,A,Elapsed time,sub-007,3,675.0,0
+full,A,Elapsed time,sub-007,3,690.0,1
+full,A,Elapsed time,sub-007,3,705.4,1
+full,A,Elapsed time,sub-007,3,720.4,1
+full,A,Elapsed time,sub-007,3,735.52,1
+full,A,Elapsed time,sub-007,3,750.52,1
+full,A,Elapsed time,sub-007,3,765.52,0
+full,A,Elapsed time,sub-007,3,780.52,1
+full,A,Elapsed time,sub-007,4,796.0,1
+full,B,Elapsed time,sub-007,3,714.0,1
+full,B,Elapsed time,sub-007,3,729.0,1
+full,B,Elapsed time,sub-007,3,744.0,1
+full,B,Elapsed time,sub-007,3,759.0,1
+full,B,Elapsed time,sub-007,3,774.0,1
+full,B,Elapsed time,sub-007,4,794.12,0
+full,B,Elapsed time,sub-007,4,809.12,1
+full,B,Elapsed time,sub-007,4,824.12,0
+full,B,Elapsed time,sub-007,4,839.12,0
+full,B,Elapsed time,sub-007,4,854.12,1
+full,A,Elapsed time,sub-008,3,659.08,1
+full,A,Elapsed time,sub-008,3,674.56,1
+full,A,Elapsed time,sub-008,3,689.56,1
+full,A,Elapsed time,sub-008,3,704.56,1
+full,A,Elapsed time,sub-008,3,719.56,0
+full,A,Elapsed time,sub-008,3,734.72,0
+full,A,Elapsed time,sub-008,3,750.08,1
+full,A,Elapsed time,sub-008,3,765.08,0
+full,A,Elapsed time,sub-008,3,780.08,1
+full,A,Elapsed time,sub-008,3,795.08,1
+full,B,Elapsed time,sub-008,3,713.0,0
+full,B,Elapsed time,sub-008,3,728.36,1
+full,B,Elapsed time,sub-008,3,743.44,1
+full,B,Elapsed time,sub-008,3,758.48,0
+full,B,Elapsed time,sub-008,3,773.68,1
+full,B,Elapsed time,sub-008,4,816.52,1
+full,B,Elapsed time,sub-008,4,831.52,1
+full,B,Elapsed time,sub-008,4,847.28,0
+full,B,Elapsed time,sub-008,4,862.28,1
+full,B,Elapsed time,sub-008,4,877.28,1
+full,A,Elapsed time,sub-009,2,658.0,0
+full,A,Elapsed time,sub-009,2,673.0,1
+full,A,Elapsed time,sub-009,3,688.0,1
+full,A,Elapsed time,sub-009,3,703.0,1
+full,A,Elapsed time,sub-009,3,718.0,1
+full,A,Elapsed time,sub-009,3,733.0,1
+full,A,Elapsed time,sub-009,3,748.0,1
+full,A,Elapsed time,sub-009,3,763.0,0
+full,A,Elapsed time,sub-009,3,778.0,1
+full,A,Elapsed time,sub-009,3,793.0,1
+full,B,Elapsed time,sub-009,3,717.72,1
+full,B,Elapsed time,sub-009,3,732.72,0
+full,B,Elapsed time,sub-009,3,747.72,1
+full,B,Elapsed time,sub-009,3,762.72,1
+full,B,Elapsed time,sub-009,3,777.72,1
+full,B,Elapsed time,sub-009,4,858.52,1
+full,B,Elapsed time,sub-009,4,873.52,1
+full,B,Elapsed time,sub-009,4,888.52,1
+full,B,Elapsed time,sub-009,4,903.52,0
+full,B,Elapsed time,sub-009,4,918.52,1
+full,A,Elapsed time,sub-010,3,660.4,1
+full,A,Elapsed time,sub-010,3,675.4,0
+full,A,Elapsed time,sub-010,3,690.4,1
+full,A,Elapsed time,sub-010,3,705.4,0
+full,A,Elapsed time,sub-010,3,720.4,1
+full,A,Elapsed time,sub-010,3,735.4,0
+full,A,Elapsed time,sub-010,3,750.4,0
+full,A,Elapsed time,sub-010,3,765.4,0
+full,A,Elapsed time,sub-010,3,780.4,1
+full,A,Elapsed time,sub-010,3,795.4,1
+full,B,Elapsed time,sub-010,3,712.0,1
+full,B,Elapsed time,sub-010,3,727.0,1
+full,B,Elapsed time,sub-010,3,742.0,0
+full,B,Elapsed time,sub-010,3,757.0,1
+full,B,Elapsed time,sub-010,3,772.32,1
+full,B,Elapsed time,sub-010,4,806.72,1
+full,B,Elapsed time,sub-010,4,821.72,1
+full,B,Elapsed time,sub-010,4,836.72,1
+full,B,Elapsed time,sub-010,4,851.72,1
+full,B,Elapsed time,sub-010,4,866.72,1
+full,A,Elapsed time,sub-011,2,656.0,1
+full,A,Elapsed time,sub-011,2,671.0,1
+full,A,Elapsed time,sub-011,2,686.0,0
+full,A,Elapsed time,sub-011,2,701.0,0
+full,A,Elapsed time,sub-011,3,716.0,1
+full,A,Elapsed time,sub-011,3,731.0,0
+full,A,Elapsed time,sub-011,3,746.0,1
+full,A,Elapsed time,sub-011,3,761.0,1
+full,A,Elapsed time,sub-011,3,776.0,0
+full,A,Elapsed time,sub-011,3,791.0,0
+full,B,Elapsed time,sub-011,3,715.0,0
+full,B,Elapsed time,sub-011,3,730.12,0
+full,B,Elapsed time,sub-011,3,745.12,1
+full,B,Elapsed time,sub-011,3,760.12,0
+full,B,Elapsed time,sub-011,3,775.48,0
+full,B,Elapsed time,sub-011,4,889.92,0
+full,B,Elapsed time,sub-011,4,904.92,0
+full,B,Elapsed time,sub-011,4,919.92,0
+full,B,Elapsed time,sub-011,4,934.92,0
+full,B,Elapsed time,sub-011,4,949.92,0
+full,A,Elapsed time,sub-012,2,656.04,1
+full,A,Elapsed time,sub-012,2,671.04,1
+full,A,Elapsed time,sub-012,2,690.6,0
+full,A,Elapsed time,sub-012,2,705.68,1
+full,A,Elapsed time,sub-012,3,721.68,0
+full,A,Elapsed time,sub-012,3,736.68,1
+full,A,Elapsed time,sub-012,3,751.88,0
+full,A,Elapsed time,sub-012,3,767.8,1
+full,A,Elapsed time,sub-012,3,783.28,0
+full,A,Elapsed time,sub-012,3,798.28,0
+full,B,Elapsed time,sub-012,3,718.0,0
+full,B,Elapsed time,sub-012,3,733.0,0
+full,B,Elapsed time,sub-012,3,750.52,0
+full,B,Elapsed time,sub-012,3,765.52,0
+full,B,Elapsed time,sub-012,3,780.92,0
+full,B,Elapsed time,sub-012,4,891.88,0
+full,B,Elapsed time,sub-012,4,906.88,1
+full,B,Elapsed time,sub-012,4,924.36,0
+full,B,Elapsed time,sub-012,4,939.84,1
+full,B,Elapsed time,sub-012,4,954.84,0
+full,A,Elapsed time,sub-014,3,661.8,1
+full,A,Elapsed time,sub-014,3,676.8,0
+full,A,Elapsed time,sub-014,3,691.8,1
+full,A,Elapsed time,sub-014,3,706.8,0
+full,A,Elapsed time,sub-014,3,721.8,0
+full,A,Elapsed time,sub-014,3,736.8,0
+full,A,Elapsed time,sub-014,3,751.8,0
+full,A,Elapsed time,sub-014,3,766.8,1
+full,A,Elapsed time,sub-014,4,781.8,0
+full,A,Elapsed time,sub-014,4,796.8,1
+full,B,Elapsed time,sub-014,3,723.08,1
+full,B,Elapsed time,sub-014,3,738.08,1
+full,B,Elapsed time,sub-014,3,754.04,0
+full,B,Elapsed time,sub-014,4,776.36,0
+full,B,Elapsed time,sub-014,4,791.36,1
+full,B,Elapsed time,sub-014,4,806.36,0
+full,B,Elapsed time,sub-014,4,821.36,0
+full,B,Elapsed time,sub-014,4,836.36,1
+full,A,Elapsed time,sub-015,3,660.0,0
+full,A,Elapsed time,sub-015,3,675.0,0
+full,A,Elapsed time,sub-015,3,690.0,0
+full,A,Elapsed time,sub-015,3,705.0,1
+full,A,Elapsed time,sub-015,3,720.0,1
+full,A,Elapsed time,sub-015,3,735.0,1
+full,A,Elapsed time,sub-015,3,750.6,1
+full,A,Elapsed time,sub-015,3,765.6,1
+full,A,Elapsed time,sub-015,3,780.6,1
+full,A,Elapsed time,sub-015,3,795.6,0
+full,B,Elapsed time,sub-015,3,713.0,1
+full,B,Elapsed time,sub-015,3,728.0,1
+full,B,Elapsed time,sub-015,3,743.0,0
+full,B,Elapsed time,sub-015,3,758.0,1
+full,B,Elapsed time,sub-015,3,773.68,0
+full,B,Elapsed time,sub-015,4,811.16,1
+full,B,Elapsed time,sub-015,4,826.32,0
+full,B,Elapsed time,sub-015,4,841.32,1
+full,B,Elapsed time,sub-015,4,856.32,0
+full,B,Elapsed time,sub-015,4,871.32,1
+full,A,Elapsed time,sub-016,3,661.0,1
+full,A,Elapsed time,sub-016,3,676.0,1
+full,A,Elapsed time,sub-016,3,691.0,0
+full,A,Elapsed time,sub-016,3,706.0,1
+full,A,Elapsed time,sub-016,3,721.0,1
+full,A,Elapsed time,sub-016,3,736.0,1
+full,A,Elapsed time,sub-016,3,751.0,1
+full,A,Elapsed time,sub-016,3,766.0,1
+full,A,Elapsed time,sub-016,3,781.0,1
+full,A,Elapsed time,sub-016,4,796.0,1
+full,B,Elapsed time,sub-016,3,723.04,1
+full,B,Elapsed time,sub-016,3,738.04,1
+full,B,Elapsed time,sub-016,3,753.04,1
+full,B,Elapsed time,sub-016,3,768.04,1
+full,B,Elapsed time,sub-016,4,789.88,1
+full,B,Elapsed time,sub-016,4,804.88,0
+full,B,Elapsed time,sub-016,4,819.88,1
+full,B,Elapsed time,sub-016,4,834.88,1
+full,B,Elapsed time,sub-016,4,849.88,1
+full,A,Elapsed time,sub-018,3,660.0,1
+full,A,Elapsed time,sub-018,3,675.0,1
+full,A,Elapsed time,sub-018,3,690.0,1
+full,A,Elapsed time,sub-018,3,705.0,1
+full,A,Elapsed time,sub-018,3,720.0,1
+full,A,Elapsed time,sub-018,3,735.0,0
+full,A,Elapsed time,sub-018,3,750.52,1
+full,A,Elapsed time,sub-018,3,765.52,0
+full,A,Elapsed time,sub-018,3,780.52,1
+full,A,Elapsed time,sub-018,3,795.52,0
+full,B,Elapsed time,sub-018,3,712.0,0
+full,B,Elapsed time,sub-018,3,727.0,1
+full,B,Elapsed time,sub-018,3,742.0,0
+full,B,Elapsed time,sub-018,3,757.0,1
+full,B,Elapsed time,sub-018,3,772.0,1
+full,B,Elapsed time,sub-018,4,804.56,1
+full,B,Elapsed time,sub-018,4,819.56,1
+full,B,Elapsed time,sub-018,4,834.56,1
+full,B,Elapsed time,sub-018,4,849.56,0
+full,B,Elapsed time,sub-018,4,864.56,0
+full,A,Elapsed time,sub-019,2,657.0,0
+full,A,Elapsed time,sub-019,2,672.12,0
+full,A,Elapsed time,sub-019,3,687.4,0
+full,A,Elapsed time,sub-019,3,702.4,1
+full,A,Elapsed time,sub-019,3,717.4,1
+full,A,Elapsed time,sub-019,3,732.4,0
+full,A,Elapsed time,sub-019,3,747.4,0
+full,A,Elapsed time,sub-019,3,762.4,0
+full,A,Elapsed time,sub-019,3,777.4,1
+full,A,Elapsed time,sub-019,3,792.4,1
+full,B,Elapsed time,sub-019,3,719.08,0
+full,B,Elapsed time,sub-019,3,734.08,0
+full,B,Elapsed time,sub-019,3,749.08,0
+full,B,Elapsed time,sub-019,3,764.08,1
+full,B,Elapsed time,sub-019,3,779.08,0
+full,B,Elapsed time,sub-019,4,864.52,0
+full,B,Elapsed time,sub-019,4,880.28,1
+full,B,Elapsed time,sub-019,4,895.28,0
+full,B,Elapsed time,sub-019,4,910.28,1
+full,B,Elapsed time,sub-019,4,925.28,1
+full,A,Elapsed time,sub-020,3,659.0,0
+full,A,Elapsed time,sub-020,3,674.0,0
+full,A,Elapsed time,sub-020,3,689.0,0
+full,A,Elapsed time,sub-020,3,704.4,1
+full,A,Elapsed time,sub-020,3,719.4,1
+full,A,Elapsed time,sub-020,3,734.4,0
+full,A,Elapsed time,sub-020,3,749.4,0
+full,A,Elapsed time,sub-020,3,765.16,1
+full,A,Elapsed time,sub-020,3,780.16,0
+full,A,Elapsed time,sub-020,3,795.64,0
+full,B,Elapsed time,sub-020,3,719.0,0
+full,B,Elapsed time,sub-020,3,734.0,0
+full,B,Elapsed time,sub-020,3,749.0,0
+full,B,Elapsed time,sub-020,3,765.16,1
+full,B,Elapsed time,sub-020,3,780.16,0
+full,B,Elapsed time,sub-020,4,824.44,1
+full,B,Elapsed time,sub-020,4,840.72,1
+full,B,Elapsed time,sub-020,4,855.72,0
+full,B,Elapsed time,sub-020,4,870.88,0
+full,B,Elapsed time,sub-020,4,885.88,0
+eight,A,Theta rule,sub-001,1,247.84,1
+eight,A,Theta rule,sub-001,1,265.4,0
+eight,A,Theta rule,sub-001,1,281.72,0
+eight,A,Theta rule,sub-001,1,296.88,1
+eight,A,Theta rule,sub-001,1,314.28,0
+eight,A,Theta rule,sub-001,1,329.68,1
+eight,A,Theta rule,sub-001,1,346.12,0
+eight,A,Theta rule,sub-001,1,362.28,1
+eight,A,Theta rule,sub-001,1,377.68,1
+eight,A,Theta rule,sub-001,1,393.28,0
+eight,B,Theta rule,sub-001,2,488.32,1
+eight,B,Theta rule,sub-001,3,665.12,1
+eight,B,Theta rule,sub-001,4,801.28,1
+eight,B,Theta rule,sub-001,4,816.6,1
+eight,B,Theta rule,sub-001,4,833.84,1
+eight,B,Theta rule,sub-001,4,852.4,0
+eight,B,Theta rule,sub-001,4,867.64,1
+eight,A,Theta rule,sub-002,1,240.6,1
+eight,A,Theta rule,sub-002,1,255.6,0
+eight,A,Theta rule,sub-002,1,271.16,1
+eight,A,Theta rule,sub-002,1,288.12,0
+eight,A,Theta rule,sub-002,1,303.32,0
+eight,A,Theta rule,sub-002,1,321.32,1
+eight,A,Theta rule,sub-002,1,339.84,0
+eight,A,Theta rule,sub-002,1,359.36,0
+eight,A,Theta rule,sub-002,1,374.84,0
+eight,A,Theta rule,sub-002,1,389.84,1
+eight,B,Theta rule,sub-002,1,244.72,1
+eight,B,Theta rule,sub-002,1,273.04,1
+eight,B,Theta rule,sub-002,1,312.84,1
+eight,B,Theta rule,sub-002,1,328.24,1
+eight,B,Theta rule,sub-002,1,393.76,1
+eight,B,Theta rule,sub-002,2,418.56,1
+eight,B,Theta rule,sub-002,2,434.8,1
+eight,B,Theta rule,sub-002,2,450.88,1
+eight,B,Theta rule,sub-002,2,468.0,1
+eight,B,Theta rule,sub-002,2,484.2,1
+eight,B,Theta rule,sub-002,3,596.6,1
+eight,B,Theta rule,sub-002,3,614.24,1
+eight,B,Theta rule,sub-002,3,629.24,1
+eight,B,Theta rule,sub-002,3,644.96,1
+eight,B,Theta rule,sub-002,3,660.16,1
+eight,B,Theta rule,sub-002,4,773.96,1
+eight,B,Theta rule,sub-002,4,789.72,1
+eight,B,Theta rule,sub-002,4,804.76,1
+eight,B,Theta rule,sub-002,4,819.84,1
+eight,B,Theta rule,sub-002,4,835.8,1
+eight,A,Theta rule,sub-003,1,269.04,1
+eight,A,Theta rule,sub-003,1,284.04,1
+eight,A,Theta rule,sub-003,1,302.04,1
+eight,A,Theta rule,sub-003,1,318.48,1
+eight,A,Theta rule,sub-003,1,334.4,1
+eight,A,Theta rule,sub-003,1,349.56,1
+eight,A,Theta rule,sub-003,1,364.72,1
+eight,A,Theta rule,sub-003,1,379.88,1
+eight,A,Theta rule,sub-003,1,394.88,1
+eight,A,Theta rule,sub-003,1,409.88,1
+eight,B,Theta rule,sub-003,1,269.08,1
+eight,B,Theta rule,sub-003,1,293.88,1
+eight,B,Theta rule,sub-003,1,359.32,1
+eight,B,Theta rule,sub-003,1,403.08,1
+eight,B,Theta rule,sub-003,1,419.68,1
+eight,B,Theta rule,sub-003,2,446.6,1
+eight,B,Theta rule,sub-003,2,496.6,1
+eight,B,Theta rule,sub-003,2,511.84,1
+eight,B,Theta rule,sub-003,2,548.68,1
+eight,B,Theta rule,sub-003,3,699.88,1
+eight,B,Theta rule,sub-003,3,717.48,1
+eight,B,Theta rule,sub-003,3,732.8,1
+eight,B,Theta rule,sub-003,3,752.4,1
+eight,B,Theta rule,sub-003,3,767.8,1
+eight,B,Theta rule,sub-003,4,801.88,1
+eight,B,Theta rule,sub-003,4,818.0,1
+eight,B,Theta rule,sub-003,4,837.4,1
+eight,B,Theta rule,sub-003,4,852.92,1
+eight,B,Theta rule,sub-003,4,869.96,1
+eight,A,Theta rule,sub-004,1,276.08,1
+eight,A,Theta rule,sub-004,1,291.52,1
+eight,A,Theta rule,sub-004,1,306.76,1
+eight,A,Theta rule,sub-004,1,323.52,1
+eight,A,Theta rule,sub-004,1,340.76,1
+eight,A,Theta rule,sub-004,1,357.32,1
+eight,A,Theta rule,sub-004,1,372.88,1
+eight,A,Theta rule,sub-004,1,388.28,1
+eight,A,Theta rule,sub-004,1,403.48,1
+eight,A,Theta rule,sub-004,1,418.72,1
+eight,B,Theta rule,sub-004,1,276.16,1
+eight,B,Theta rule,sub-004,1,294.6,1
+eight,B,Theta rule,sub-004,2,450.56,1
+eight,B,Theta rule,sub-004,2,465.72,1
+eight,B,Theta rule,sub-004,2,482.2,1
+eight,B,Theta rule,sub-004,2,499.2,1
+eight,B,Theta rule,sub-004,2,514.44,1
+eight,B,Theta rule,sub-004,3,627.68,1
+eight,B,Theta rule,sub-004,3,643.84,1
+eight,B,Theta rule,sub-004,3,659.76,1
+eight,B,Theta rule,sub-004,3,675.08,1
+eight,B,Theta rule,sub-004,3,692.16,1
+eight,B,Theta rule,sub-004,4,804.68,1
+eight,B,Theta rule,sub-004,4,819.68,1
+eight,B,Theta rule,sub-004,4,857.2,1
+eight,B,Theta rule,sub-004,4,873.92,1
+eight,B,Theta rule,sub-004,4,894.16,1
+eight,A,Theta rule,sub-005,1,319.08,1
+eight,A,Theta rule,sub-005,1,337.88,1
+eight,A,Theta rule,sub-005,1,353.48,0
+eight,A,Theta rule,sub-005,1,371.16,1
+eight,A,Theta rule,sub-005,1,389.36,1
+eight,A,Theta rule,sub-005,1,408.2,1
+eight,A,Theta rule,sub-005,1,430.76,0
+eight,A,Theta rule,sub-005,1,448.96,0
+eight,A,Theta rule,sub-005,1,470.32,0
+eight,A,Theta rule,sub-005,1,485.84,0
+eight,B,Theta rule,sub-005,2,549.04,1
+eight,A,Theta rule,sub-006,1,447.64,0
+eight,A,Theta rule,sub-006,1,462.84,1
+eight,A,Theta rule,sub-006,1,478.88,0
+eight,A,Theta rule,sub-006,1,494.24,0
+eight,A,Theta rule,sub-006,1,511.96,1
+eight,A,Theta rule,sub-006,1,527.36,1
+eight,A,Theta rule,sub-006,1,542.96,1
+eight,A,Theta rule,sub-006,1,560.8,0
+eight,A,Theta rule,sub-006,1,577.6,0
+eight,A,Theta rule,sub-006,1,592.88,1
+eight,B,Theta rule,sub-006,4,1060.12,1
+eight,B,Theta rule,sub-006,4,1077.96,1
+eight,A,Theta rule,sub-007,1,264.8,1
+eight,A,Theta rule,sub-007,1,280.12,0
+eight,A,Theta rule,sub-007,1,295.2,1
+eight,A,Theta rule,sub-007,1,312.0,1
+eight,A,Theta rule,sub-007,1,327.2,0
+eight,A,Theta rule,sub-007,1,342.48,1
+eight,A,Theta rule,sub-007,1,360.28,0
+eight,A,Theta rule,sub-007,1,375.36,0
+eight,A,Theta rule,sub-007,1,391.16,0
+eight,A,Theta rule,sub-007,1,407.44,0
+eight,B,Theta rule,sub-007,1,265.64,1
+eight,B,Theta rule,sub-007,1,280.68,1
+eight,B,Theta rule,sub-007,1,298.28,1
+eight,B,Theta rule,sub-007,1,313.48,1
+eight,B,Theta rule,sub-007,1,336.88,1
+eight,B,Theta rule,sub-007,2,446.48,1
+eight,B,Theta rule,sub-007,2,461.6,1
+eight,B,Theta rule,sub-007,2,478.92,1
+eight,B,Theta rule,sub-007,2,495.44,1
+eight,B,Theta rule,sub-007,2,512.28,1
+eight,B,Theta rule,sub-007,3,618.24,1
+eight,B,Theta rule,sub-007,3,634.32,1
+eight,B,Theta rule,sub-007,3,655.36,1
+eight,B,Theta rule,sub-007,3,671.48,1
+eight,B,Theta rule,sub-007,3,689.52,1
+eight,B,Theta rule,sub-007,4,794.6,1
+eight,B,Theta rule,sub-007,4,814.04,1
+eight,B,Theta rule,sub-007,4,829.04,1
+eight,B,Theta rule,sub-007,4,844.68,1
+eight,B,Theta rule,sub-007,4,860.28,1
+eight,A,Theta rule,sub-008,1,285.48,1
+eight,A,Theta rule,sub-008,1,300.92,1
+eight,A,Theta rule,sub-008,1,316.36,1
+eight,A,Theta rule,sub-008,1,342.08,1
+eight,A,Theta rule,sub-008,1,358.72,1
+eight,A,Theta rule,sub-008,1,373.72,1
+eight,A,Theta rule,sub-008,1,389.6,1
+eight,A,Theta rule,sub-008,1,404.72,0
+eight,A,Theta rule,sub-008,1,420.08,1
+eight,A,Theta rule,sub-008,1,436.0,1
+eight,B,Theta rule,sub-008,1,285.96,1
+eight,B,Theta rule,sub-008,1,302.92,1
+eight,B,Theta rule,sub-008,1,375.92,1
+eight,B,Theta rule,sub-008,1,391.28,1
+eight,B,Theta rule,sub-008,1,436.12,1
+eight,B,Theta rule,sub-008,2,484.68,1
+eight,B,Theta rule,sub-008,2,503.88,1
+eight,B,Theta rule,sub-008,2,521.56,1
+eight,B,Theta rule,sub-008,2,538.04,1
+eight,B,Theta rule,sub-008,2,561.68,1
+eight,B,Theta rule,sub-008,3,656.6,0
+eight,B,Theta rule,sub-008,3,676.68,0
+eight,B,Theta rule,sub-008,3,713.64,1
+eight,B,Theta rule,sub-008,3,743.44,1
+eight,B,Theta rule,sub-008,3,768.28,0
+eight,B,Theta rule,sub-008,4,825.64,1
+eight,B,Theta rule,sub-008,4,848.72,1
+eight,B,Theta rule,sub-008,4,899.88,1
+eight,B,Theta rule,sub-008,4,925.92,1
+eight,B,Theta rule,sub-008,4,977.0,0
+eight,A,Theta rule,sub-009,1,327.2,1
+eight,A,Theta rule,sub-009,1,343.28,1
+eight,A,Theta rule,sub-009,1,358.48,1
+eight,A,Theta rule,sub-009,1,373.48,0
+eight,A,Theta rule,sub-009,1,389.96,1
+eight,A,Theta rule,sub-009,1,405.56,0
+eight,A,Theta rule,sub-009,1,421.2,1
+eight,A,Theta rule,sub-009,1,437.72,0
+eight,A,Theta rule,sub-009,1,453.08,1
+eight,A,Theta rule,sub-009,1,473.64,1
+eight,B,Theta rule,sub-009,1,327.2,1
+eight,B,Theta rule,sub-009,1,458.04,1
+eight,B,Theta rule,sub-009,2,602.08,1
+eight,B,Theta rule,sub-009,2,619.6,1
+eight,B,Theta rule,sub-009,3,707.76,1
+eight,B,Theta rule,sub-009,3,728.16,1
+eight,B,Theta rule,sub-009,3,757.08,1
+eight,A,Theta rule,sub-010,1,277.68,1
+eight,A,Theta rule,sub-010,1,293.0,0
+eight,A,Theta rule,sub-010,1,308.44,1
+eight,A,Theta rule,sub-010,1,345.88,1
+eight,A,Theta rule,sub-010,1,361.48,1
+eight,A,Theta rule,sub-010,1,381.6,1
+eight,A,Theta rule,sub-010,1,402.12,1
+eight,A,Theta rule,sub-010,1,417.12,1
+eight,A,Theta rule,sub-010,1,433.24,1
+eight,A,Theta rule,sub-010,2,458.28,0
+eight,B,Theta rule,sub-010,1,277.84,1
+eight,A,Theta rule,sub-011,1,357.6,1
+eight,A,Theta rule,sub-011,1,375.32,0
+eight,A,Theta rule,sub-011,1,404.32,1
+eight,A,Theta rule,sub-011,1,421.8,0
+eight,A,Theta rule,sub-011,1,441.32,0
+eight,A,Theta rule,sub-011,1,465.36,1
+eight,A,Theta rule,sub-011,1,484.12,1
+eight,A,Theta rule,sub-011,1,506.2,1
+eight,A,Theta rule,sub-011,1,522.88,0
+eight,A,Theta rule,sub-011,2,542.52,0
+eight,A,Theta rule,sub-012,1,361.16,0
+eight,A,Theta rule,sub-012,1,378.52,1
+eight,A,Theta rule,sub-012,1,395.32,0
+eight,A,Theta rule,sub-012,1,411.72,0
+eight,A,Theta rule,sub-012,1,432.92,1
+eight,A,Theta rule,sub-012,1,449.8,1
+eight,A,Theta rule,sub-012,1,469.0,1
+eight,A,Theta rule,sub-012,1,487.88,1
+eight,A,Theta rule,sub-012,1,507.48,0
+eight,A,Theta rule,sub-012,1,528.28,1
+eight,B,Theta rule,sub-012,1,433.0,1
+eight,B,Theta rule,sub-012,1,521.84,1
+eight,B,Theta rule,sub-012,2,561.68,1
+eight,B,Theta rule,sub-012,2,581.2,0
+eight,B,Theta rule,sub-012,2,663.04,1
+eight,B,Theta rule,sub-012,3,817.88,1
+eight,B,Theta rule,sub-012,3,881.72,1
+eight,B,Theta rule,sub-012,4,897.84,1
+eight,B,Theta rule,sub-012,4,913.12,1
+eight,B,Theta rule,sub-012,4,928.32,1
+eight,B,Theta rule,sub-012,4,952.44,1
+eight,B,Theta rule,sub-012,4,981.72,1
+eight,A,Theta rule,sub-014,1,245.0,0
+eight,A,Theta rule,sub-014,1,260.08,1
+eight,A,Theta rule,sub-014,1,275.4,1
+eight,A,Theta rule,sub-014,1,290.76,0
+eight,A,Theta rule,sub-014,1,308.36,0
+eight,A,Theta rule,sub-014,1,323.36,1
+eight,A,Theta rule,sub-014,1,340.36,1
+eight,A,Theta rule,sub-014,1,355.36,1
+eight,A,Theta rule,sub-014,1,370.44,1
+eight,A,Theta rule,sub-014,1,386.12,0
+eight,B,Theta rule,sub-014,1,257.76,0
+eight,B,Theta rule,sub-014,1,275.96,1
+eight,B,Theta rule,sub-014,1,314.84,1
+eight,B,Theta rule,sub-014,1,340.36,1
+eight,B,Theta rule,sub-014,1,381.4,1
+eight,B,Theta rule,sub-014,2,462.2,1
+eight,B,Theta rule,sub-014,2,495.68,1
+eight,B,Theta rule,sub-014,2,550.96,1
+eight,B,Theta rule,sub-014,2,576.12,1
+eight,B,Theta rule,sub-014,3,682.16,1
+eight,B,Theta rule,sub-014,3,700.24,1
+eight,B,Theta rule,sub-014,3,717.08,1
+eight,B,Theta rule,sub-014,3,740.76,1
+eight,B,Theta rule,sub-014,4,778.12,1
+eight,B,Theta rule,sub-014,4,814.52,1
+eight,B,Theta rule,sub-014,4,838.12,0
+eight,B,Theta rule,sub-014,4,887.64,1
+eight,B,Theta rule,sub-014,4,906.44,1
+eight,A,Theta rule,sub-015,1,279.92,1
+eight,A,Theta rule,sub-015,1,296.68,0
+eight,A,Theta rule,sub-015,1,311.68,1
+eight,A,Theta rule,sub-015,1,326.68,1
+eight,A,Theta rule,sub-015,1,346.88,1
+eight,A,Theta rule,sub-015,1,363.52,1
+eight,A,Theta rule,sub-015,1,381.68,1
+eight,A,Theta rule,sub-015,1,396.92,1
+eight,A,Theta rule,sub-015,1,415.96,1
+eight,A,Theta rule,sub-015,1,433.68,1
+eight,B,Theta rule,sub-015,1,280.04,1
+eight,B,Theta rule,sub-015,4,951.68,1
+eight,A,Theta rule,sub-016,1,258.52,1
+eight,A,Theta rule,sub-016,1,273.56,1
+eight,A,Theta rule,sub-016,1,289.44,1
+eight,A,Theta rule,sub-016,1,305.4,1
+eight,A,Theta rule,sub-016,1,321.92,0
+eight,A,Theta rule,sub-016,1,337.36,1
+eight,A,Theta rule,sub-016,1,354.48,1
+eight,A,Theta rule,sub-016,1,369.96,1
+eight,A,Theta rule,sub-016,1,385.04,1
+eight,A,Theta rule,sub-016,1,400.04,1
+eight,B,Theta rule,sub-016,1,258.52,1
+eight,B,Theta rule,sub-016,1,276.44,1
+eight,B,Theta rule,sub-016,1,310.16,1
+eight,B,Theta rule,sub-016,1,424.56,1
+eight,B,Theta rule,sub-016,2,445.52,1
+eight,B,Theta rule,sub-016,2,461.48,1
+eight,B,Theta rule,sub-016,2,478.92,1
+eight,B,Theta rule,sub-016,2,496.92,0
+eight,B,Theta rule,sub-016,2,521.64,1
+eight,B,Theta rule,sub-016,3,612.92,1
+eight,B,Theta rule,sub-016,3,649.24,1
+eight,B,Theta rule,sub-016,3,664.76,1
+eight,B,Theta rule,sub-016,3,680.56,1
+eight,B,Theta rule,sub-016,3,716.0,1
+eight,B,Theta rule,sub-016,4,796.2,1
+eight,B,Theta rule,sub-016,4,814.12,1
+eight,B,Theta rule,sub-016,4,841.8,1
+eight,B,Theta rule,sub-016,4,895.08,1
+eight,B,Theta rule,sub-016,4,955.8,1
+eight,A,Theta rule,sub-018,1,274.04,1
+eight,A,Theta rule,sub-018,1,290.8,0
+eight,A,Theta rule,sub-018,1,305.84,0
+eight,A,Theta rule,sub-018,1,325.2,0
+eight,A,Theta rule,sub-018,1,340.32,1
+eight,A,Theta rule,sub-018,1,355.76,0
+eight,A,Theta rule,sub-018,1,370.84,0
+eight,A,Theta rule,sub-018,1,388.2,1
+eight,A,Theta rule,sub-018,1,407.12,0
+eight,A,Theta rule,sub-018,1,423.76,0
+eight,B,Theta rule,sub-018,1,274.16,1
+eight,B,Theta rule,sub-018,3,647.36,1
+eight,B,Theta rule,sub-018,3,664.0,1
+eight,B,Theta rule,sub-018,3,679.36,0
+eight,B,Theta rule,sub-018,3,694.68,0
+eight,B,Theta rule,sub-018,3,713.56,1
+eight,B,Theta rule,sub-018,4,812.32,1
+eight,A,Theta rule,sub-019,1,333.88,1
+eight,A,Theta rule,sub-019,1,349.76,1
+eight,A,Theta rule,sub-019,1,368.84,0
+eight,A,Theta rule,sub-019,1,386.28,0
+eight,A,Theta rule,sub-019,1,405.48,0
+eight,A,Theta rule,sub-019,1,421.76,1
+eight,A,Theta rule,sub-019,1,442.16,1
+eight,A,Theta rule,sub-019,1,459.28,0
+eight,A,Theta rule,sub-019,1,475.56,0
+eight,A,Theta rule,sub-019,1,490.76,0
+eight,B,Theta rule,sub-019,2,518.2,1
+eight,A,Theta rule,sub-020,1,293.04,1
+eight,A,Theta rule,sub-020,1,308.76,1
+eight,A,Theta rule,sub-020,1,325.4,0
+eight,A,Theta rule,sub-020,1,342.32,1
+eight,A,Theta rule,sub-020,1,357.64,1
+eight,A,Theta rule,sub-020,1,372.96,1
+eight,A,Theta rule,sub-020,1,388.52,0
+eight,A,Theta rule,sub-020,1,403.84,1
+eight,A,Theta rule,sub-020,1,423.16,1
+eight,A,Theta rule,sub-020,1,439.2,1
+eight,B,Theta rule,sub-020,2,592.04,1
+eight,B,Theta rule,sub-020,3,797.72,1
+eight,A,"Theta, 8 s",sub-001,4,860.0,1
+eight,B,"Theta, 8 s",sub-001,2,482.2,1
+eight,B,"Theta, 8 s",sub-001,2,545.0,1
+eight,B,"Theta, 8 s",sub-001,3,656.0,0
+eight,B,"Theta, 8 s",sub-001,3,673.0,0
+eight,B,"Theta, 8 s",sub-001,3,700.96,0
+eight,B,"Theta, 8 s",sub-001,4,791.0,1
+eight,B,"Theta, 8 s",sub-001,4,806.0,1
+eight,B,"Theta, 8 s",sub-001,4,822.0,1
+eight,B,"Theta, 8 s",sub-001,4,855.0,1
+eight,B,"Theta, 8 s",sub-001,4,885.0,0
+eight,A,"Theta, 8 s",sub-002,3,643.0,1
+eight,A,"Theta, 8 s",sub-002,3,658.0,1
+eight,A,"Theta, 8 s",sub-002,3,681.0,1
+eight,A,"Theta, 8 s",sub-002,4,782.2,1
+eight,A,"Theta, 8 s",sub-002,4,797.2,1
+eight,A,"Theta, 8 s",sub-002,4,820.0,1
+eight,A,"Theta, 8 s",sub-002,4,856.12,1
+eight,A,"Theta, 8 s",sub-002,4,886.08,1
+eight,A,"Theta, 8 s",sub-002,4,901.08,1
+eight,A,"Theta, 8 s",sub-002,4,916.08,1
+eight,B,"Theta, 8 s",sub-002,1,239.88,0
+eight,B,"Theta, 8 s",sub-002,1,272.0,0
+eight,B,"Theta, 8 s",sub-002,1,391.0,1
+eight,B,"Theta, 8 s",sub-002,2,424.0,1
+eight,B,"Theta, 8 s",sub-002,2,439.0,0
+eight,B,"Theta, 8 s",sub-002,2,455.0,0
+eight,B,"Theta, 8 s",sub-002,2,471.0,1
+eight,B,"Theta, 8 s",sub-002,2,492.0,1
+eight,B,"Theta, 8 s",sub-002,3,607.12,1
+eight,B,"Theta, 8 s",sub-002,3,622.12,1
+eight,B,"Theta, 8 s",sub-002,3,639.32,1
+eight,B,"Theta, 8 s",sub-002,3,654.32,1
+eight,B,"Theta, 8 s",sub-002,3,669.32,0
+eight,B,"Theta, 8 s",sub-002,4,773.68,1
+eight,B,"Theta, 8 s",sub-002,4,788.68,0
+eight,B,"Theta, 8 s",sub-002,4,803.68,1
+eight,B,"Theta, 8 s",sub-002,4,818.68,0
+eight,B,"Theta, 8 s",sub-002,4,834.0,1
+eight,A,"Theta, 8 s",sub-003,1,402.0,1
+eight,A,"Theta, 8 s",sub-003,2,451.04,1
+eight,A,"Theta, 8 s",sub-003,3,713.0,1
+eight,A,"Theta, 8 s",sub-003,3,769.0,1
+eight,A,"Theta, 8 s",sub-003,4,812.0,1
+eight,A,"Theta, 8 s",sub-003,4,844.0,1
+eight,A,"Theta, 8 s",sub-003,4,859.0,1
+eight,A,"Theta, 8 s",sub-003,4,893.2,1
+eight,A,"Theta, 8 s",sub-003,4,913.16,0
+eight,A,"Theta, 8 s",sub-003,4,928.16,0
+eight,B,"Theta, 8 s",sub-003,1,268.28,0
+eight,B,"Theta, 8 s",sub-003,1,285.0,0
+eight,B,"Theta, 8 s",sub-003,1,300.0,0
+eight,B,"Theta, 8 s",sub-003,1,315.04,0
+eight,B,"Theta, 8 s",sub-003,1,345.0,0
+eight,B,"Theta, 8 s",sub-003,2,451.04,1
+eight,B,"Theta, 8 s",sub-003,2,480.0,0
+eight,B,"Theta, 8 s",sub-003,2,500.44,1
+eight,B,"Theta, 8 s",sub-003,2,515.44,0
+eight,B,"Theta, 8 s",sub-003,2,538.28,1
+eight,B,"Theta, 8 s",sub-003,3,649.0,0
+eight,B,"Theta, 8 s",sub-003,3,666.0,1
+eight,B,"Theta, 8 s",sub-003,3,688.04,1
+eight,B,"Theta, 8 s",sub-003,3,708.0,1
+eight,B,"Theta, 8 s",sub-003,3,743.0,1
+eight,B,"Theta, 8 s",sub-003,4,799.6,1
+eight,B,"Theta, 8 s",sub-003,4,814.6,1
+eight,B,"Theta, 8 s",sub-003,4,834.0,1
+eight,B,"Theta, 8 s",sub-003,4,849.0,1
+eight,B,"Theta, 8 s",sub-003,4,864.0,0
+eight,A,"Theta, 8 s",sub-004,1,273.32,1
+eight,A,"Theta, 8 s",sub-004,2,451.0,1
+eight,A,"Theta, 8 s",sub-004,2,469.0,1
+eight,A,"Theta, 8 s",sub-004,3,628.0,1
+eight,A,"Theta, 8 s",sub-004,3,651.0,1
+eight,A,"Theta, 8 s",sub-004,3,696.0,1
+eight,A,"Theta, 8 s",sub-004,3,740.12,1
+eight,A,"Theta, 8 s",sub-004,3,786.0,1
+eight,A,"Theta, 8 s",sub-004,4,804.64,1
+eight,A,"Theta, 8 s",sub-004,4,868.0,1
+eight,B,"Theta, 8 s",sub-004,1,273.32,1
+eight,B,"Theta, 8 s",sub-004,1,289.0,1
+eight,B,"Theta, 8 s",sub-004,1,309.28,0
+eight,B,"Theta, 8 s",sub-004,1,374.0,0
+eight,B,"Theta, 8 s",sub-004,2,450.44,1
+eight,B,"Theta, 8 s",sub-004,2,467.0,1
+eight,B,"Theta, 8 s",sub-004,2,482.0,1
+eight,B,"Theta, 8 s",sub-004,2,497.0,1
+eight,B,"Theta, 8 s",sub-004,2,512.8,1
+eight,B,"Theta, 8 s",sub-004,3,627.68,1
+eight,B,"Theta, 8 s",sub-004,3,646.0,1
+eight,B,"Theta, 8 s",sub-004,3,661.0,1
+eight,B,"Theta, 8 s",sub-004,3,676.0,0
+eight,B,"Theta, 8 s",sub-004,3,692.0,1
+eight,B,"Theta, 8 s",sub-004,4,804.64,1
+eight,B,"Theta, 8 s",sub-004,4,853.0,1
+eight,B,"Theta, 8 s",sub-004,4,868.0,1
+eight,B,"Theta, 8 s",sub-004,4,884.0,1
+eight,B,"Theta, 8 s",sub-004,4,899.0,1
+eight,B,"Theta, 8 s",sub-005,1,446.0,0
+eight,B,"Theta, 8 s",sub-005,1,478.0,0
+eight,A,"Theta, 8 s",sub-006,2,618.32,0
+eight,B,"Theta, 8 s",sub-006,1,440.32,0
+eight,B,"Theta, 8 s",sub-006,2,618.32,0
+eight,B,"Theta, 8 s",sub-006,3,795.0,1
+eight,B,"Theta, 8 s",sub-006,4,1055.0,1
+eight,A,"Theta, 8 s",sub-007,1,263.88,1
+eight,A,"Theta, 8 s",sub-007,2,479.0,1
+eight,A,"Theta, 8 s",sub-007,2,571.0,0
+eight,A,"Theta, 8 s",sub-007,2,586.16,1
+eight,A,"Theta, 8 s",sub-007,3,618.24,1
+eight,A,"Theta, 8 s",sub-007,3,635.44,1
+eight,A,"Theta, 8 s",sub-007,3,678.0,1
+eight,A,"Theta, 8 s",sub-007,3,730.2,1
+eight,A,"Theta, 8 s",sub-007,4,794.12,0
+eight,A,"Theta, 8 s",sub-007,4,862.0,1
+eight,B,"Theta, 8 s",sub-007,1,263.88,1
+eight,B,"Theta, 8 s",sub-007,1,283.0,1
+eight,B,"Theta, 8 s",sub-007,1,308.0,0
+eight,B,"Theta, 8 s",sub-007,1,331.0,1
+eight,B,"Theta, 8 s",sub-007,1,346.2,1
+eight,B,"Theta, 8 s",sub-007,2,439.92,0
+eight,B,"Theta, 8 s",sub-007,2,462.08,0
+eight,B,"Theta, 8 s",sub-007,2,477.08,1
+eight,B,"Theta, 8 s",sub-007,2,492.08,0
+eight,B,"Theta, 8 s",sub-007,2,507.08,0
+eight,B,"Theta, 8 s",sub-007,3,617.72,1
+eight,B,"Theta, 8 s",sub-007,3,632.72,0
+eight,B,"Theta, 8 s",sub-007,3,659.0,0
+eight,B,"Theta, 8 s",sub-007,3,675.0,0
+eight,B,"Theta, 8 s",sub-007,3,690.0,1
+eight,B,"Theta, 8 s",sub-007,4,794.12,0
+eight,B,"Theta, 8 s",sub-007,4,809.12,1
+eight,B,"Theta, 8 s",sub-007,4,824.12,0
+eight,B,"Theta, 8 s",sub-007,4,839.12,0
+eight,B,"Theta, 8 s",sub-007,4,854.12,1
+eight,B,"Theta, 8 s",sub-008,1,285.36,1
+eight,B,"Theta, 8 s",sub-008,1,300.36,0
+eight,B,"Theta, 8 s",sub-008,1,377.76,1
+eight,B,"Theta, 8 s",sub-008,1,425.0,0
+eight,B,"Theta, 8 s",sub-008,1,451.0,1
+eight,B,"Theta, 8 s",sub-008,2,509.0,1
+eight,B,"Theta, 8 s",sub-008,2,524.0,1
+eight,B,"Theta, 8 s",sub-008,2,543.0,1
+eight,B,"Theta, 8 s",sub-008,2,578.68,0
+eight,B,"Theta, 8 s",sub-008,2,594.8,0
+eight,B,"Theta, 8 s",sub-008,3,640.0,1
+eight,B,"Theta, 8 s",sub-008,3,656.0,0
+eight,B,"Theta, 8 s",sub-008,3,676.0,0
+eight,B,"Theta, 8 s",sub-008,3,712.0,1
+eight,B,"Theta, 8 s",sub-008,3,790.0,1
+eight,B,"Theta, 8 s",sub-008,4,816.52,1
+eight,B,"Theta, 8 s",sub-008,4,831.52,1
+eight,B,"Theta, 8 s",sub-008,4,847.28,0
+eight,B,"Theta, 8 s",sub-008,4,887.68,1
+eight,B,"Theta, 8 s",sub-008,4,928.0,1
+eight,A,"Theta, 8 s",sub-009,3,763.0,0
+eight,B,"Theta, 8 s",sub-009,1,449.0,1
+eight,B,"Theta, 8 s",sub-009,2,602.0,1
+eight,B,"Theta, 8 s",sub-009,2,626.6,0
+eight,B,"Theta, 8 s",sub-009,3,758.0,0
+eight,B,"Theta, 8 s",sub-010,4,806.72,1
+eight,B,"Theta, 8 s",sub-011,2,535.72,0
+eight,A,"Theta, 8 s",sub-012,4,1001.68,0
+eight,B,"Theta, 8 s",sub-012,1,523.04,1
+eight,B,"Theta, 8 s",sub-012,2,571.0,1
+eight,B,"Theta, 8 s",sub-012,2,604.92,0
+eight,B,"Theta, 8 s",sub-012,2,707.0,1
+eight,B,"Theta, 8 s",sub-012,3,817.44,1
+eight,B,"Theta, 8 s",sub-012,3,874.0,1
+eight,B,"Theta, 8 s",sub-012,4,891.88,0
+eight,B,"Theta, 8 s",sub-012,4,909.0,0
+eight,B,"Theta, 8 s",sub-012,4,934.0,1
+eight,B,"Theta, 8 s",sub-012,4,955.0,0
+eight,B,"Theta, 8 s",sub-012,4,975.0,1
+eight,A,"Theta, 8 s",sub-014,1,325.0,1
+eight,B,"Theta, 8 s",sub-014,1,245.0,0
+eight,B,"Theta, 8 s",sub-014,1,260.0,1
+eight,B,"Theta, 8 s",sub-014,1,279.0,1
+eight,B,"Theta, 8 s",sub-014,1,318.0,1
+eight,B,"Theta, 8 s",sub-014,1,371.0,1
+eight,B,"Theta, 8 s",sub-014,2,490.0,1
+eight,B,"Theta, 8 s",sub-014,2,555.0,0
+eight,B,"Theta, 8 s",sub-014,2,573.0,0
+eight,B,"Theta, 8 s",sub-014,3,705.0,0
+eight,B,"Theta, 8 s",sub-014,3,720.04,0
+eight,B,"Theta, 8 s",sub-014,3,756.0,0
+eight,B,"Theta, 8 s",sub-014,4,815.0,0
+eight,B,"Theta, 8 s",sub-014,4,838.0,0
+eight,B,"Theta, 8 s",sub-014,4,938.0,1
+eight,A,"Theta, 8 s",sub-015,1,279.88,1
+eight,B,"Theta, 8 s",sub-015,1,279.88,1
+eight,B,"Theta, 8 s",sub-015,2,457.0,1
+eight,B,"Theta, 8 s",sub-015,3,638.0,1
+eight,B,"Theta, 8 s",sub-015,3,762.52,1
+eight,B,"Theta, 8 s",sub-015,4,811.16,1
+eight,B,"Theta, 8 s",sub-015,4,936.0,0
+eight,A,"Theta, 8 s",sub-016,1,258.52,1
+eight,A,"Theta, 8 s",sub-016,3,613.0,1
+eight,B,"Theta, 8 s",sub-016,1,258.52,1
+eight,B,"Theta, 8 s",sub-016,1,313.0,1
+eight,B,"Theta, 8 s",sub-016,2,460.0,1
+eight,B,"Theta, 8 s",sub-016,2,485.0,1
+eight,B,"Theta, 8 s",sub-016,2,504.0,1
+eight,B,"Theta, 8 s",sub-016,2,536.0,1
+eight,B,"Theta, 8 s",sub-016,2,581.0,1
+eight,B,"Theta, 8 s",sub-016,3,612.88,1
+eight,B,"Theta, 8 s",sub-016,3,650.0,1
+eight,B,"Theta, 8 s",sub-016,3,665.0,1
+eight,B,"Theta, 8 s",sub-016,3,686.0,0
+eight,B,"Theta, 8 s",sub-016,3,717.0,1
+eight,B,"Theta, 8 s",sub-016,4,793.0,1
+eight,B,"Theta, 8 s",sub-016,4,815.0,1
+eight,B,"Theta, 8 s",sub-016,4,848.0,1
+eight,B,"Theta, 8 s",sub-016,4,892.0,1
+eight,B,"Theta, 8 s",sub-016,4,959.0,1
+eight,A,"Theta, 8 s",sub-018,3,653.44,1
+eight,A,"Theta, 8 s",sub-018,3,668.44,1
+eight,B,"Theta, 8 s",sub-018,1,346.0,1
+eight,B,"Theta, 8 s",sub-018,2,600.0,1
+eight,B,"Theta, 8 s",sub-018,3,637.0,0
+eight,B,"Theta, 8 s",sub-018,3,652.0,1
+eight,B,"Theta, 8 s",sub-018,3,667.08,1
+eight,B,"Theta, 8 s",sub-018,3,682.08,0
+eight,B,"Theta, 8 s",sub-018,3,697.08,1
+eight,B,"Theta, 8 s",sub-018,4,808.0,0
+eight,B,"Theta, 8 s",sub-019,2,633.0,1
+eight,A,"Theta, 8 s",sub-020,1,292.72,1
+eight,B,"Theta, 8 s",sub-020,1,292.72,1
+eight,B,"Theta, 8 s",sub-020,3,796.0,0
+eight,A,Universal Brain,sub-001,1,245.04,1
+eight,A,Universal Brain,sub-001,1,260.04,1
+eight,A,Universal Brain,sub-001,1,285.16,0
+eight,A,Universal Brain,sub-001,1,300.16,0
+eight,A,Universal Brain,sub-001,1,315.16,1
+eight,A,Universal Brain,sub-001,1,337.04,1
+eight,A,Universal Brain,sub-001,1,360.0,1
+eight,A,Universal Brain,sub-001,1,403.0,1
+eight,A,Universal Brain,sub-001,2,422.12,0
+eight,A,Universal Brain,sub-001,2,442.0,0
+eight,B,Universal Brain,sub-001,1,320.0,0
+eight,B,Universal Brain,sub-001,2,483.88,0
+eight,B,Universal Brain,sub-001,2,548.52,1
+eight,B,Universal Brain,sub-001,3,599.32,1
+eight,B,Universal Brain,sub-001,3,663.0,1
+eight,B,Universal Brain,sub-001,3,757.56,0
+eight,B,Universal Brain,sub-001,4,776.36,1
+eight,B,Universal Brain,sub-001,4,804.0,1
+eight,B,Universal Brain,sub-001,4,829.0,1
+eight,B,Universal Brain,sub-001,4,860.0,1
+eight,B,Universal Brain,sub-001,4,894.28,1
+eight,A,Universal Brain,sub-002,2,471.0,1
+eight,A,Universal Brain,sub-002,2,504.12,1
+eight,A,Universal Brain,sub-002,2,526.0,1
+eight,A,Universal Brain,sub-002,3,642.0,0
+eight,A,Universal Brain,sub-002,3,657.0,1
+eight,A,Universal Brain,sub-002,3,683.0,1
+eight,A,Universal Brain,sub-002,3,730.0,1
+eight,A,Universal Brain,sub-002,4,771.2,1
+eight,A,Universal Brain,sub-002,4,786.2,1
+eight,A,Universal Brain,sub-002,4,801.2,1
+eight,B,Universal Brain,sub-002,4,771.2,1
+eight,B,Universal Brain,sub-002,4,887.56,1
+eight,B,Universal Brain,sub-002,4,908.0,1
+eight,A,Universal Brain,sub-003,1,268.28,0
+eight,A,Universal Brain,sub-003,1,283.28,1
+eight,A,Universal Brain,sub-003,1,298.28,1
+eight,A,Universal Brain,sub-003,1,313.28,0
+eight,A,Universal Brain,sub-003,1,328.28,1
+eight,A,Universal Brain,sub-003,1,343.28,0
+eight,A,Universal Brain,sub-003,1,359.0,1
+eight,A,Universal Brain,sub-003,1,374.08,1
+eight,A,Universal Brain,sub-003,1,392.0,1
+eight,A,Universal Brain,sub-003,1,428.0,1
+eight,B,Universal Brain,sub-003,1,268.28,0
+eight,B,Universal Brain,sub-003,1,284.0,1
+eight,B,Universal Brain,sub-003,1,310.0,1
+eight,B,Universal Brain,sub-003,1,341.16,1
+eight,B,Universal Brain,sub-003,1,379.0,0
+eight,B,Universal Brain,sub-003,2,449.0,1
+eight,B,Universal Brain,sub-003,2,476.0,0
+eight,B,Universal Brain,sub-003,2,492.0,1
+eight,B,Universal Brain,sub-003,2,511.2,1
+eight,B,Universal Brain,sub-003,2,526.2,0
+eight,B,Universal Brain,sub-003,3,624.0,1
+eight,B,Universal Brain,sub-003,3,640.0,0
+eight,B,Universal Brain,sub-003,3,656.24,1
+eight,B,Universal Brain,sub-003,3,685.64,1
+eight,B,Universal Brain,sub-003,3,701.0,1
+eight,B,Universal Brain,sub-003,4,799.6,1
+eight,B,Universal Brain,sub-003,4,814.6,1
+eight,B,Universal Brain,sub-003,4,834.0,1
+eight,B,Universal Brain,sub-003,4,852.08,1
+eight,B,Universal Brain,sub-003,4,874.0,1
+eight,A,Universal Brain,sub-004,1,273.32,1
+eight,A,Universal Brain,sub-004,1,291.0,1
+eight,A,Universal Brain,sub-004,2,452.16,1
+eight,A,Universal Brain,sub-004,2,558.0,1
+eight,A,Universal Brain,sub-004,2,573.2,1
+eight,A,Universal Brain,sub-004,3,630.0,1
+eight,A,Universal Brain,sub-004,3,693.0,1
+eight,A,Universal Brain,sub-004,3,728.0,0
+eight,A,Universal Brain,sub-004,3,777.0,1
+eight,A,Universal Brain,sub-004,4,804.64,1
+eight,B,Universal Brain,sub-004,1,273.32,1
+eight,A,Universal Brain,sub-005,1,465.0,0
+eight,A,Universal Brain,sub-005,2,543.64,0
+eight,A,Universal Brain,sub-005,2,615.72,0
+eight,A,Universal Brain,sub-005,2,640.0,1
+eight,A,Universal Brain,sub-005,3,693.16,0
+eight,A,Universal Brain,sub-005,4,848.0,0
+eight,A,Universal Brain,sub-005,4,864.16,0
+eight,A,Universal Brain,sub-005,4,879.16,0
+eight,A,Universal Brain,sub-005,4,894.16,1
+eight,A,Universal Brain,sub-005,4,909.44,0
+eight,A,Universal Brain,sub-006,1,440.32,0
+eight,A,Universal Brain,sub-006,1,476.0,1
+eight,A,Universal Brain,sub-006,1,491.0,1
+eight,A,Universal Brain,sub-006,1,541.0,1
+eight,A,Universal Brain,sub-006,1,578.0,0
+eight,A,Universal Brain,sub-006,2,618.32,0
+eight,A,Universal Brain,sub-006,2,633.32,0
+eight,A,Universal Brain,sub-006,2,657.0,0
+eight,A,Universal Brain,sub-006,2,723.0,0
+eight,A,Universal Brain,sub-006,2,738.0,1
+eight,B,Universal Brain,sub-006,2,618.32,0
+eight,B,Universal Brain,sub-006,3,794.52,1
+eight,B,Universal Brain,sub-006,3,812.0,1
+eight,B,Universal Brain,sub-006,3,871.0,0
+eight,B,Universal Brain,sub-006,3,898.0,1
+eight,B,Universal Brain,sub-006,3,946.0,0
+eight,B,Universal Brain,sub-006,4,1044.0,1
+eight,B,Universal Brain,sub-006,4,1098.0,1
+eight,A,Universal Brain,sub-007,1,263.88,1
+eight,A,Universal Brain,sub-007,1,311.0,0
+eight,A,Universal Brain,sub-007,1,337.16,1
+eight,A,Universal Brain,sub-007,1,362.0,1
+eight,A,Universal Brain,sub-007,2,439.92,0
+eight,A,Universal Brain,sub-007,2,507.0,0
+eight,A,Universal Brain,sub-007,2,527.0,0
+eight,A,Universal Brain,sub-007,2,545.0,0
+eight,A,Universal Brain,sub-007,2,591.0,1
+eight,A,Universal Brain,sub-007,3,617.72,1
+eight,B,Universal Brain,sub-007,1,263.88,1
+eight,B,Universal Brain,sub-007,3,629.0,0
+eight,A,Universal Brain,sub-008,1,285.36,1
+eight,A,Universal Brain,sub-008,1,300.36,0
+eight,A,Universal Brain,sub-008,1,315.36,0
+eight,A,Universal Brain,sub-008,1,332.28,1
+eight,A,Universal Brain,sub-008,1,352.0,0
+eight,A,Universal Brain,sub-008,1,379.84,1
+eight,A,Universal Brain,sub-008,1,395.8,1
+eight,A,Universal Brain,sub-008,1,410.88,0
+eight,A,Universal Brain,sub-008,1,431.0,0
+eight,A,Universal Brain,sub-008,1,448.0,1
+eight,B,Universal Brain,sub-008,1,285.36,1
+eight,B,Universal Brain,sub-008,1,311.88,1
+eight,B,Universal Brain,sub-008,2,497.16,1
+eight,B,Universal Brain,sub-008,2,580.52,0
+eight,B,Universal Brain,sub-008,2,624.0,0
+eight,B,Universal Brain,sub-008,3,761.56,0
+eight,B,Universal Brain,sub-008,4,825.64,1
+eight,B,Universal Brain,sub-008,4,863.0,1
+eight,A,Universal Brain,sub-009,1,338.0,1
+eight,A,Universal Brain,sub-009,1,375.28,1
+eight,A,Universal Brain,sub-009,1,431.0,1
+eight,A,Universal Brain,sub-009,1,447.0,1
+eight,A,Universal Brain,sub-009,1,462.0,1
+eight,A,Universal Brain,sub-009,1,477.0,1
+eight,A,Universal Brain,sub-009,2,504.28,1
+eight,A,Universal Brain,sub-009,2,520.0,0
+eight,A,Universal Brain,sub-009,2,535.0,1
+eight,A,Universal Brain,sub-009,2,552.0,0
+eight,B,Universal Brain,sub-009,2,555.0,1
+eight,B,Universal Brain,sub-009,3,806.0,1
+eight,B,Universal Brain,sub-009,4,858.52,1
+eight,B,Universal Brain,sub-009,4,1025.0,1
+eight,A,Universal Brain,sub-010,1,275.36,0
+eight,A,Universal Brain,sub-010,1,290.44,0
+eight,A,Universal Brain,sub-010,1,306.0,1
+eight,A,Universal Brain,sub-010,1,321.0,0
+eight,A,Universal Brain,sub-010,1,338.2,1
+eight,A,Universal Brain,sub-010,1,353.28,1
+eight,A,Universal Brain,sub-010,1,368.28,1
+eight,A,Universal Brain,sub-010,1,383.28,1
+eight,A,Universal Brain,sub-010,1,398.28,0
+eight,A,Universal Brain,sub-010,1,413.28,1
+eight,B,Universal Brain,sub-010,1,275.36,0
+eight,B,Universal Brain,sub-010,1,310.0,0
+eight,B,Universal Brain,sub-010,1,325.0,0
+eight,B,Universal Brain,sub-010,1,345.0,1
+eight,B,Universal Brain,sub-010,1,374.2,1
+eight,B,Universal Brain,sub-010,2,458.0,0
+eight,B,Universal Brain,sub-010,2,489.04,1
+eight,B,Universal Brain,sub-010,2,504.56,1
+eight,B,Universal Brain,sub-010,2,524.0,1
+eight,B,Universal Brain,sub-010,2,573.6,0
+eight,B,Universal Brain,sub-010,3,653.72,1
+eight,B,Universal Brain,sub-010,3,720.0,0
+eight,B,Universal Brain,sub-010,3,765.08,1
+eight,B,Universal Brain,sub-010,4,815.0,0
+eight,B,Universal Brain,sub-010,4,908.0,1
+eight,B,Universal Brain,sub-010,4,925.12,1
+eight,B,Universal Brain,sub-010,4,967.0,0
+eight,A,Universal Brain,sub-011,1,357.4,1
+eight,A,Universal Brain,sub-011,1,374.2,1
+eight,A,Universal Brain,sub-011,1,392.84,0
+eight,A,Universal Brain,sub-011,1,409.84,1
+eight,A,Universal Brain,sub-011,1,440.92,0
+eight,A,Universal Brain,sub-011,1,458.44,0
+eight,A,Universal Brain,sub-011,1,481.48,0
+eight,A,Universal Brain,sub-011,1,500.64,1
+eight,A,Universal Brain,sub-011,1,515.64,0
+eight,A,Universal Brain,sub-011,2,535.72,0
+eight,B,Universal Brain,sub-011,1,357.4,1
+eight,B,Universal Brain,sub-011,1,404.08,1
+eight,B,Universal Brain,sub-011,1,445.8,0
+eight,B,Universal Brain,sub-011,2,535.72,0
+eight,B,Universal Brain,sub-011,2,569.44,0
+eight,B,Universal Brain,sub-011,2,616.0,0
+eight,B,Universal Brain,sub-011,2,634.84,1
+eight,B,Universal Brain,sub-011,2,651.0,0
+eight,B,Universal Brain,sub-011,3,711.6,1
+eight,B,Universal Brain,sub-011,3,726.6,1
+eight,B,Universal Brain,sub-011,3,755.44,1
+eight,B,Universal Brain,sub-011,3,770.44,1
+eight,B,Universal Brain,sub-011,3,826.0,1
+eight,B,Universal Brain,sub-011,4,913.0,0
+eight,B,Universal Brain,sub-011,4,928.32,0
+eight,B,Universal Brain,sub-011,4,981.0,0
+eight,B,Universal Brain,sub-011,4,996.36,0
+eight,B,Universal Brain,sub-011,4,1018.0,0
+eight,A,Universal Brain,sub-012,1,361.16,0
+eight,A,Universal Brain,sub-012,1,382.0,1
+eight,A,Universal Brain,sub-012,1,397.0,0
+eight,A,Universal Brain,sub-012,1,421.2,0
+eight,A,Universal Brain,sub-012,1,441.96,0
+eight,A,Universal Brain,sub-012,1,456.96,0
+eight,A,Universal Brain,sub-012,1,472.0,0
+eight,A,Universal Brain,sub-012,1,487.88,1
+eight,A,Universal Brain,sub-012,1,502.88,1
+eight,A,Universal Brain,sub-012,1,517.88,1
+eight,B,Universal Brain,sub-012,1,361.16,0
+eight,B,Universal Brain,sub-012,1,392.0,1
+eight,B,Universal Brain,sub-012,1,441.96,0
+eight,B,Universal Brain,sub-012,1,487.88,1
+eight,B,Universal Brain,sub-012,1,502.88,1
+eight,B,Universal Brain,sub-012,2,583.0,0
+eight,B,Universal Brain,sub-012,2,660.0,0
+eight,B,Universal Brain,sub-012,2,705.0,1
+eight,B,Universal Brain,sub-012,3,721.68,0
+eight,B,Universal Brain,sub-012,3,794.0,1
+eight,B,Universal Brain,sub-012,3,810.56,0
+eight,B,Universal Brain,sub-012,3,842.68,0
+eight,B,Universal Brain,sub-012,3,869.0,1
+eight,B,Universal Brain,sub-012,4,891.88,0
+eight,B,Universal Brain,sub-012,4,908.72,1
+eight,B,Universal Brain,sub-012,4,929.0,1
+eight,B,Universal Brain,sub-012,4,944.0,1
+eight,B,Universal Brain,sub-012,4,978.28,1
+eight,A,Universal Brain,sub-014,1,245.0,0
+eight,A,Universal Brain,sub-014,1,260.0,1
+eight,A,Universal Brain,sub-014,1,275.0,0
+eight,A,Universal Brain,sub-014,1,290.0,1
+eight,A,Universal Brain,sub-014,1,305.0,0
+eight,A,Universal Brain,sub-014,1,320.0,1
+eight,A,Universal Brain,sub-014,1,335.0,1
+eight,A,Universal Brain,sub-014,1,350.0,1
+eight,A,Universal Brain,sub-014,1,365.76,1
+eight,A,Universal Brain,sub-014,1,380.76,1
+eight,B,Universal Brain,sub-014,1,277.0,1
+eight,B,Universal Brain,sub-014,1,292.0,1
+eight,B,Universal Brain,sub-014,1,328.0,0
+eight,B,Universal Brain,sub-014,1,343.0,0
+eight,B,Universal Brain,sub-014,1,386.0,0
+eight,B,Universal Brain,sub-014,2,455.0,0
+eight,B,Universal Brain,sub-014,2,471.0,0
+eight,B,Universal Brain,sub-014,2,500.0,0
+eight,B,Universal Brain,sub-014,2,532.0,1
+eight,B,Universal Brain,sub-014,2,574.0,1
+eight,B,Universal Brain,sub-014,3,633.0,0
+eight,B,Universal Brain,sub-014,3,648.0,1
+eight,B,Universal Brain,sub-014,3,714.0,1
+eight,B,Universal Brain,sub-014,3,729.0,1
+eight,B,Universal Brain,sub-014,3,744.72,0
+eight,B,Universal Brain,sub-014,4,793.0,0
+eight,B,Universal Brain,sub-014,4,812.0,1
+eight,B,Universal Brain,sub-014,4,843.0,1
+eight,B,Universal Brain,sub-014,4,864.04,1
+eight,B,Universal Brain,sub-014,4,887.0,1
+eight,A,Universal Brain,sub-015,1,279.88,1
+eight,A,Universal Brain,sub-015,1,294.88,1
+eight,A,Universal Brain,sub-015,1,309.88,1
+eight,A,Universal Brain,sub-015,1,324.88,1
+eight,A,Universal Brain,sub-015,1,339.88,0
+eight,A,Universal Brain,sub-015,1,354.88,1
+eight,A,Universal Brain,sub-015,1,369.88,1
+eight,A,Universal Brain,sub-015,1,384.88,1
+eight,A,Universal Brain,sub-015,1,399.88,1
+eight,A,Universal Brain,sub-015,1,417.0,0
+eight,B,Universal Brain,sub-015,1,281.0,0
+eight,B,Universal Brain,sub-015,1,302.0,0
+eight,B,Universal Brain,sub-015,1,325.0,1
+eight,B,Universal Brain,sub-015,1,358.0,0
+eight,B,Universal Brain,sub-015,1,423.0,1
+eight,B,Universal Brain,sub-015,2,457.0,1
+eight,B,Universal Brain,sub-015,2,479.0,1
+eight,B,Universal Brain,sub-015,2,495.0,0
+eight,B,Universal Brain,sub-015,2,512.0,0
+eight,B,Universal Brain,sub-015,2,535.0,0
+eight,B,Universal Brain,sub-015,3,634.08,1
+eight,B,Universal Brain,sub-015,3,649.08,1
+eight,B,Universal Brain,sub-015,3,716.0,1
+eight,B,Universal Brain,sub-015,3,732.0,1
+eight,B,Universal Brain,sub-015,3,747.24,1
+eight,B,Universal Brain,sub-015,4,811.16,1
+eight,B,Universal Brain,sub-015,4,841.0,1
+eight,B,Universal Brain,sub-015,4,856.0,0
+eight,B,Universal Brain,sub-015,4,871.0,1
+eight,B,Universal Brain,sub-015,4,892.0,1
+eight,A,Universal Brain,sub-018,1,273.24,0
+eight,A,Universal Brain,sub-018,1,289.0,0
+eight,A,Universal Brain,sub-018,1,306.08,1
+eight,A,Universal Brain,sub-018,1,340.0,1
+eight,A,Universal Brain,sub-018,1,361.0,1
+eight,A,Universal Brain,sub-018,1,392.0,1
+eight,A,Universal Brain,sub-018,2,534.0,0
+eight,A,Universal Brain,sub-018,2,597.0,1
+eight,A,Universal Brain,sub-018,2,619.0,0
+eight,A,Universal Brain,sub-018,3,634.0,0
+eight,B,Universal Brain,sub-018,1,273.24,0
+eight,B,Universal Brain,sub-018,3,627.44,1
+eight,B,Universal Brain,sub-018,3,645.0,1
+eight,B,Universal Brain,sub-018,3,660.0,1
+eight,B,Universal Brain,sub-018,3,675.0,1
+eight,B,Universal Brain,sub-018,3,690.0,1
+eight,B,Universal Brain,sub-018,4,804.56,1
+eight,A,Universal Brain,sub-019,1,333.2,0
+eight,A,Universal Brain,sub-019,1,348.2,1
+eight,A,Universal Brain,sub-019,1,363.2,1
+eight,A,Universal Brain,sub-019,1,378.2,0
+eight,A,Universal Brain,sub-019,1,403.0,0
+eight,A,Universal Brain,sub-019,1,418.0,1
+eight,A,Universal Brain,sub-019,1,442.0,1
+eight,A,Universal Brain,sub-019,1,461.0,0
+eight,A,Universal Brain,sub-019,1,476.0,0
+eight,A,Universal Brain,sub-019,1,491.0,0
+eight,B,Universal Brain,sub-019,1,340.0,0
+eight,B,Universal Brain,sub-019,1,467.0,0
+eight,B,Universal Brain,sub-019,2,511.0,1
+eight,B,Universal Brain,sub-019,2,670.0,0
+eight,B,Universal Brain,sub-019,4,950.0,1
+eight,A,Universal Brain,sub-020,1,292.72,1
+eight,A,Universal Brain,sub-020,1,307.72,0
+eight,A,Universal Brain,sub-020,1,322.72,0
+eight,A,Universal Brain,sub-020,1,338.24,0
+eight,A,Universal Brain,sub-020,1,353.24,1
+eight,A,Universal Brain,sub-020,1,378.0,1
+eight,A,Universal Brain,sub-020,1,393.0,0
+eight,A,Universal Brain,sub-020,1,408.76,0
+eight,A,Universal Brain,sub-020,1,423.76,1
+eight,A,Universal Brain,sub-020,1,439.0,1
+eight,B,Universal Brain,sub-020,1,292.72,1
+eight,B,Universal Brain,sub-020,1,307.72,0
+eight,B,Universal Brain,sub-020,1,322.72,0
+eight,B,Universal Brain,sub-020,1,429.0,1
+eight,B,Universal Brain,sub-020,2,480.0,0
+eight,B,Universal Brain,sub-020,2,495.0,0
+eight,B,Universal Brain,sub-020,3,802.0,0
+eight,B,Universal Brain,sub-020,4,879.0,1
+eight,B,Universal Brain,sub-020,4,956.92,1
+eight,B,Universal Brain,sub-020,4,971.92,1
+eight,A,Blink counter,sub-001,1,245.04,1
+eight,A,Blink counter,sub-001,1,260.04,1
+eight,A,Blink counter,sub-001,1,315.0,1
+eight,A,Blink counter,sub-001,1,368.0,1
+eight,A,Blink counter,sub-001,1,403.0,1
+eight,A,Blink counter,sub-001,2,429.64,0
+eight,A,Blink counter,sub-001,2,451.0,1
+eight,A,Blink counter,sub-001,2,466.0,0
+eight,A,Blink counter,sub-001,2,482.2,1
+eight,A,Blink counter,sub-001,2,498.0,1
+eight,B,Blink counter,sub-001,2,483.88,0
+eight,B,Blink counter,sub-001,4,788.0,1
+eight,B,Blink counter,sub-001,4,804.0,1
+eight,B,Blink counter,sub-001,4,835.0,1
+eight,B,Blink counter,sub-001,4,859.12,1
+eight,B,Blink counter,sub-001,4,902.0,1
+eight,A,Blink counter,sub-002,1,241.0,1
+eight,A,Blink counter,sub-002,1,271.0,1
+eight,A,Blink counter,sub-002,1,294.0,1
+eight,A,Blink counter,sub-002,1,313.04,1
+eight,A,Blink counter,sub-002,1,352.36,1
+eight,A,Blink counter,sub-002,1,399.16,1
+eight,A,Blink counter,sub-002,2,419.04,1
+eight,A,Blink counter,sub-002,2,434.04,0
+eight,A,Blink counter,sub-002,2,449.04,1
+eight,A,Blink counter,sub-002,2,465.0,1
+eight,B,Blink counter,sub-002,2,471.0,1
+eight,B,Blink counter,sub-002,2,503.12,1
+eight,B,Blink counter,sub-002,2,549.04,1
+eight,B,Blink counter,sub-002,3,607.12,1
+eight,B,Blink counter,sub-002,3,629.24,1
+eight,B,Blink counter,sub-002,3,657.0,1
+eight,B,Blink counter,sub-002,3,740.0,1
+eight,B,Blink counter,sub-002,4,771.2,1
+eight,B,Blink counter,sub-002,4,786.2,1
+eight,B,Blink counter,sub-002,4,802.0,1
+eight,B,Blink counter,sub-002,4,818.12,1
+eight,B,Blink counter,sub-002,4,856.12,1
+eight,A,Blink counter,sub-003,1,268.28,0
+eight,A,Blink counter,sub-003,1,283.28,1
+eight,A,Blink counter,sub-003,1,299.0,1
+eight,A,Blink counter,sub-003,1,314.16,1
+eight,A,Blink counter,sub-003,1,329.16,1
+eight,A,Blink counter,sub-003,1,344.36,1
+eight,A,Blink counter,sub-003,1,361.0,0
+eight,A,Blink counter,sub-003,1,377.0,1
+eight,A,Blink counter,sub-003,1,392.0,1
+eight,A,Blink counter,sub-003,1,407.0,1
+eight,B,Blink counter,sub-003,2,448.84,1
+eight,B,Blink counter,sub-003,2,481.28,1
+eight,B,Blink counter,sub-003,2,497.0,1
+eight,B,Blink counter,sub-003,2,566.0,1
+eight,B,Blink counter,sub-003,2,581.0,0
+eight,B,Blink counter,sub-003,3,638.04,1
+eight,B,Blink counter,sub-003,3,654.32,1
+eight,B,Blink counter,sub-003,3,696.0,1
+eight,B,Blink counter,sub-003,3,711.0,0
+eight,B,Blink counter,sub-003,3,741.0,1
+eight,B,Blink counter,sub-003,4,808.08,1
+eight,B,Blink counter,sub-003,4,823.08,0
+eight,B,Blink counter,sub-003,4,840.12,1
+eight,B,Blink counter,sub-003,4,855.12,1
+eight,B,Blink counter,sub-003,4,888.28,1
+eight,A,Blink counter,sub-004,1,273.32,1
+eight,A,Blink counter,sub-004,1,288.32,1
+eight,A,Blink counter,sub-004,1,303.44,1
+eight,A,Blink counter,sub-004,1,319.0,1
+eight,A,Blink counter,sub-004,1,338.0,0
+eight,A,Blink counter,sub-004,1,354.6,1
+eight,A,Blink counter,sub-004,1,370.0,1
+eight,A,Blink counter,sub-004,1,389.0,0
+eight,A,Blink counter,sub-004,1,404.0,1
+eight,A,Blink counter,sub-004,1,419.04,1
+eight,B,Blink counter,sub-004,1,273.32,1
+eight,B,Blink counter,sub-004,1,299.0,1
+eight,B,Blink counter,sub-004,1,402.24,1
+eight,B,Blink counter,sub-004,2,450.44,1
+eight,B,Blink counter,sub-004,2,468.0,1
+eight,B,Blink counter,sub-004,2,487.0,1
+eight,B,Blink counter,sub-004,2,522.16,1
+eight,B,Blink counter,sub-004,2,537.16,1
+eight,B,Blink counter,sub-004,3,627.68,1
+eight,B,Blink counter,sub-004,3,642.68,1
+eight,B,Blink counter,sub-004,3,662.0,1
+eight,B,Blink counter,sub-004,3,682.56,1
+eight,B,Blink counter,sub-004,3,697.56,0
+eight,B,Blink counter,sub-004,4,804.64,1
+eight,B,Blink counter,sub-004,4,828.0,1
+eight,B,Blink counter,sub-004,4,847.0,1
+eight,B,Blink counter,sub-004,4,862.0,1
+eight,B,Blink counter,sub-004,4,882.0,1
+eight,A,Blink counter,sub-005,1,316.72,1
+eight,A,Blink counter,sub-005,1,331.72,0
+eight,A,Blink counter,sub-005,1,346.72,0
+eight,A,Blink counter,sub-005,1,367.0,1
+eight,A,Blink counter,sub-005,1,385.0,1
+eight,A,Blink counter,sub-005,1,413.0,1
+eight,A,Blink counter,sub-005,1,430.0,0
+eight,A,Blink counter,sub-005,1,446.0,0
+eight,A,Blink counter,sub-005,1,464.0,0
+eight,A,Blink counter,sub-005,1,479.0,1
+eight,B,Blink counter,sub-005,1,316.72,1
+eight,B,Blink counter,sub-005,1,346.0,0
+eight,B,Blink counter,sub-005,1,477.0,1
+eight,B,Blink counter,sub-005,3,726.0,1
+eight,B,Blink counter,sub-005,4,881.0,1
+eight,B,Blink counter,sub-005,4,911.68,1
+eight,A,Blink counter,sub-006,1,488.0,1
+eight,A,Blink counter,sub-006,1,524.0,0
+eight,A,Blink counter,sub-006,1,557.0,1
+eight,A,Blink counter,sub-006,1,572.0,1
+eight,A,Blink counter,sub-006,2,618.32,0
+eight,A,Blink counter,sub-006,2,639.0,1
+eight,A,Blink counter,sub-006,2,675.0,1
+eight,A,Blink counter,sub-006,2,700.0,1
+eight,A,Blink counter,sub-006,2,729.0,1
+eight,A,Blink counter,sub-006,3,794.52,1
+eight,B,Blink counter,sub-006,2,618.32,0
+eight,B,Blink counter,sub-006,3,794.52,1
+eight,B,Blink counter,sub-006,3,899.32,1
+eight,B,Blink counter,sub-006,4,1047.0,1
+eight,B,Blink counter,sub-006,4,1073.0,1
+eight,B,Blink counter,sub-006,4,1132.0,1
+eight,A,Blink counter,sub-007,1,263.88,1
+eight,A,Blink counter,sub-007,1,283.0,1
+eight,A,Blink counter,sub-007,1,298.0,1
+eight,A,Blink counter,sub-007,1,313.0,1
+eight,A,Blink counter,sub-007,1,331.0,1
+eight,A,Blink counter,sub-007,1,346.2,1
+eight,A,Blink counter,sub-007,1,366.0,1
+eight,A,Blink counter,sub-007,1,402.0,1
+eight,A,Blink counter,sub-007,1,417.16,1
+eight,A,Blink counter,sub-007,1,432.16,0
+eight,B,Blink counter,sub-007,1,344.36,1
+eight,B,Blink counter,sub-007,2,581.0,1
+eight,B,Blink counter,sub-007,3,618.24,1
+eight,B,Blink counter,sub-007,3,635.44,1
+eight,B,Blink counter,sub-007,3,737.36,1
+eight,B,Blink counter,sub-007,4,794.12,0
+eight,B,Blink counter,sub-007,4,850.4,1
+eight,B,Blink counter,sub-007,4,873.0,1
+eight,B,Blink counter,sub-007,4,900.0,1
+eight,B,Blink counter,sub-007,4,931.2,1
+eight,A,Blink counter,sub-008,1,285.36,1
+eight,A,Blink counter,sub-008,1,300.36,0
+eight,A,Blink counter,sub-008,1,315.36,0
+eight,A,Blink counter,sub-008,1,332.28,1
+eight,A,Blink counter,sub-008,1,347.68,0
+eight,A,Blink counter,sub-008,1,362.68,1
+eight,A,Blink counter,sub-008,1,377.76,1
+eight,A,Blink counter,sub-008,1,392.76,0
+eight,A,Blink counter,sub-008,1,414.24,1
+eight,A,Blink counter,sub-008,1,433.04,1
+eight,B,Blink counter,sub-008,1,285.36,1
+eight,B,Blink counter,sub-008,1,301.0,1
+eight,B,Blink counter,sub-008,1,363.0,0
+eight,B,Blink counter,sub-008,1,393.0,0
+eight,B,Blink counter,sub-008,1,437.0,1
+eight,B,Blink counter,sub-008,2,463.04,0
+eight,B,Blink counter,sub-008,2,498.0,1
+eight,B,Blink counter,sub-008,2,523.0,1
+eight,B,Blink counter,sub-008,2,538.0,1
+eight,B,Blink counter,sub-008,2,606.0,1
+eight,B,Blink counter,sub-008,3,639.16,1
+eight,B,Blink counter,sub-008,3,674.56,1
+eight,B,Blink counter,sub-008,3,711.0,1
+eight,B,Blink counter,sub-008,3,739.0,1
+eight,B,Blink counter,sub-008,4,816.52,1
+eight,B,Blink counter,sub-008,4,864.0,1
+eight,B,Blink counter,sub-008,4,880.0,1
+eight,B,Blink counter,sub-008,4,901.0,1
+eight,B,Blink counter,sub-008,4,962.12,1
+eight,A,Blink counter,sub-009,1,327.2,1
+eight,A,Blink counter,sub-009,1,344.0,0
+eight,A,Blink counter,sub-009,1,359.0,1
+eight,A,Blink counter,sub-009,1,375.28,1
+eight,A,Blink counter,sub-009,1,390.28,1
+eight,A,Blink counter,sub-009,1,405.28,0
+eight,A,Blink counter,sub-009,1,420.28,1
+eight,A,Blink counter,sub-009,1,435.28,1
+eight,A,Blink counter,sub-009,1,450.28,1
+eight,A,Blink counter,sub-009,1,465.28,1
+eight,B,Blink counter,sub-009,1,327.2,1
+eight,B,Blink counter,sub-009,1,359.0,1
+eight,B,Blink counter,sub-009,1,381.0,0
+eight,B,Blink counter,sub-009,1,400.04,1
+eight,B,Blink counter,sub-009,1,415.04,1
+eight,B,Blink counter,sub-009,2,504.28,1
+eight,B,Blink counter,sub-009,2,523.0,1
+eight,B,Blink counter,sub-009,2,549.0,1
+eight,B,Blink counter,sub-009,2,564.0,1
+eight,B,Blink counter,sub-009,2,579.0,1
+eight,B,Blink counter,sub-009,3,681.4,1
+eight,B,Blink counter,sub-009,3,698.0,1
+eight,B,Blink counter,sub-009,3,718.0,1
+eight,B,Blink counter,sub-009,3,737.0,1
+eight,B,Blink counter,sub-009,3,752.2,1
+eight,B,Blink counter,sub-009,4,858.52,1
+eight,B,Blink counter,sub-009,4,873.52,1
+eight,B,Blink counter,sub-009,4,888.52,1
+eight,B,Blink counter,sub-009,4,912.0,1
+eight,B,Blink counter,sub-009,4,929.0,1
+eight,A,Blink counter,sub-010,1,275.36,0
+eight,A,Blink counter,sub-010,1,294.72,0
+eight,A,Blink counter,sub-010,1,309.72,0
+eight,A,Blink counter,sub-010,1,325.0,0
+eight,A,Blink counter,sub-010,1,341.4,1
+eight,A,Blink counter,sub-010,1,358.0,1
+eight,A,Blink counter,sub-010,1,374.2,1
+eight,A,Blink counter,sub-010,1,397.0,0
+eight,A,Blink counter,sub-010,1,412.44,1
+eight,A,Blink counter,sub-010,1,435.52,0
+eight,B,Blink counter,sub-010,1,306.0,1
+eight,B,Blink counter,sub-010,2,452.48,0
+eight,B,Blink counter,sub-010,2,500.28,1
+eight,B,Blink counter,sub-010,2,529.04,1
+eight,B,Blink counter,sub-010,2,569.28,1
+eight,B,Blink counter,sub-010,2,592.0,1
+eight,B,Blink counter,sub-010,3,772.32,1
+eight,B,Blink counter,sub-010,4,962.0,1
+eight,A,Blink counter,sub-011,1,405.0,0
+eight,A,Blink counter,sub-011,1,436.0,1
+eight,A,Blink counter,sub-011,1,507.0,0
+eight,A,Blink counter,sub-011,1,522.0,1
+eight,A,Blink counter,sub-011,2,537.0,0
+eight,A,Blink counter,sub-011,2,625.0,0
+eight,A,Blink counter,sub-011,2,670.0,1
+eight,A,Blink counter,sub-011,3,711.6,1
+eight,A,Blink counter,sub-011,3,755.44,1
+eight,A,Blink counter,sub-011,3,772.4,1
+eight,B,Blink counter,sub-011,4,889.92,0
+eight,A,Blink counter,sub-012,1,381.96,1
+eight,A,Blink counter,sub-012,1,474.0,1
+eight,A,Blink counter,sub-012,1,503.0,1
+eight,A,Blink counter,sub-012,1,518.0,1
+eight,A,Blink counter,sub-012,2,574.0,1
+eight,A,Blink counter,sub-012,2,632.32,1
+eight,A,Blink counter,sub-012,2,663.0,1
+eight,A,Blink counter,sub-012,2,682.0,1
+eight,A,Blink counter,sub-012,2,704.0,1
+eight,A,Blink counter,sub-012,3,760.52,0
+eight,B,Blink counter,sub-012,1,519.0,1
+eight,B,Blink counter,sub-012,2,576.0,1
+eight,B,Blink counter,sub-012,2,707.0,1
+eight,B,Blink counter,sub-012,4,934.0,1
+eight,B,Blink counter,sub-012,4,950.0,0
+eight,B,Blink counter,sub-012,4,996.0,0
+eight,B,Blink counter,sub-012,4,1032.52,1
+eight,A,Blink counter,sub-014,1,245.0,0
+eight,A,Blink counter,sub-014,1,260.0,1
+eight,A,Blink counter,sub-014,1,285.0,1
+eight,A,Blink counter,sub-014,1,326.0,1
+eight,A,Blink counter,sub-014,1,368.0,0
+eight,A,Blink counter,sub-014,1,393.0,1
+eight,A,Blink counter,sub-014,1,409.0,1
+eight,A,Blink counter,sub-014,2,427.0,0
+eight,A,Blink counter,sub-014,2,448.0,1
+eight,A,Blink counter,sub-014,2,494.0,1
+eight,B,Blink counter,sub-014,2,506.0,0
+eight,B,Blink counter,sub-014,2,534.0,1
+eight,B,Blink counter,sub-014,3,683.0,1
+eight,B,Blink counter,sub-014,3,755.0,1
+eight,A,Blink counter,sub-015,1,279.88,1
+eight,A,Blink counter,sub-015,1,295.0,1
+eight,A,Blink counter,sub-015,1,312.0,1
+eight,A,Blink counter,sub-015,1,327.0,1
+eight,A,Blink counter,sub-015,1,342.0,1
+eight,A,Blink counter,sub-015,1,357.0,1
+eight,A,Blink counter,sub-015,1,373.0,1
+eight,A,Blink counter,sub-015,1,388.56,1
+eight,A,Blink counter,sub-015,1,404.32,0
+eight,A,Blink counter,sub-015,1,419.32,1
+eight,B,Blink counter,sub-015,1,279.88,1
+eight,B,Blink counter,sub-015,1,323.0,1
+eight,B,Blink counter,sub-015,1,341.0,1
+eight,B,Blink counter,sub-015,1,393.0,1
+eight,B,Blink counter,sub-015,2,457.0,1
+eight,B,Blink counter,sub-015,2,501.0,1
+eight,B,Blink counter,sub-015,3,634.08,1
+eight,B,Blink counter,sub-015,3,667.92,0
+eight,B,Blink counter,sub-015,3,695.0,1
+eight,B,Blink counter,sub-015,3,721.0,0
+eight,B,Blink counter,sub-015,3,794.0,1
+eight,B,Blink counter,sub-015,4,811.16,1
+eight,B,Blink counter,sub-015,4,876.0,0
+eight,B,Blink counter,sub-015,4,894.0,1
+eight,B,Blink counter,sub-015,4,933.48,1
+eight,A,Blink counter,sub-016,1,258.52,1
+eight,A,Blink counter,sub-016,1,273.52,1
+eight,A,Blink counter,sub-016,1,288.52,1
+eight,A,Blink counter,sub-016,1,303.52,1
+eight,A,Blink counter,sub-016,1,318.52,0
+eight,A,Blink counter,sub-016,1,333.52,0
+eight,A,Blink counter,sub-016,1,348.52,1
+eight,A,Blink counter,sub-016,1,363.52,1
+eight,A,Blink counter,sub-016,1,378.52,1
+eight,A,Blink counter,sub-016,1,393.52,1
+eight,B,Blink counter,sub-016,1,258.52,1
+eight,B,Blink counter,sub-016,1,273.52,1
+eight,B,Blink counter,sub-016,1,291.0,1
+eight,B,Blink counter,sub-016,1,310.0,1
+eight,B,Blink counter,sub-016,1,325.0,0
+eight,B,Blink counter,sub-016,2,438.0,1
+eight,B,Blink counter,sub-016,2,464.0,1
+eight,B,Blink counter,sub-016,2,479.0,1
+eight,B,Blink counter,sub-016,2,503.0,1
+eight,B,Blink counter,sub-016,2,523.0,1
+eight,B,Blink counter,sub-016,3,612.88,1
+eight,B,Blink counter,sub-016,3,627.88,0
+eight,B,Blink counter,sub-016,3,642.88,1
+eight,B,Blink counter,sub-016,3,660.0,1
+eight,B,Blink counter,sub-016,3,685.0,0
+eight,B,Blink counter,sub-016,4,789.88,1
+eight,B,Blink counter,sub-016,4,814.0,1
+eight,B,Blink counter,sub-016,4,829.0,1
+eight,B,Blink counter,sub-016,4,845.0,1
+eight,B,Blink counter,sub-016,4,865.0,1
+eight,A,Blink counter,sub-018,1,273.24,0
+eight,A,Blink counter,sub-018,1,288.24,1
+eight,A,Blink counter,sub-018,1,317.56,1
+eight,A,Blink counter,sub-018,1,339.0,1
+eight,A,Blink counter,sub-018,1,417.0,1
+eight,A,Blink counter,sub-018,2,450.32,0
+eight,A,Blink counter,sub-018,2,475.0,1
+eight,A,Blink counter,sub-018,2,509.36,1
+eight,A,Blink counter,sub-018,2,540.0,1
+eight,A,Blink counter,sub-018,2,555.08,1
+eight,B,Blink counter,sub-018,1,274.0,1
+eight,B,Blink counter,sub-018,1,341.0,1
+eight,B,Blink counter,sub-018,3,631.2,1
+eight,B,Blink counter,sub-018,3,646.6,1
+eight,B,Blink counter,sub-018,3,661.6,0
+eight,B,Blink counter,sub-018,3,676.6,1
+eight,B,Blink counter,sub-018,3,691.6,0
+eight,B,Blink counter,sub-018,4,804.56,1
+eight,B,Blink counter,sub-018,4,831.0,1
+eight,A,Blink counter,sub-019,1,333.2,0
+eight,A,Blink counter,sub-019,1,348.2,1
+eight,A,Blink counter,sub-019,1,374.0,1
+eight,A,Blink counter,sub-019,1,390.0,1
+eight,A,Blink counter,sub-019,1,409.0,1
+eight,A,Blink counter,sub-019,1,454.0,1
+eight,A,Blink counter,sub-019,1,473.0,1
+eight,A,Blink counter,sub-019,1,488.0,1
+eight,A,Blink counter,sub-019,2,510.32,1
+eight,A,Blink counter,sub-019,2,539.0,1
+eight,B,Blink counter,sub-019,2,511.0,1
+eight,B,Blink counter,sub-019,2,631.44,1
+eight,B,Blink counter,sub-019,2,646.44,0
+eight,B,Blink counter,sub-019,3,725.0,1
+eight,A,Blink counter,sub-020,1,292.72,1
+eight,A,Blink counter,sub-020,1,318.0,1
+eight,A,Blink counter,sub-020,1,336.0,1
+eight,A,Blink counter,sub-020,1,353.0,1
+eight,A,Blink counter,sub-020,1,369.88,1
+eight,A,Blink counter,sub-020,1,391.16,1
+eight,A,Blink counter,sub-020,1,410.0,0
+eight,A,Blink counter,sub-020,1,426.0,1
+eight,A,Blink counter,sub-020,1,451.0,1
+eight,A,Blink counter,sub-020,2,482.0,0
+eight,B,Blink counter,sub-020,1,292.72,1
+eight,B,Blink counter,sub-020,1,430.0,1
+eight,B,Blink counter,sub-020,4,880.0,1
+eight,B,Blink counter,sub-020,4,900.12,1
+eight,A,Elapsed time,sub-001,3,661.0,1
+eight,A,Elapsed time,sub-001,3,676.0,0
+eight,A,Elapsed time,sub-001,3,691.0,1
+eight,A,Elapsed time,sub-001,3,706.0,1
+eight,A,Elapsed time,sub-001,3,721.0,1
+eight,A,Elapsed time,sub-001,3,736.0,0
+eight,A,Elapsed time,sub-001,3,751.0,0
+eight,A,Elapsed time,sub-001,3,766.92,0
+eight,A,Elapsed time,sub-001,4,781.92,0
+eight,A,Elapsed time,sub-001,4,796.96,1
+eight,B,Elapsed time,sub-001,3,723.0,0
+eight,B,Elapsed time,sub-001,3,738.0,1
+eight,B,Elapsed time,sub-001,3,753.0,0
+eight,B,Elapsed time,sub-001,3,768.0,1
+eight,B,Elapsed time,sub-001,4,784.04,0
+eight,B,Elapsed time,sub-001,4,799.04,1
+eight,B,Elapsed time,sub-001,4,814.04,1
+eight,B,Elapsed time,sub-001,4,829.04,1
+eight,B,Elapsed time,sub-001,4,844.04,1
+eight,A,Elapsed time,sub-002,3,662.0,1
+eight,A,Elapsed time,sub-002,3,677.0,1
+eight,A,Elapsed time,sub-002,3,692.12,1
+eight,A,Elapsed time,sub-002,3,707.12,0
+eight,A,Elapsed time,sub-002,3,722.12,1
+eight,A,Elapsed time,sub-002,3,737.56,0
+eight,A,Elapsed time,sub-002,3,752.56,0
+eight,A,Elapsed time,sub-002,4,771.2,1
+eight,A,Elapsed time,sub-002,4,786.2,1
+eight,A,Elapsed time,sub-002,4,801.2,1
+eight,B,Elapsed time,sub-002,3,723.0,1
+eight,B,Elapsed time,sub-002,3,738.0,1
+eight,B,Elapsed time,sub-002,3,753.0,0
+eight,B,Elapsed time,sub-002,4,771.2,1
+eight,B,Elapsed time,sub-002,4,786.2,1
+eight,B,Elapsed time,sub-002,4,801.2,1
+eight,B,Elapsed time,sub-002,4,816.2,1
+eight,B,Elapsed time,sub-002,4,831.2,1
+eight,A,Elapsed time,sub-003,3,660.0,0
+eight,A,Elapsed time,sub-003,3,675.0,0
+eight,A,Elapsed time,sub-003,3,690.12,1
+eight,A,Elapsed time,sub-003,3,705.12,1
+eight,A,Elapsed time,sub-003,3,720.12,0
+eight,A,Elapsed time,sub-003,3,735.2,0
+eight,A,Elapsed time,sub-003,3,750.52,1
+eight,A,Elapsed time,sub-003,3,765.52,1
+eight,A,Elapsed time,sub-003,3,780.52,1
+eight,A,Elapsed time,sub-003,4,799.6,1
+eight,B,Elapsed time,sub-003,3,712.0,1
+eight,B,Elapsed time,sub-003,3,727.0,0
+eight,B,Elapsed time,sub-003,3,742.0,0
+eight,B,Elapsed time,sub-003,3,757.0,1
+eight,B,Elapsed time,sub-003,3,772.16,1
+eight,B,Elapsed time,sub-003,4,799.6,1
+eight,B,Elapsed time,sub-003,4,814.6,1
+eight,B,Elapsed time,sub-003,4,829.96,1
+eight,B,Elapsed time,sub-003,4,844.96,1
+eight,B,Elapsed time,sub-003,4,860.12,1
+eight,A,Elapsed time,sub-004,3,660.0,1
+eight,A,Elapsed time,sub-004,3,675.0,1
+eight,A,Elapsed time,sub-004,3,690.0,1
+eight,A,Elapsed time,sub-004,3,705.0,1
+eight,A,Elapsed time,sub-004,3,720.0,1
+eight,A,Elapsed time,sub-004,3,735.0,1
+eight,A,Elapsed time,sub-004,3,750.0,0
+eight,A,Elapsed time,sub-004,3,765.0,1
+eight,A,Elapsed time,sub-004,3,780.24,1
+eight,A,Elapsed time,sub-004,3,795.24,1
+eight,B,Elapsed time,sub-004,3,712.64,1
+eight,B,Elapsed time,sub-004,3,727.64,0
+eight,B,Elapsed time,sub-004,3,742.76,1
+eight,B,Elapsed time,sub-004,3,757.76,0
+eight,B,Elapsed time,sub-004,3,772.76,1
+eight,B,Elapsed time,sub-004,4,804.64,1
+eight,B,Elapsed time,sub-004,4,819.64,1
+eight,B,Elapsed time,sub-004,4,834.72,1
+eight,B,Elapsed time,sub-004,4,850.88,1
+eight,B,Elapsed time,sub-004,4,866.12,1
+eight,A,Elapsed time,sub-005,2,658.0,0
+eight,A,Elapsed time,sub-005,3,673.0,1
+eight,A,Elapsed time,sub-005,3,688.0,1
+eight,A,Elapsed time,sub-005,3,703.0,1
+eight,A,Elapsed time,sub-005,3,718.0,1
+eight,A,Elapsed time,sub-005,3,733.72,0
+eight,A,Elapsed time,sub-005,3,748.72,1
+eight,A,Elapsed time,sub-005,3,763.72,0
+eight,A,Elapsed time,sub-005,3,778.72,0
+eight,A,Elapsed time,sub-005,3,794.76,1
+eight,B,Elapsed time,sub-005,3,720.0,1
+eight,B,Elapsed time,sub-005,3,735.0,0
+eight,B,Elapsed time,sub-005,3,750.0,1
+eight,B,Elapsed time,sub-005,3,765.0,1
+eight,B,Elapsed time,sub-005,3,780.64,1
+eight,B,Elapsed time,sub-005,4,848.0,0
+eight,B,Elapsed time,sub-005,4,863.0,0
+eight,B,Elapsed time,sub-005,4,878.0,1
+eight,B,Elapsed time,sub-005,4,893.0,1
+eight,B,Elapsed time,sub-005,4,908.0,1
+eight,A,Elapsed time,sub-006,2,644.0,0
+eight,A,Elapsed time,sub-006,2,659.0,0
+eight,A,Elapsed time,sub-006,2,674.0,0
+eight,A,Elapsed time,sub-006,2,689.0,0
+eight,A,Elapsed time,sub-006,2,704.0,0
+eight,A,Elapsed time,sub-006,2,719.0,1
+eight,A,Elapsed time,sub-006,2,734.0,1
+eight,A,Elapsed time,sub-006,2,749.0,0
+eight,A,Elapsed time,sub-006,2,764.0,0
+eight,A,Elapsed time,sub-006,2,779.0,0
+eight,B,Elapsed time,sub-006,2,701.0,0
+eight,B,Elapsed time,sub-006,2,716.0,1
+eight,B,Elapsed time,sub-006,2,731.0,0
+eight,B,Elapsed time,sub-006,2,746.0,0
+eight,B,Elapsed time,sub-006,2,761.0,1
+eight,B,Elapsed time,sub-006,3,794.52,1
+eight,B,Elapsed time,sub-006,3,809.52,0
+eight,B,Elapsed time,sub-006,3,824.52,0
+eight,B,Elapsed time,sub-006,3,839.52,1
+eight,B,Elapsed time,sub-006,3,854.52,1
+eight,B,Elapsed time,sub-006,4,971.64,1
+eight,B,Elapsed time,sub-006,4,986.64,1
+eight,B,Elapsed time,sub-006,4,1001.64,1
+eight,B,Elapsed time,sub-006,4,1016.64,0
+eight,B,Elapsed time,sub-006,4,1031.64,0
+eight,A,Elapsed time,sub-007,3,660.0,1
+eight,A,Elapsed time,sub-007,3,675.0,0
+eight,A,Elapsed time,sub-007,3,690.0,1
+eight,A,Elapsed time,sub-007,3,705.4,1
+eight,A,Elapsed time,sub-007,3,720.4,1
+eight,A,Elapsed time,sub-007,3,735.52,1
+eight,A,Elapsed time,sub-007,3,750.52,1
+eight,A,Elapsed time,sub-007,3,765.52,0
+eight,A,Elapsed time,sub-007,3,780.52,1
+eight,A,Elapsed time,sub-007,4,796.0,1
+eight,B,Elapsed time,sub-007,3,714.0,1
+eight,B,Elapsed time,sub-007,3,729.0,1
+eight,B,Elapsed time,sub-007,3,744.0,1
+eight,B,Elapsed time,sub-007,3,759.0,1
+eight,B,Elapsed time,sub-007,3,774.0,1
+eight,B,Elapsed time,sub-007,4,794.12,0
+eight,B,Elapsed time,sub-007,4,809.12,1
+eight,B,Elapsed time,sub-007,4,824.12,0
+eight,B,Elapsed time,sub-007,4,839.12,0
+eight,B,Elapsed time,sub-007,4,854.12,1
+eight,A,Elapsed time,sub-008,3,659.08,1
+eight,A,Elapsed time,sub-008,3,674.56,1
+eight,A,Elapsed time,sub-008,3,689.56,1
+eight,A,Elapsed time,sub-008,3,704.56,1
+eight,A,Elapsed time,sub-008,3,719.56,0
+eight,A,Elapsed time,sub-008,3,734.72,0
+eight,A,Elapsed time,sub-008,3,750.08,1
+eight,A,Elapsed time,sub-008,3,765.08,0
+eight,A,Elapsed time,sub-008,3,780.08,1
+eight,A,Elapsed time,sub-008,3,795.08,1
+eight,B,Elapsed time,sub-008,3,713.0,0
+eight,B,Elapsed time,sub-008,3,728.36,1
+eight,B,Elapsed time,sub-008,3,743.44,1
+eight,B,Elapsed time,sub-008,3,758.48,0
+eight,B,Elapsed time,sub-008,3,773.68,1
+eight,B,Elapsed time,sub-008,4,816.52,1
+eight,B,Elapsed time,sub-008,4,831.52,1
+eight,B,Elapsed time,sub-008,4,847.28,0
+eight,B,Elapsed time,sub-008,4,862.28,1
+eight,B,Elapsed time,sub-008,4,877.28,1
+eight,A,Elapsed time,sub-009,2,658.0,0
+eight,A,Elapsed time,sub-009,2,673.0,1
+eight,A,Elapsed time,sub-009,3,688.0,1
+eight,A,Elapsed time,sub-009,3,703.0,1
+eight,A,Elapsed time,sub-009,3,718.0,1
+eight,A,Elapsed time,sub-009,3,733.0,1
+eight,A,Elapsed time,sub-009,3,748.0,1
+eight,A,Elapsed time,sub-009,3,763.0,0
+eight,A,Elapsed time,sub-009,3,778.0,1
+eight,A,Elapsed time,sub-009,3,793.0,1
+eight,B,Elapsed time,sub-009,3,717.72,1
+eight,B,Elapsed time,sub-009,3,732.72,0
+eight,B,Elapsed time,sub-009,3,747.72,1
+eight,B,Elapsed time,sub-009,3,762.72,1
+eight,B,Elapsed time,sub-009,3,777.72,1
+eight,B,Elapsed time,sub-009,4,858.52,1
+eight,B,Elapsed time,sub-009,4,873.52,1
+eight,B,Elapsed time,sub-009,4,888.52,1
+eight,B,Elapsed time,sub-009,4,903.52,0
+eight,B,Elapsed time,sub-009,4,918.52,1
+eight,A,Elapsed time,sub-010,3,660.4,1
+eight,A,Elapsed time,sub-010,3,675.4,0
+eight,A,Elapsed time,sub-010,3,690.4,1
+eight,A,Elapsed time,sub-010,3,705.4,0
+eight,A,Elapsed time,sub-010,3,720.4,1
+eight,A,Elapsed time,sub-010,3,735.4,0
+eight,A,Elapsed time,sub-010,3,750.4,0
+eight,A,Elapsed time,sub-010,3,765.4,0
+eight,A,Elapsed time,sub-010,3,780.4,1
+eight,A,Elapsed time,sub-010,3,795.4,1
+eight,B,Elapsed time,sub-010,3,712.0,1
+eight,B,Elapsed time,sub-010,3,727.0,1
+eight,B,Elapsed time,sub-010,3,742.0,0
+eight,B,Elapsed time,sub-010,3,757.0,1
+eight,B,Elapsed time,sub-010,3,772.32,1
+eight,B,Elapsed time,sub-010,4,806.72,1
+eight,B,Elapsed time,sub-010,4,821.72,1
+eight,B,Elapsed time,sub-010,4,836.72,1
+eight,B,Elapsed time,sub-010,4,851.72,1
+eight,B,Elapsed time,sub-010,4,866.72,1
+eight,A,Elapsed time,sub-011,2,656.0,1
+eight,A,Elapsed time,sub-011,2,671.0,1
+eight,A,Elapsed time,sub-011,2,686.0,0
+eight,A,Elapsed time,sub-011,2,701.0,0
+eight,A,Elapsed time,sub-011,3,716.0,1
+eight,A,Elapsed time,sub-011,3,731.0,0
+eight,A,Elapsed time,sub-011,3,746.0,1
+eight,A,Elapsed time,sub-011,3,761.0,1
+eight,A,Elapsed time,sub-011,3,776.0,0
+eight,A,Elapsed time,sub-011,3,791.0,0
+eight,B,Elapsed time,sub-011,3,715.0,0
+eight,B,Elapsed time,sub-011,3,730.12,0
+eight,B,Elapsed time,sub-011,3,745.12,1
+eight,B,Elapsed time,sub-011,3,760.12,0
+eight,B,Elapsed time,sub-011,3,775.48,0
+eight,B,Elapsed time,sub-011,4,889.92,0
+eight,B,Elapsed time,sub-011,4,904.92,0
+eight,B,Elapsed time,sub-011,4,919.92,0
+eight,B,Elapsed time,sub-011,4,934.92,0
+eight,B,Elapsed time,sub-011,4,949.92,0
+eight,A,Elapsed time,sub-012,2,656.04,1
+eight,A,Elapsed time,sub-012,2,671.04,1
+eight,A,Elapsed time,sub-012,2,690.6,0
+eight,A,Elapsed time,sub-012,2,705.68,1
+eight,A,Elapsed time,sub-012,3,721.68,0
+eight,A,Elapsed time,sub-012,3,736.68,1
+eight,A,Elapsed time,sub-012,3,751.88,0
+eight,A,Elapsed time,sub-012,3,767.8,1
+eight,A,Elapsed time,sub-012,3,783.28,0
+eight,A,Elapsed time,sub-012,3,798.28,0
+eight,B,Elapsed time,sub-012,3,718.0,0
+eight,B,Elapsed time,sub-012,3,733.0,0
+eight,B,Elapsed time,sub-012,3,750.52,0
+eight,B,Elapsed time,sub-012,3,765.52,0
+eight,B,Elapsed time,sub-012,3,780.92,0
+eight,B,Elapsed time,sub-012,4,891.88,0
+eight,B,Elapsed time,sub-012,4,906.88,1
+eight,B,Elapsed time,sub-012,4,924.36,0
+eight,B,Elapsed time,sub-012,4,939.84,1
+eight,B,Elapsed time,sub-012,4,954.84,0
+eight,A,Elapsed time,sub-014,3,661.8,1
+eight,A,Elapsed time,sub-014,3,676.8,0
+eight,A,Elapsed time,sub-014,3,691.8,1
+eight,A,Elapsed time,sub-014,3,706.8,0
+eight,A,Elapsed time,sub-014,3,721.8,0
+eight,A,Elapsed time,sub-014,3,736.8,0
+eight,A,Elapsed time,sub-014,3,751.8,0
+eight,A,Elapsed time,sub-014,3,766.8,1
+eight,A,Elapsed time,sub-014,4,781.8,0
+eight,A,Elapsed time,sub-014,4,796.8,1
+eight,B,Elapsed time,sub-014,3,723.08,1
+eight,B,Elapsed time,sub-014,3,738.08,1
+eight,B,Elapsed time,sub-014,3,754.04,0
+eight,B,Elapsed time,sub-014,4,776.36,0
+eight,B,Elapsed time,sub-014,4,791.36,1
+eight,B,Elapsed time,sub-014,4,806.36,0
+eight,B,Elapsed time,sub-014,4,821.36,0
+eight,B,Elapsed time,sub-014,4,836.36,1
+eight,A,Elapsed time,sub-015,3,660.0,0
+eight,A,Elapsed time,sub-015,3,675.0,0
+eight,A,Elapsed time,sub-015,3,690.0,0
+eight,A,Elapsed time,sub-015,3,705.0,1
+eight,A,Elapsed time,sub-015,3,720.0,1
+eight,A,Elapsed time,sub-015,3,735.0,1
+eight,A,Elapsed time,sub-015,3,750.6,1
+eight,A,Elapsed time,sub-015,3,765.6,1
+eight,A,Elapsed time,sub-015,3,780.6,1
+eight,A,Elapsed time,sub-015,3,795.6,0
+eight,B,Elapsed time,sub-015,3,713.0,1
+eight,B,Elapsed time,sub-015,3,728.0,1
+eight,B,Elapsed time,sub-015,3,743.0,0
+eight,B,Elapsed time,sub-015,3,758.0,1
+eight,B,Elapsed time,sub-015,3,773.68,0
+eight,B,Elapsed time,sub-015,4,811.16,1
+eight,B,Elapsed time,sub-015,4,826.32,0
+eight,B,Elapsed time,sub-015,4,841.32,1
+eight,B,Elapsed time,sub-015,4,856.32,0
+eight,B,Elapsed time,sub-015,4,871.32,1
+eight,A,Elapsed time,sub-016,3,661.0,1
+eight,A,Elapsed time,sub-016,3,676.0,1
+eight,A,Elapsed time,sub-016,3,691.0,0
+eight,A,Elapsed time,sub-016,3,706.0,1
+eight,A,Elapsed time,sub-016,3,721.0,1
+eight,A,Elapsed time,sub-016,3,736.0,1
+eight,A,Elapsed time,sub-016,3,751.0,1
+eight,A,Elapsed time,sub-016,3,766.0,1
+eight,A,Elapsed time,sub-016,3,781.0,1
+eight,A,Elapsed time,sub-016,4,796.0,1
+eight,B,Elapsed time,sub-016,3,723.04,1
+eight,B,Elapsed time,sub-016,3,738.04,1
+eight,B,Elapsed time,sub-016,3,753.04,1
+eight,B,Elapsed time,sub-016,3,768.04,1
+eight,B,Elapsed time,sub-016,4,789.88,1
+eight,B,Elapsed time,sub-016,4,804.88,0
+eight,B,Elapsed time,sub-016,4,819.88,1
+eight,B,Elapsed time,sub-016,4,834.88,1
+eight,B,Elapsed time,sub-016,4,849.88,1
+eight,A,Elapsed time,sub-018,3,660.0,1
+eight,A,Elapsed time,sub-018,3,675.0,1
+eight,A,Elapsed time,sub-018,3,690.0,1
+eight,A,Elapsed time,sub-018,3,705.0,1
+eight,A,Elapsed time,sub-018,3,720.0,1
+eight,A,Elapsed time,sub-018,3,735.0,0
+eight,A,Elapsed time,sub-018,3,750.52,1
+eight,A,Elapsed time,sub-018,3,765.52,0
+eight,A,Elapsed time,sub-018,3,780.52,1
+eight,A,Elapsed time,sub-018,3,795.52,0
+eight,B,Elapsed time,sub-018,3,712.0,0
+eight,B,Elapsed time,sub-018,3,727.0,1
+eight,B,Elapsed time,sub-018,3,742.0,0
+eight,B,Elapsed time,sub-018,3,757.0,1
+eight,B,Elapsed time,sub-018,3,772.0,1
+eight,B,Elapsed time,sub-018,4,804.56,1
+eight,B,Elapsed time,sub-018,4,819.56,1
+eight,B,Elapsed time,sub-018,4,834.56,1
+eight,B,Elapsed time,sub-018,4,849.56,0
+eight,B,Elapsed time,sub-018,4,864.56,0
+eight,A,Elapsed time,sub-019,2,657.0,0
+eight,A,Elapsed time,sub-019,2,672.12,0
+eight,A,Elapsed time,sub-019,3,687.4,0
+eight,A,Elapsed time,sub-019,3,702.4,1
+eight,A,Elapsed time,sub-019,3,717.4,1
+eight,A,Elapsed time,sub-019,3,732.4,0
+eight,A,Elapsed time,sub-019,3,747.4,0
+eight,A,Elapsed time,sub-019,3,762.4,0
+eight,A,Elapsed time,sub-019,3,777.4,1
+eight,A,Elapsed time,sub-019,3,792.4,1
+eight,B,Elapsed time,sub-019,3,719.08,0
+eight,B,Elapsed time,sub-019,3,734.08,0
+eight,B,Elapsed time,sub-019,3,749.08,0
+eight,B,Elapsed time,sub-019,3,764.08,1
+eight,B,Elapsed time,sub-019,3,779.08,0
+eight,B,Elapsed time,sub-019,4,864.52,0
+eight,B,Elapsed time,sub-019,4,880.28,1
+eight,B,Elapsed time,sub-019,4,895.28,0
+eight,B,Elapsed time,sub-019,4,910.28,1
+eight,B,Elapsed time,sub-019,4,925.28,1
+eight,A,Elapsed time,sub-020,3,659.0,0
+eight,A,Elapsed time,sub-020,3,674.0,0
+eight,A,Elapsed time,sub-020,3,689.0,0
+eight,A,Elapsed time,sub-020,3,704.4,1
+eight,A,Elapsed time,sub-020,3,719.4,1
+eight,A,Elapsed time,sub-020,3,734.4,0
+eight,A,Elapsed time,sub-020,3,749.4,0
+eight,A,Elapsed time,sub-020,3,765.16,1
+eight,A,Elapsed time,sub-020,3,780.16,0
+eight,A,Elapsed time,sub-020,3,795.64,0
+eight,B,Elapsed time,sub-020,3,719.0,0
+eight,B,Elapsed time,sub-020,3,734.0,0
+eight,B,Elapsed time,sub-020,3,749.0,0
+eight,B,Elapsed time,sub-020,3,765.16,1
+eight,B,Elapsed time,sub-020,3,780.16,0
+eight,B,Elapsed time,sub-020,4,824.44,1
+eight,B,Elapsed time,sub-020,4,840.72,1
+eight,B,Elapsed time,sub-020,4,855.72,0
+eight,B,Elapsed time,sub-020,4,870.88,0
+eight,B,Elapsed time,sub-020,4,885.88,0

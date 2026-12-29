@@ -1,0 +1,39 @@
+Comparison B, 19 electrodes. Average (95% range), p from flipping people's signs
+
+Theta rule
+  extra pulses in 3-/4-back than in 1-/2-back, per person: 0.83 (0.06 to 1.72) pulses, p=0.106
+  share above 50%, only people with pulses (17):      -0.01 (-0.14 to 0.12) , p=0.854
+  share above 50%, only people with 5+ pulses (11):   0.08 (0.01 to 0.17) , p=0.079
+  extra pulses in 4-back than in 1-back:                   0.61 (-0.06 to 1.39) pulses, p=0.189
+
+Theta, 8 s
+  extra pulses in 3-/4-back than in 1-/2-back, per person: 0.78 (-0.17 to 1.83) pulses, p=0.189
+  share above 50%, only people with pulses (18):      -0.02 (-0.14 to 0.10) , p=0.800
+  share above 50%, only people with 5+ pulses (11):   0.09 (0.02 to 0.15) , p=0.033
+  extra pulses in 4-back than in 1-back:                   0.61 (-0.17 to 1.50) pulses, p=0.242
+
+Universal Brain
+  extra pulses in 3-/4-back than in 1-/2-back, per person: 1.11 (0.39 to 1.94) pulses, p=0.015
+  share above 50%, only people with pulses (13):      0.13 (0.04 to 0.23) , p=0.008
+  share above 50%, only people with 5+ pulses (11):   0.11 (0.02 to 0.24) , p=0.031
+  extra pulses in 4-back than in 1-back:                   0.39 (-0.11 to 0.95) pulses, p=0.282
+
+Blink counter
+  extra pulses in 3-/4-back than in 1-/2-back, per person: 2.61 (1.28 to 4.06) pulses, p=0.003
+  share above 50%, only people with pulses (18):      0.10 (-0.00 to 0.19) , p=0.072
+  share above 50%, only people with 5+ pulses (13):   0.18 (0.11 to 0.25) , p=0.001
+  extra pulses in 4-back than in 1-back:                   1.72 (0.78 to 2.67) pulses, p=0.005
+
+Elapsed time
+  extra pulses in 3-/4-back than in 1-/2-back, per person: 9.39 (8.72 to 9.89) pulses, p=0.000
+  share above 50%, only people with pulses (18):      0.48 (0.44 to 0.50) , p=0.000
+  share above 50%, only people with 5+ pulses (18):   0.48 (0.44 to 0.50) , p=0.000
+  extra pulses in 4-back than in 1-back:                   5.00 (5.00 to 5.00) pulses, p=0.000
+
+Random
+  extra pulses in 3-/4-back than in 1-/2-back, per person: 0.06 (-0.05 to 0.16) pulses, p=0.340
+  share above 50%, only people with pulses (18):      0.00 (-0.00 to 0.01) , p=0.355
+  share above 50%, only people with 5+ pulses (18):   0.00 (-0.00 to 0.01) , p=0.355
+  extra pulses in 4-back than in 1-back:                   0.03 (-0.05 to 0.13) pulses, p=0.549
+
+Universal Brain minus theta rule, in extra high-load pulses: 0.28 (-0.61 to 1.17) pulses, p=0.654
